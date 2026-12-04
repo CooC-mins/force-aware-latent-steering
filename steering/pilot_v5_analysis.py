@@ -9,7 +9,7 @@
 import os, json, glob, hashlib, subprocess
 import numpy as np
 
-OUT = "steering_pilot_v5_2026-12-05"
+OUT = "steering_pilot_v5_2026-12-04"
 MD = "steering_pilot_v5_summary.md"
 B, SEED = 2000, 20261204
 
