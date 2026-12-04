@@ -1,0 +1,176 @@
+{
+  "paired_post": {
+    "n_pairs": 100,
+    "d_success": {
+      "point": -0.04,
+      "ci95": [
+        -0.11,
+        0.030249999999998636
+      ],
+      "cross0": true
+    },
+    "d_oe_ms_peak": {
+      "point": 0.13362599999999997,
+      "ci95": [
+        -2.2946430749999998,
+        2.8296961499999993
+      ],
+      "cross0": true
+    },
+    "d_oe_fti": {
+      "point": 3.9497659999999994,
+      "ci95": [
+        -1.59250645,
+        11.226451774999994
+      ],
+      "cross0": true
+    },
+    "d_q_mean": {
+      "point": -3.0657370000000004,
+      "ci95": [
+        -9.477380024999999,
+        3.7324765249999907
+      ],
+      "cross0": true
+    }
+  },
+  "paired_mid5": {
+    "n_pairs": 25,
+    "d_success": {
+      "point": -0.08,
+      "ci95": [
+        -0.2,
+        0.0
+      ],
+      "cross0": false
+    },
+    "d_oe_ms_peak": {
+      "point": -5.3018279999999995,
+      "ci95": [
+        -9.6781227,
+        -1.0646900000000046
+      ],
+      "cross0": false
+    },
+    "d_oe_fti": {
+      "point": -5.071819999999999,
+      "ci95": [
+        -14.871503499999998,
+        0.9590315999999999
+      ],
+      "cross0": true
+    },
+    "d_q_mean": {
+      "point": -5.270588,
+      "ci95": [
+        -13.6524041,
+        1.4396657999999969
+      ],
+      "cross0": true
+    }
+  },
+  "iter_trajectory": [
+    {
+      "iter": 1,
+      "n_train": 50,
+      "train_success": 0.68,
+      "realized_fti": 3.4172379999999993,
+      "fti_dev_from_target": -0.1928,
+      "lambda_pre": 1.0,
+      "lambda_post": 0.99807238,
+      "d_lambda": -0.001928,
+      "sat_rate": 0.803512,
+      "critic_val_mae": 2.384509,
+      "critic_val_naive_mae": 2.68218,
+      "val_beats_naive": true,
+      "train_q_mean": -26.604414000000002,
+      "norm_pre_mean": 0.0,
+      "norm_pre_p90": 0.0
+    },
+    {
+      "iter": 2,
+      "n_train": 50,
+      "train_success": 0.74,
+      "realized_fti": 17.261314,
+      "fti_dev_from_target": 13.6513,
+      "lambda_pre": 0.99807238,
+      "lambda_post": 1.13458552,
+      "d_lambda": 0.136513,
+      "sat_rate": 0.99397,
+      "critic_val_mae": 17.030418,
+      "critic_val_naive_mae": 17.201134,
+      "val_beats_naive": true,
+      "train_q_mean": -23.685665999999998,
+      "norm_pre_mean": 0.53730876,
+      "norm_pre_p90": 0.6060388
+    },
+    {
+      "iter": 3,
+      "n_train": 50,
+      "train_success": 0.74,
+      "realized_fti": 9.613774000000001,
+      "fti_dev_from_target": 6.0038,
+      "lambda_pre": 1.13458552,
+      "lambda_post": 1.19462326,
+      "d_lambda": 0.060038,
+      "sat_rate": 0.943476,
+      "critic_val_mae": 13.334481,
+      "critic_val_naive_mae": 13.785894,
+      "val_beats_naive": true,
+      "train_q_mean": -19.192694000000003,
+      "norm_pre_mean": 0.5899615399999999,
+      "norm_pre_p90": 0.6796888
+    },
+    {
+      "iter": 4,
+      "n_train": 50,
+      "train_success": 0.68,
+      "realized_fti": 6.076342,
+      "fti_dev_from_target": 2.4663,
+      "lambda_pre": 1.19462326,
+      "lambda_post": 1.21928668,
+      "d_lambda": 0.024663,
+      "sat_rate": 0.921424,
+      "critic_val_mae": 12.248042,
+      "critic_val_naive_mae": 11.76377,
+      "val_beats_naive": false,
+      "train_q_mean": -27.732992000000003,
+      "norm_pre_mean": 0.56186482,
+      "norm_pre_p90": 0.6561616
+    },
+    {
+      "iter": 5,
+      "n_train": 50,
+      "train_success": 0.7,
+      "realized_fti": 4.001642,
+      "fti_dev_from_target": 0.3916,
+      "lambda_pre": 1.21928668,
+      "lambda_post": 1.2232030999999999,
+      "d_lambda": 0.003916,
+      "sat_rate": 0.918673,
+      "critic_val_mae": 10.726371,
+      "critic_val_naive_mae": 9.782296,
+      "val_beats_naive": false,
+      "train_q_mean": -22.605405999999995,
+      "norm_pre_mean": 0.61408394,
+      "norm_pre_p90": 0.7236611000000003
+    },
+    {
+      "iter": 6,
+      "n_train": 50,
+      "train_success": 0.84,
+      "realized_fti": 11.864902000000003,
+      "fti_dev_from_target": 8.2549,
+      "lambda_pre": 1.2232030999999999,
+      "lambda_post": 1.30575212,
+      "d_lambda": 0.082549,
+      "sat_rate": 0.953405,
+      "critic_val_mae": 10.899172,
+      "critic_val_naive_mae": 9.337218,
+      "val_beats_naive": false,
+      "train_q_mean": -13.170208,
+      "norm_pre_mean": 0.5763143000000001,
+      "norm_pre_p90": 0.6199087
+    }
+  ]
+}
