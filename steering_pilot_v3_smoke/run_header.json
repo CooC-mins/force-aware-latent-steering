@@ -1,0 +1,26 @@
+{
+  "type": "run_header",
+  "spec": "steering pilot v3 (locked)",
+  "single_variable_change": "trust_region 0.5 -> 0.25",
+  "label": "remaining episode oe_fti (exact, per-substep oe_sum)",
+  "trust_region": 0.25,
+  "cost_target": 3.61,
+  "lam_lr": 0.01,
+  "critic_loss": "plain_mse",
+  "val_baseline": "global_mean_remaining_fti",
+  "n_iters": 1,
+  "train_eps": 1,
+  "eval_seeds": [
+    60000,
+    60000
+  ],
+  "train_seed_base": 70000,
+  "critic_updates": 0,
+  "steering_updates": 0,
+  "lr_critic": 0.0003,
+  "lr_steering": 0.0003,
+  "torch_seed": 0,
+  "ckpt": "logs/robomimic-dsrl/robomimic_square_dsrl_2026-11-17_21-11-19_1/2026-11-17_21-11-19_1/checkpoint/ft_policy_240000_steps.zip",
+  "dx": 0.01,
+  "smoke": true
+}
