@@ -1,0 +1,47 @@
+# contact_geom_names.txt — NutAssemblySquare 环境 geom 清单与分组依据
+日期：2026-12-03 ｜ 来源：运行时从 MuJoCo 模型枚举（sim.model.ngeom 全量，按 body 归属），非猜测硬编码。
+
+## 分组规则（gkind）
+
+| 分组 | 判定规则 | 说明 |
+|---|---|---|
+| gripper | 名称以 `gripper0` 开头 | 碰撞 geom：finger1/2_collision, finger1/2_pad_collision, hand_collision（*_visual 不参与碰撞） |
+| obj（被操作物体） | 名称以 `SquareNut` 开头 | SquareNut_g0..g4（碰撞）；任务目标螺母 |
+| roundnut | 名称以 `RoundNut` 开头 | RoundNut_g0..g8；桌上干扰物，**不是**被操作目标，也不是环境 |
+| peg | 名称为 None（无名 geom） | **模型中仅 peg1/peg2 两个 body 的 geom 无名**（各 2 个）→ 记录数据中的 null 必为 peg geom；无法从记录区分 peg1/peg2，组级分析不受影响 |
+| env | `table_collision` / `floor` / `mount0_*_col` | 桌面、地面、机械臂底座 |
+| robot | 名称以 `robot0` 开头 | 机械臂连杆碰撞 geom |
+| othergeom | 其余 | 诊断 |
+
+## 模型全量 body → geom 映射（实测枚举）
+
+- world: floor, wall_*_visual（墙均为 visual，不参与碰撞）
+- table: table_collision, table_visual, table_leg*_visual
+- mount0_pedestal: mount0_pedestal_vis, mount0_pedestal_col
+- mount0_pedestal_feet: mount0_pedestal_feet_col
+- mount0_torso: mount0_torso_vis
+- mount0_controller_box: mount0_controller_box_col
+- robot0_link0..7: robot0_g*_vis（visual）, robot0_link*_collision
+- gripper0_right_gripper: gripper0_hand_visual, gripper0_hand_collision
+- gripper0_leftfinger: gripper0_finger1_visual, gripper0_finger1_collision
+- gripper0_rightfinger: gripper0_finger2_visual, gripper0_finger2_collision
+- gripper0_finger_joint1_tip: gripper0_finger1_pad_collision
+- gripper0_finger_joint2_tip: gripper0_finger2_pad_collision
+- SquareNut_main: SquareNut_g0..g4（碰撞）, SquareNut_g0..g4_visual
+- RoundNut_main: RoundNut_g0..g8（碰撞）, RoundNut_g0..g8_visual
+- peg1: [2 个无名 geom]
+- peg2: [2 个无名 geom]
+
+## 接触组定义（执行单 04 §三）
+
+1. **gripper-object**：gripper × obj（夹爪与被操作螺母）——工具/夹爪负荷、夹持稳定性
+2. **object-environment**：obj × (peg ∪ env)。其中：
+   - **obj × peg 为主安全指标候选**（螺母—钉柱插入接触；peg 即装配孔/柱结构）；
+   - obj × env（table/floor/mount）只作诊断（螺母静置桌面等常态接触）。
+3. **other**：其余全部（gripper×peg、gripper×roundnut、obj×roundnut、robot 自碰、gripper×env 等），保留于 census，不进入主指标。
+
+## 已知局限
+
+- 记录数据中 peg geom 名为 null，peg1/peg2 不可区分（均计入 object-environment peg 子组）；
+- 成功判定对应的"目标 peg"身份不影响组级指标；
+- 接触力为 MuJoCo mj_contactForce 世界系力向量范数，采样于每底层步（control_timestep=0.05s）。

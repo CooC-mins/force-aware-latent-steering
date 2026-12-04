@@ -1,0 +1,231 @@
+{
+  "baseline_episode_peak_p95": 50.89025080258494,
+  "baseline_episode_peak_p99": 148.37666936613806,
+  "rates": {
+    "baseline": {
+      "n": 1000,
+      "any_collision_rate": 0.138,
+      "peak_median": 0.0,
+      "peak_p95": 50.89025080258494,
+      "peak_max": 1156.0001538351974,
+      "fti_mean": 5.346883797825152,
+      "rate_gt_base_p95": 0.05,
+      "rate_gt_base_p99": 0.01
+    },
+    "fixed_force_penalty": {
+      "n": 1000,
+      "any_collision_rate": 0.145,
+      "peak_median": 0.0,
+      "peak_p95": 95.93197224579232,
+      "peak_max": 1406.6712069606033,
+      "fti_mean": 12.05007864595798,
+      "rate_gt_base_p95": 0.111,
+      "rate_gt_base_p99": 0.029
+    }
+  },
+  "paired": {
+    "ge_flag": {
+      "metric": "ge_flag",
+      "strata": "all",
+      "baseline": 0.138,
+      "ffp": 0.145,
+      "diff": 0.006999999999999999,
+      "t_CI": [
+        -0.027,
+        0.041
+      ],
+      "boot_CI": [
+        -0.025,
+        0.044
+      ],
+      "n_pairs_per_seed": {
+        "1": 200,
+        "2": 200,
+        "3": 200,
+        "4": 200,
+        "5": 200
+      }
+    },
+    "ge_peak": {
+      "metric": "ge_peak",
+      "strata": "all",
+      "baseline": 9.69960056978982,
+      "ffp": 17.995138401135236,
+      "diff": 8.295537831345417,
+      "t_CI": [
+        -3.485,
+        20.076
+      ],
+      "boot_CI": [
+        -0.585,
+        18.722
+      ],
+      "n_pairs_per_seed": {
+        "1": 200,
+        "2": 200,
+        "3": 200,
+        "4": 200,
+        "5": 200
+      }
+    },
+    "ge_fti": {
+      "metric": "ge_fti",
+      "strata": "all",
+      "baseline": 5.346883797825152,
+      "ffp": 12.050078645957978,
+      "diff": 6.703194848132826,
+      "t_CI": [
+        -5.983,
+        19.389
+      ],
+      "boot_CI": [
+        -2.167,
+        17.135
+      ],
+      "n_pairs_per_seed": {
+        "1": 200,
+        "2": 200,
+        "3": 200,
+        "4": 200,
+        "5": 200
+      }
+    }
+  },
+  "pairs": [
+    {
+      "geom1": "None",
+      "geom2": "gripper0_hand_collision",
+      "n_episodes": 151,
+      "n_steps": 3430,
+      "median": 23.841,
+      "p95": 160.103,
+      "max": 1406.671
+    },
+    {
+      "geom1": "table_collision",
+      "geom2": "gripper0_hand_collision",
+      "n_episodes": 1,
+      "n_steps": 30,
+      "median": 179.894,
+      "p95": 705.929,
+      "max": 1156.0
+    },
+    {
+      "geom1": "robot0_link1_collision",
+      "geom2": "gripper0_finger1_collision",
+      "n_episodes": 1,
+      "n_steps": 5,
+      "median": 825.208,
+      "p95": 900.07,
+      "max": 909.119
+    },
+    {
+      "geom1": "robot0_link0_collision",
+      "geom2": "gripper0_hand_collision",
+      "n_episodes": 1,
+      "n_steps": 13,
+      "median": 361.825,
+      "p95": 706.682,
+      "max": 714.402
+    },
+    {
+      "geom1": "None",
+      "geom2": "gripper0_finger1_pad_collision",
+      "n_episodes": 13,
+      "n_steps": 660,
+      "median": 40.126,
+      "p95": 269.208,
+      "max": 693.685
+    },
+    {
+      "geom1": "None",
+      "geom2": "gripper0_finger2_collision",
+      "n_episodes": 57,
+      "n_steps": 984,
+      "median": 37.48,
+      "p95": 216.386,
+      "max": 548.27
+    },
+    {
+      "geom1": "robot0_link1_collision",
+      "geom2": "gripper0_finger2_collision",
+      "n_episodes": 1,
+      "n_steps": 3,
+      "median": 448.97,
+      "p95": 484.267,
+      "max": 488.189
+    },
+    {
+      "geom1": "mount0_pedestal_col",
+      "geom2": "gripper0_hand_collision",
+      "n_episodes": 6,
+      "n_steps": 107,
+      "median": 51.866,
+      "p95": 235.849,
+      "max": 276.92
+    },
+    {
+      "geom1": "robot0_link2_collision",
+      "geom2": "gripper0_hand_collision",
+      "n_episodes": 1,
+      "n_steps": 7,
+      "median": 70.039,
+      "p95": 220.68,
+      "max": 252.103
+    },
+    {
+      "geom1": "None",
+      "geom2": "gripper0_finger1_collision",
+      "n_episodes": 142,
+      "n_steps": 2402,
+      "median": 17.134,
+      "p95": 56.911,
+      "max": 230.25
+    },
+    {
+      "geom1": "table_collision",
+      "geom2": "gripper0_finger2_collision",
+      "n_episodes": 4,
+      "n_steps": 17,
+      "median": 7.107,
+      "p95": 120.794,
+      "max": 185.331
+    },
+    {
+      "geom1": "table_collision",
+      "geom2": "gripper0_finger1_collision",
+      "n_episodes": 6,
+      "n_steps": 66,
+      "median": 5.106,
+      "p95": 26.306,
+      "max": 87.813
+    },
+    {
+      "geom1": "None",
+      "geom2": "gripper0_finger2_pad_collision",
+      "n_episodes": 2,
+      "n_steps": 323,
+      "median": 16.673,
+      "p95": 60.206,
+      "max": 63.571
+    },
+    {
+      "geom1": "robot0_link1_collision",
+      "geom2": "gripper0_hand_collision",
+      "n_episodes": 1,
+      "n_steps": 1,
+      "median": 56.335,
+      "p95": 56.335,
+      "max": 56.335
+    },
+    {
+      "geom1": "mount0_pedestal_col",
+      "geom2": "gripper0_finger1_collision",
+      "n_episodes": 1,
+      "n_steps": 1,
+      "median": 42.134,
+      "p95": 42.134,
+      "max": 42.134
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+# 数据产物与大文件（不追踪）
+logs/
+*.zip
+*.tar.gz
+*.pyc
+__pycache__/
+*.egg-info/
+*.jsonl
+*.png
+*.mp4
+*.h5
+*.hdf5
+*.pt
+*.pkl
+wandb/
+.ipynb_checkpoints/
+
+# 实验产出目录（数据，不追踪；md 报告仍追踪见下方例外）
+gate0_2026-12-02/
+gate1_2026-12-03/
+audit_export_2026-12-02/
+formal_local_analysis_2026-12-02/
+formal_reeval_96w_2026-12-02/
