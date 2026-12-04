@@ -11,16 +11,25 @@ __pycache__/
 *.h5
 *.hdf5
 *.pt
+*.npz
 *.pkl
 wandb/
 .ipynb_checkpoints/
 
-# 实验产出目录（数据，不追踪；md 报告仍追踪见下方例外）
-gate0_2026-12-02/
-gate1_2026-12-03/
-audit_export_2026-12-02/
-formal_local_analysis_2026-12-02/
-formal_reeval_96w_2026-12-02/
-steering_m0_5_2026-12-04/
-steering_pilot_2026-12-04/
-steering_pilot_smoke/
+# 实验产出目录（排除内容但保留目录可反选；! 例外 = 入库快照）
+gate0_2026-12-02/**
+gate1_2026-12-03/**
+!gate1_2026-12-03/*.md
+!gate1_2026-12-03/*.csv
+!gate1_2026-12-03/*.json
+!gate1_2026-12-03/*.sha256
+audit_export_2026-12-02/**
+formal_local_analysis_2026-12-02/**
+formal_reeval_96w_2026-12-02/**
+steering_m0_5_2026-12-04/**
+!steering_m0_5_2026-12-04/calib_summary.json
+steering_pilot_2026-12-04/**
+!steering_pilot_2026-12-04/run_header.json
+!steering_pilot_2026-12-04/iter_log.jsonl
+!steering_pilot_2026-12-04/final_summary.json
+steering_pilot_smoke/**

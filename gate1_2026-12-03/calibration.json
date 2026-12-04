@@ -1,0 +1,27 @@
+{
+  "results": [
+    {
+      "condition": "default",
+      "dx_m": 0.0,
+      "dy_m": 0.0,
+      "dx_mm": 0.0,
+      "dy_mm": 0.0,
+      "n": 50,
+      "success": 0.82
+    },
+    {
+      "condition": "offset_x_+10mm",
+      "dx_m": 0.01,
+      "dy_m": 0.0,
+      "dx_mm": 10.0,
+      "dy_mm": 0.0,
+      "n": 50,
+      "success": 0.72
+    }
+  ],
+  "tight_condition": "offset_x_+10mm",
+  "tight_dx_m": 0.01,
+  "tight_dy_m": 0.0,
+  "tight_success": 0.72,
+  "note": "紧条件选择：首个 success∈[0.3,0.8] 的非默认条件；若 default 即落界内仍跑偏移组作参照"
+}

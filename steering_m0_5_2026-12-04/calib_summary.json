@@ -1,0 +1,87 @@
+{
+  "dist": {
+    "n_chunks": 10000,
+    "mean": 0.2014101,
+    "p50": 0.0,
+    "p75": 0.0,
+    "p90": 0.0,
+    "p95": 0.001,
+    "p99": 7.469690000000059,
+    "max": 41.512,
+    "pos_ratio": {
+      ">0N": 0.058,
+      ">1N": 0.0234,
+      ">2N": 0.017,
+      ">5N": 0.0116,
+      ">10N": 0.0083
+    }
+  },
+  "per_tier": {
+    "0.0": {
+      "n": 50,
+      "success": 0.72,
+      "oe_ms_peak": 11.894649999999999,
+      "oe_fti": 3.66503,
+      "over5_mean": 1.18,
+      "q_mean": -23.105640000000005,
+      "residual_norm": 0.0,
+      "trunc_rate": 0.0
+    },
+    "0.25": {
+      "n": 50,
+      "success": 0.64,
+      "oe_ms_peak": 8.101284,
+      "oe_fti": 1.9680239999999998,
+      "over5_mean": 0.96,
+      "q_mean": -30.07794,
+      "residual_norm": 0.25,
+      "trunc_rate": 0.0
+    },
+    "0.5": {
+      "n": 50,
+      "success": 0.7,
+      "oe_ms_peak": 9.779472,
+      "oe_fti": 2.8458720000000004,
+      "over5_mean": 0.96,
+      "q_mean": -23.029,
+      "residual_norm": 0.5,
+      "trunc_rate": 0.044444
+    }
+  },
+  "ep_corr": {
+    "q_vs_success_pooled": 0.8034272557917902,
+    "q_vs_ms_peak_pooled": 0.543464180593844,
+    "q_vs_fti_pooled": 0.4986244845721066,
+    "q_vs_success_tier0": 0.7778444682625971,
+    "q_vs_ms_peak_tier0": 0.510842884968815,
+    "q_vs_fti_tier0": 0.4005027559107142
+  },
+  "rho_ck_all": -0.001028023968780515,
+  "rho_ck_pos": -0.05579794708574383,
+  "exploit_flag": false,
+  "label_spec": {
+    "definition": "c_t = max_{k=0..3} oe_ms^{(k)}（chunk t 内 4 个底层步 obj×peg 单接触最大力的 max）",
+    "units": "N（瞬时单接触力，与冻结指标 oe_ms_peak 同口径同族）",
+    "association": "输入对 (obs_t, ε_t+Δ_t) → 标签 c_t（chunk 级，每 episode 100 对）",
+    "pos_ratio_all": 0.058,
+    "pos_ratio_gt1N": 0.0234,
+    "w_pos_suggested": 16.2,
+    "split": "按 ep_seed hash 80/20 episode 级划分（防同 episode chunk 泄漏）",
+    "val_report": "val 同时报告全部 chunk MSE 与正样本子集(c>0) MAE；若正样本子集 MAE ≥ 全零基线 MAE → 判预测失效"
+  },
+  "target": {
+    "main": 0.201,
+    "anchor": "baseline +10mm chunk-oe_ms 分布均值（期望约束 E[c] ≤  baseline 均值 = 不劣于 baseline 平均成本）",
+    "p50": 0.0,
+    "p75": 0.0,
+    "p90": 0.0,
+    "p95": 0.001,
+    "p99": 7.469690000000059
+  },
+  "consistency": {
+    "g1_oe_ms_peak_mean": 10.55097,
+    "g1_oe_fti_mean": 3.452584000000001,
+    "tier0_oe_ms_peak_mean": 11.894649999999999,
+    "tier0_oe_fti_mean": 3.66503
+  }
+}

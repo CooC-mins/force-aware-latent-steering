@@ -1,0 +1,34 @@
+{}
+{}
+{
+  "2.0": {
+    "n_geoms": 9,
+    "example": [
+      null,
+      [
+        0.02,
+        1.0
+      ],
+      [
+        0.01,
+        1.0
+      ]
+    ],
+    "semantics": "solref timeconst = 原始值/stiff（约束时间常数减小≈接触变硬代理）"
+  },
+  "4.0": {
+    "n_geoms": 9,
+    "example": [
+      null,
+      [
+        0.02,
+        1.0
+      ],
+      [
+        0.005,
+        1.0
+      ]
+    ],
+    "semantics": "solref timeconst = 原始值/stiff（约束时间常数减小≈接触变硬代理）"
+  }
+}
