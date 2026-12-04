@@ -34,3 +34,5 @@ steering_pilot_2026-12-04/**
 !steering_pilot_2026-12-04/final_summary.json
 steering_pilot_smoke/**
 Miniconda3-latest-Linux-x86_64.sh
+!steering_pilot_2026-12-04/pilot_compact.csv
+!steering_pilot_2026-12-04/STOP.json
