@@ -161,9 +161,37 @@ def test_log_fields_and_reproducibility():
     assert outs[0] == outs[1], "两次运行日志不一致（不可复现）"
 
 
+def test_paired_rule_requires_common_seeds():
+    """D1 回归测试：paired 停止规则必须按共同 seed_id 精确配对。"""
+    from steering.pilot_run import check_paired_stops
+    pre = [{"ep_seed": s, "success_native": 1, "oe_ms_peak": 1.0, "oe_fti": 1.0,
+            "q_mean": (0.0 if s < 25 else -100.0)} for s in range(100)]
+    # 场景1：eval seeds 不在 pre 中 → 拒绝比较
+    bad = [{"ep_seed": 90000 + i, "success_native": 0, "oe_ms_peak": 1.0, "oe_fti": 1.0,
+            "q_mean": 0.0} for i in range(25)]
+    try:
+        check_paired_stops(pre, bad, "mid", [], {})
+        raise AssertionError("未拒绝非配对 seed 集")
+    except ValueError:
+        pass
+    # 场景2（复现 pilot 误触发）：paired Δq=0、Δsuccess=0，但 pre-100 边际均值远低于 mid-25
+    # （pre 里 seeds 25~99 的 q=-100 拉低边际均值）→ 旧实现会误报 Q 改善；修复后不得触发
+    eval_rows = [{"ep_seed": s, "success_native": 1, "oe_ms_peak": 1.0, "oe_fti": 1.0,
+                  "q_mean": 0.0} for s in range(25)]
+    stops, log = [], {}
+    check_paired_stops(pre, eval_rows, "mid", stops, log)
+    assert not any("frozen_q" in s for s in stops), f"paired Δq=0 却误触发：{stops}"
+    # 场景3：真实配对恶化（同 seeds Q 升 + success 降）→ 必须触发
+    eval_bad = [{"ep_seed": s, "success_native": 0, "oe_ms_peak": 1.0, "oe_fti": 1.0,
+                 "q_mean": 5.0} for s in range(25)]
+    stops2 = []
+    check_paired_stops(pre, eval_bad, "mid", stops2, {})
+    assert any("frozen_q" in s for s in stops2), f"真实配对恶化未触发：{stops2}"
+
+
 ALL = [test_zero_residual_matches_base, test_injection_shape_dtype,
        test_trust_region_projection, test_optimizer_updates_only_steering_critic,
-       test_log_fields_and_reproducibility]
+       test_log_fields_and_reproducibility, test_paired_rule_requires_common_seeds]
 
 if __name__ == "__main__":
     n_pass = 0

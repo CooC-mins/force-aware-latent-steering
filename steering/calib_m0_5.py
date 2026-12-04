@@ -22,8 +22,8 @@ import hydra
 from omegaconf import OmegaConf
 
 OmegaConf.register_new_resolver("eval", eval, replace=True)
-OmegaConf.register_new_resolver("round_up", math.ceil)
-OmegaConf.register_new_resolver("round_down", math.floor)
+OmegaConf.register_new_resolver("round_up", math.ceil, replace=True)
+OmegaConf.register_new_resolver("round_down", math.floor, replace=True)
 
 from env_utils import ObservationWrapperRobomimic, make_robomimic_env
 from stable_baselines3 import DSRL

@@ -1,0 +1,111 @@
+{
+  "results": {
+    "V0_chunk_c": {
+      "p_pos_train": 0.0589,
+      "val_mae": 0.53,
+      "val_pos_mae": 4.3777,
+      "zero_pos_mae": 4.8052,
+      "rho_chunk_val_all": 0.234,
+      "rho_chunk_val_pos": 0.308,
+      "top10pct_hit": 0.336,
+      "rho_ep_full_vs_oe_fti": 0.755,
+      "rho_ep_full_vs_oe_ms_peak": 0.731,
+      "rho_ep_early20_vs_oe_fti": 0.228,
+      "final_loss": 1.727196
+    },
+    "V1p_remaining_fti_proxy": {
+      "p_pos_train": 0.2551,
+      "val_mae": 0.4733,
+      "val_pos_mae": 1.2915,
+      "zero_pos_mae": 1.5622,
+      "rho_chunk_val_all": 0.532,
+      "rho_chunk_val_pos": 0.134,
+      "top10pct_hit": 0.446,
+      "rho_ep_full_vs_oe_fti": 0.618,
+      "rho_ep_full_vs_oe_ms_peak": 0.609,
+      "rho_ep_early20_vs_oe_fti": 0.77,
+      "final_loss": 0.207241
+    },
+    "V2a_exceed5N": {
+      "p_pos_train": 0.0102,
+      "val_mae": 0.0472,
+      "val_pos_mae": 0.475,
+      "zero_pos_mae": 1.0,
+      "rho_chunk_val_all": 0.168,
+      "rho_chunk_val_pos": null,
+      "top10pct_hit": 0.214,
+      "rho_ep_full_vs_oe_fti": 0.77,
+      "rho_ep_full_vs_oe_ms_peak": 0.737,
+      "rho_ep_early20_vs_oe_fti": 0.066,
+      "final_loss": 0.006299
+    },
+    "V2b_relu_c-5": {
+      "p_pos_train": 0.0102,
+      "val_mae": 1.3233,
+      "val_pos_mae": 5.419,
+      "zero_pos_mae": 8.1928,
+      "rho_chunk_val_all": 0.18,
+      "rho_chunk_val_pos": 0.251,
+      "top10pct_hit": 0.206,
+      "rho_ep_full_vs_oe_fti": 0.587,
+      "rho_ep_full_vs_oe_ms_peak": 0.532,
+      "rho_ep_early20_vs_oe_fti": 0.078,
+      "final_loss": 6.464636
+    },
+    "V3_clip10": {
+      "p_pos_train": 0.0589,
+      "val_mae": 0.2682,
+      "val_pos_mae": 2.5759,
+      "zero_pos_mae": 3.4384,
+      "rho_chunk_val_all": 0.204,
+      "rho_chunk_val_pos": 0.424,
+      "top10pct_hit": 0.326,
+      "rho_ep_full_vs_oe_fti": 0.835,
+      "rho_ep_full_vs_oe_ms_peak": 0.793,
+      "rho_ep_early20_vs_oe_fti": 0.134,
+      "final_loss": 0.252395
+    }
+  },
+  "counterfactual": {
+    "iters": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "cost_seq": [
+      0.17182599999999998,
+      0.228434,
+      0.19601999999999997,
+      0.15801800000000002,
+      0.164462
+    ],
+    "fti_seq": [
+      3.4172379999999993,
+      4.657256,
+      3.87532,
+      2.649236,
+      2.900766
+    ],
+    "target_fti": 3.6063,
+    "lam_asrun": [
+      1.0,
+      0.9997,
+      1.0,
+      0.9999,
+      0.9995,
+      0.9991
+    ],
+    "lam_fti_target3_61": [
+      1.0,
+      0.9981,
+      1.0086,
+      1.0113,
+      1.0017,
+      0.9947
+    ],
+    "fti_first_exceed_iter": 2
+  },
+  "rho_v1_proxy": 0.9736051021930479
+}

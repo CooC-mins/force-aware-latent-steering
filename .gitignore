@@ -36,3 +36,6 @@ steering_pilot_smoke/**
 Miniconda3-latest-Linux-x86_64.sh
 !steering_pilot_2026-12-04/pilot_compact.csv
 !steering_pilot_2026-12-04/STOP.json
+steering_d1_2026-12-04/**
+!steering_d1_2026-12-04/d1_summary.json
+!steering_d1_2026-12-04/lambda_counterfactual.csv

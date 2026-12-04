@@ -19,8 +19,8 @@ import hydra
 from omegaconf import OmegaConf
 
 OmegaConf.register_new_resolver("eval", eval, replace=True)
-OmegaConf.register_new_resolver("round_up", math.ceil)
-OmegaConf.register_new_resolver("round_down", math.floor)
+OmegaConf.register_new_resolver("round_up", math.ceil, replace=True)
+OmegaConf.register_new_resolver("round_down", math.floor, replace=True)
 
 from steering.train_m0 import M0Config, run_m0
 

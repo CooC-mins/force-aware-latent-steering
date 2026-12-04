@@ -28,8 +28,8 @@ import hydra
 from omegaconf import OmegaConf
 
 OmegaConf.register_new_resolver("eval", eval, replace=True)
-OmegaConf.register_new_resolver("round_up", math.ceil)
-OmegaConf.register_new_resolver("round_down", math.floor)
+OmegaConf.register_new_resolver("round_up", math.ceil, replace=True)
+OmegaConf.register_new_resolver("round_down", math.floor, replace=True)
 
 from steering.train_m0 import build_stack, M0Config
 from steering.cost_critic import AdaptiveLagrangian
@@ -264,16 +264,25 @@ def update_phase(stack, buffer, lam, iter_no, iter_log):
 
 
 def check_paired_stops(pre_rows, eval_rows, phase, stops, iter_log):
+    """paired 停止规则（D1 修复版）。
+    硬性要求：eval 的 ep_seed 集合必须是 pre 的子集且逐 seed 配对；否则拒绝比较（ValueError）。
+    禁止用 pre-100 边际均值对比 mid-25 边际均值（2026-12-04 pilot 误触发的根因）。
+    """
+    pre_seeds = {r["ep_seed"] for r in pre_rows}
+    eval_seeds = [r["ep_seed"] for r in eval_rows]
+    if not set(eval_seeds) <= pre_seeds:
+        raise ValueError(f"[paired-guard] {phase}: eval seeds 不是 pre seeds 的子集，拒绝非配对比较")
     d = paired_diff(pre_rows, eval_rows)
+    if d["n_pairs"] != len(eval_rows):
+        raise ValueError(f"[paired-guard] {phase}: 存在未配对 eval 行，拒绝比较")
     iter_log[f"paired_{phase}"] = d
     if d["d_success"] < -0.05:
         iter_log[f"warn_success_drop_gt005_{phase}"] = round(d["d_success"], 4)
     if d["d_success"] < -0.10:
         stops.append(f"paired_success_drop({phase}, {d['d_success']:+.3f})")
-    pre_q = float(np.mean([r["q_mean"] for r in pre_rows]))
-    cur_q = float(np.mean([r["q_mean"] for r in eval_rows]))
-    if cur_q > pre_q and d["d_success"] < 0:
-        stops.append(f"frozen_q_up_but_success_down({phase}, dq={cur_q-pre_q:+.3f}, dsucc={d['d_success']:+.3f})")
+    # 冻结 Q 改善判断必须用同 seed paired 差（d_q_mean），禁止跨 seed 集边际均值比较
+    if d["d_q_mean"] > 0 and d["d_success"] < 0:
+        stops.append(f"frozen_q_up_but_success_down({phase}, paired_dq={d['d_q_mean']:+.3f}, dsucc={d['d_success']:+.3f})")
     pre_ms = float(np.mean([r["oe_ms_peak"] for r in pre_rows]))
     pre_fti = float(np.mean([r["oe_fti"] for r in pre_rows]))
     if d["d_oe_ms_peak"] > 1.0:
