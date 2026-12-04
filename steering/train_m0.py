@@ -12,6 +12,11 @@
 
 红线：Δ 只作用于 DDIM 初始噪声；env.step 语义与执行动作生成路径不变（非 action filter）；
 力指标仅用 obj×peg（oe）口径。
+
+附注（2026-12-04 v4a 规则写死处）：正式 pilot 序列的缓冲/训练规则以 steering/pilot_v4a_run.py
+为准——缓冲 cap 800 episodes recency FIFO；critic 固定步数 minibatch（步数不随缓冲增长）；
+固定验证集（warmup+iter1 episode 池 20%，冻结终身，chunks 不跨 train/val）；
+seeds 三段不相交（eval 60000 / warmup 61000 / train 62000+）。本文件保持 M0 最小闭环不变。
 """
 import json
 import time
