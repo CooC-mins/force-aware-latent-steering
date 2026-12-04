@@ -1,0 +1,111 @@
+{
+  "paired_post": {
+    "n_pairs": 100,
+    "d_success": {
+      "point": 0.0,
+      "ci95": [
+        -0.07,
+        0.07
+      ],
+      "cross0": true
+    },
+    "d_oe_ms_peak": {
+      "point": -1.774416,
+      "ci95": [
+        -3.742892725000001,
+        0.14353697499999882
+      ],
+      "cross0": true
+    },
+    "d_oe_fti": {
+      "point": -1.2203149999999994,
+      "ci95": [
+        -3.7571117999999997,
+        0.7231123249999981
+      ],
+      "cross0": true
+    },
+    "d_q_mean": {
+      "point": -0.31474000000000013,
+      "ci95": [
+        -5.56828035,
+        5.271520899999997
+      ],
+      "cross0": true
+    }
+  },
+  "iter_trajectory": [
+    {
+      "iter": 1,
+      "train_success": 0.68,
+      "realized_fti": 3.4172379999999993,
+      "fti_dev_from_target": -0.1928,
+      "lambda_pre": 1.0,
+      "lambda_post": 0.99807238,
+      "d_lambda": -0.001928,
+      "sat_rate": 0.866735,
+      "critic_val_mae": 2.384509,
+      "critic_val_naive_mae": 2.68218,
+      "val_beats_naive": true,
+      "train_q_mean": -26.604414000000002,
+      "norm_pre_mean": 0.0,
+      "norm_pre_p90": 0.0,
+      "norm_post_mean": 0.0,
+      "norm_post_p90": 0.0
+    },
+    {
+      "iter": 2,
+      "train_success": 0.8,
+      "realized_fti": 13.797821999999998,
+      "fti_dev_from_target": 10.1878,
+      "lambda_pre": 0.99807238,
+      "lambda_post": 1.0999506,
+      "d_lambda": 0.101878,
+      "sat_rate": 0.996509,
+      "critic_val_mae": 9.076323,
+      "critic_val_naive_mae": 7.359345,
+      "val_beats_naive": false,
+      "train_q_mean": -19.868164,
+      "norm_pre_mean": 0.27169554,
+      "norm_pre_p90": 0.31479270000000004,
+      "norm_post_mean": 0.24828175999999996,
+      "norm_post_p90": 0.25
+    },
+    {
+      "iter": 3,
+      "train_success": 0.74,
+      "realized_fti": 5.347816,
+      "fti_dev_from_target": 1.7378,
+      "lambda_pre": 1.0999506,
+      "lambda_post": 1.11732876,
+      "d_lambda": 0.017378,
+      "sat_rate": 0.958817,
+      "critic_val_mae": 6.889367,
+      "critic_val_naive_mae": 5.974129,
+      "val_beats_naive": false,
+      "train_q_mean": -20.310464,
+      "norm_pre_mean": 0.38410924,
+      "norm_pre_p90": 0.4387813,
+      "norm_post_mean": 0.25,
+      "norm_post_p90": 0.25
+    },
+    {
+      "iter": 4,
+      "train_success": 0.62,
+      "realized_fti": 8.278122,
+      "fti_dev_from_target": 4.6681,
+      "lambda_pre": 1.11732876,
+      "lambda_post": 1.1640099799999999,
+      "d_lambda": 0.046681,
+      "sat_rate": 0.954351,
+      "critic_val_mae": 7.531501,
+      "critic_val_naive_mae": 5.872469,
+      "val_beats_naive": false,
+      "train_q_mean": -29.28682,
+      "norm_pre_mean": 0.29259034,
+      "norm_pre_p90": 0.3554677,
+      "norm_post_mean": 0.24629136,
+      "norm_post_p90": 0.25
+    }
+  ]
+}

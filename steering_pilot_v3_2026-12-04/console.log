@@ -1,0 +1,22 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[2026-12-04 21:05:39,979][robosuite_logs][WARNING] - No private macro file found!
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[2026-12-04 21:05:39,979][robosuite_logs][WARNING] - It is recommended to use a private macro file
+[robosuite WARNING] To setup, run: python /data/miniconda/envs/dsrl/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[2026-12-04 21:05:39,979][robosuite_logs][WARNING] - To setup, run: python /data/miniconda/envs/dsrl/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py
+[2026-12-04 21:05:39,989][OpenGL.platform.ctypesloader][INFO] - Failed to load library ( 'libOpenGL.so.0' ): libOpenGL.so.0: cannot open shared object file: No such file or directory
+[2026-12-04 21:05:39,991][OpenGL.acceleratesupport][INFO] - No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
+[2026-12-04 21:05:40,002][OpenGL.platform.ctypesloader][INFO] - Failed to load library ( 'libOpenGL.so.0' ): libOpenGL.so.0: cannot open shared object file: No such file or directory
+Created environment with name NutAssemblySquare
+Action size is 7
+[2026-12-04 21:05:43,862][root][INFO] - Number of network parameters: 2305212
+[2026-12-04 21:05:44,035][root][INFO] - Actor weights not found. Using pre-trained weights!
+[2026-12-04 21:05:44,036][root][INFO] - Loaded base policy weights from ./dppo/log/robomimic-pretrain/square/square_pre_diffusion_mlp_ta4_td100_ddim-100steps/2025-04-11_19-13-26_44/checkpoint/state_3000.pt
+[pre-eval] n=100 success=0.690 oe_ms_peak=9.12 oe_fti=3.61
+[iter 1] succ=0.680 fti=3.417 lam=0.9981 sat=0.867 val_mae=2.384509 naive=2.68218 elapsed=1367s
+[iter 2] succ=0.800 fti=13.798 lam=1.1000 sat=0.997 val_mae=9.076323 naive=7.359345 elapsed=1828s
+[iter 3] succ=0.740 fti=5.348 lam=1.1173 sat=0.959 val_mae=6.889367 naive=5.974129 elapsed=2297s
+[iter 4] succ=0.620 fti=8.278 lam=1.1640 sat=0.954 val_mae=7.531501 naive=5.872469 elapsed=2767s
+[STOP] critic_val_worse_than_naive_x3(iter4)
+[post-eval] n=100 success=0.690 (Δ+0.000) oe_ms_peak=7.35 (Δ-1.77) oe_fti=2.39 (Δ-1.22)
+[PILOT v3 DONE] elapsed=3684s stops=['critic_val_worse_than_naive_x3(iter4)']
