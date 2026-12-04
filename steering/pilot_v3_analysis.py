@@ -83,7 +83,7 @@ def main():
     lines = []
     A = lines.append
     A("# Steering Pilot v3 归档分析（单变量 trust_region 0.5→0.25）\n")
-    A("**定性结论（预注册措辞）：方向首次转正，但动力学不稳定；A 路径（缩 trust region）关闭。**\n")
+    A("**定性结论（预注册措辞）：点估计方向首次转正，但动力学不稳定，不构成稳定信号，不进入 5-seed；步长假说排除（tr 减半不改振荡形态）。**\n")
     A(f"- 归档日期：2026-12-04；代码 commit：`{commit}`（运行时代码 = commit 66b53f3 锁定版）")
     A(f"- 配置：trust_region={hdr['trust_region']}（v3 唯一改动），其余与 v2 相同："
       f"cost_target={hdr['cost_target']}，λ_lr={hdr['lam_lr']}，普通MSE critic/{hdr['critic_updates']}更新，"
@@ -128,8 +128,8 @@ def main():
     A("描述性事实：v2 的 iter5 参数（mid-eval Δfti=−5.07）与本轮 iter4 参数同呈改善方向，而 v2 的 iter6 单次批量更新将其反转——"
       "**失稳源头指向「每 iter 一次的批量 steering 更新」本身**，而非 critic 标签或 λ 规则。\n")
     A("## 4. 结论与后续（用户已批准）\n")
-    A("- 方向首次转正但不稳定 → **不构成「稳定且方向正确」信号，不进 5-seed**（预注册硬性规则）；")
-    A("- **A 路径关闭**：不再换 trust region 第三档；")
+    A("- 点估计方向首次转正但不稳定 → **不构成「稳定且方向正确」信号，不进 5-seed**（预注册硬性规则）；")
+    A("- **步长假说排除（tr 减半不改振荡形态）**：不再换 trust region 第三档；")
     A("- 下一步 = Pilot v4a（B 路径，稳定化三改动）：① 缓冲跨 iter 累积 cap 800 episodes recency FIFO；"
       "② 独立 warmup seeds 61000–61099 跑 100 eps 只训 critic（不碰 pre-eval 数据）；"
       "③ 每 iter critic 固定步数 = 2×v3（400 步）minibatch 采样，不随缓冲增长。EMA 不开（v4a 失败归因后由 v4b 单独加）。"

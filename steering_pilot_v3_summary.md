@@ -1,8 +1,8 @@
 # Steering Pilot v3 归档分析（单变量 trust_region 0.5→0.25）
 
-**定性结论（预注册措辞）：方向首次转正，但动力学不稳定；A 路径（缩 trust region）关闭。**
+**定性结论（预注册措辞）：点估计方向首次转正，但动力学不稳定，不构成稳定信号，不进入 5-seed；步长假说排除（tr 减半不改振荡形态）。**
 
-- 归档日期：2026-12-04；代码 commit：`66b53f3`（运行时代码 = commit 66b53f3 锁定版）
+- 归档日期：2026-12-04；代码 commit：`2918823`（运行时代码 = commit 66b53f3 锁定版）
 - 配置：trust_region=0.25（v3 唯一改动），其余与 v2 相同：cost_target=3.61，λ_lr=0.01，普通MSE critic/200更新，steering/100更新，lr=0.0003，+10mm/baseline seed1
 - 规模：pre 100 + train 4 iter × 50 + post 100 = 400 eps；用时 2767s ≈ 0.77h（≈1.3元）
 - 停止原因：`critic_val_worse_than_naive_x3(iter4)`（iter 4 起 critic val MAE 连续 3 次不优于 naive；iter 5 未执行故无 mid-eval 数据）
@@ -49,8 +49,8 @@
 
 ## 4. 结论与后续（用户已批准）
 
-- 方向首次转正但不稳定 → **不构成「稳定且方向正确」信号，不进 5-seed**（预注册硬性规则）；
-- **A 路径关闭**：不再换 trust region 第三档；
+- 点估计方向首次转正但不稳定 → **不构成「稳定且方向正确」信号，不进 5-seed**（预注册硬性规则）；
+- **步长假说排除（tr 减半不改振荡形态）**：不再换 trust region 第三档；
 - 下一步 = Pilot v4a（B 路径，稳定化三改动）：① 缓冲跨 iter 累积 cap 800 episodes recency FIFO；② 独立 warmup seeds 61000–61099 跑 100 eps 只训 critic（不碰 pre-eval 数据）；③ 每 iter critic 固定步数 = 2×v3（400 步）minibatch 采样，不随缓冲增长。EMA 不开（v4a 失败归因后由 v4b 单独加）。trust_region=0.25、steering/λ/停止规则/配对评估协议全部不动。
 
 ## 5. 产物清单与 checksums
