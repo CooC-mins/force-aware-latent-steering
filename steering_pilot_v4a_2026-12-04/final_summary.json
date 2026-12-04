@@ -1,0 +1,31 @@
+{
+  "type": "final",
+  "pre": {
+    "n": 100,
+    "success": 0.69,
+    "oe_ms_peak": 9.122768999999998,
+    "oe_fti": 3.606276,
+    "q_mean": -26.499975000000003,
+    "cost_mean": 0.18578299999999998
+  },
+  "post": {
+    "n": 100,
+    "success": 0.68,
+    "oe_ms_peak": 7.5915740000000005,
+    "oe_fti": 2.413713,
+    "q_mean": -26.824143,
+    "cost_mean": 0.14121899999999998
+  },
+  "paired": {
+    "n_pairs": 100,
+    "d_success": -0.01,
+    "d_oe_ms_peak": -1.5311949999999999,
+    "d_oe_fti": -1.192563,
+    "d_q_mean": -0.3241680000000005
+  },
+  "iters_completed": 7,
+  "lambda_final": 1.08224248,
+  "fti_amplitude_A": 7.9475,
+  "A_pass_line": 5.2,
+  "elapsed_s": 5329.6
+}
