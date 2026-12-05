@@ -1,0 +1,823 @@
+{
+  "seed": 20261205,
+  "device": "cuda:0",
+  "tasks": {
+    "t1_label_min": 0.0,
+    "t1": {
+      "losses": {
+        "mse": {
+          "folds": {
+            "v2": {
+              "train_runs": [
+                "v3",
+                "v4a",
+                "v5"
+              ],
+              "n_train": 100000,
+              "n_val": 30000,
+              "val_mae": 8.465538,
+              "naive_mae": 7.465561,
+              "ratio": 1.1339,
+              "spearman_rho": 0.3718,
+              "val_ratio_curve": [
+                1.0845,
+                1.1099,
+                1.1373,
+                1.1133,
+                1.0876,
+                1.1035,
+                1.1013,
+                1.1227,
+                1.1005,
+                1.1143,
+                1.1294,
+                1.1046,
+                1.1198,
+                1.1169,
+                1.1205,
+                1.1379,
+                1.1255,
+                1.1385,
+                1.1351,
+                1.1339
+              ],
+              "final_loss": 233.678864,
+              "pairwise": null
+            },
+            "v3": {
+              "train_runs": [
+                "v2",
+                "v4a",
+                "v5"
+              ],
+              "n_train": 110000,
+              "n_val": 20000,
+              "val_mae": 8.054174,
+              "naive_mae": 7.431605,
+              "ratio": 1.0838,
+              "spearman_rho": 0.413,
+              "val_ratio_curve": [
+                1.1035,
+                1.1151,
+                1.1159,
+                1.0878,
+                1.1062,
+                1.1108,
+                1.0881,
+                1.12,
+                1.0504,
+                1.0963,
+                1.0579,
+                1.052,
+                1.0681,
+                1.0651,
+                1.095,
+                1.0567,
+                1.0461,
+                1.0697,
+                1.0682,
+                1.0838
+              ],
+              "final_loss": 508.018616,
+              "pairwise": null
+            },
+            "v4a": {
+              "train_runs": [
+                "v2",
+                "v3",
+                "v5"
+              ],
+              "n_train": 85000,
+              "n_val": 45000,
+              "val_mae": 6.731245,
+              "naive_mae": 6.100062,
+              "ratio": 1.1035,
+              "spearman_rho": 0.3611,
+              "val_ratio_curve": [
+                1.1353,
+                1.2348,
+                1.2039,
+                1.239,
+                1.1762,
+                1.1619,
+                1.163,
+                1.1708,
+                1.1231,
+                1.1434,
+                1.1465,
+                1.1489,
+                1.1693,
+                1.135,
+                1.1538,
+                1.1467,
+                1.1173,
+                1.1002,
+                1.107,
+                1.1035
+              ],
+              "final_loss": 473.870575,
+              "pairwise": null
+            },
+            "v5": {
+              "train_runs": [
+                "v2",
+                "v3",
+                "v4a"
+              ],
+              "n_train": 95000,
+              "n_val": 35000,
+              "val_mae": 7.237302,
+              "naive_mae": 8.113661,
+              "ratio": 0.892,
+              "spearman_rho": 0.4568,
+              "val_ratio_curve": [
+                0.9824,
+                0.9724,
+                0.9725,
+                0.9358,
+                0.9435,
+                0.9234,
+                0.9118,
+                0.9288,
+                0.9236,
+                0.9225,
+                0.9325,
+                0.9293,
+                0.9191,
+                0.9213,
+                0.9158,
+                0.9131,
+                0.928,
+                0.891,
+                0.9051,
+                0.892
+              ],
+              "final_loss": 165.559174,
+              "pairwise": null
+            }
+          },
+          "source": "d2_2026-12-05/d2_results.json modules.m1（原预注册结果，未重跑）",
+          "pairwise_note": "D2 仅存档标量指标未存档 val 预测，MSE 的 pairwise ranking 不可得；闸门 0 仅依赖 Huber/log-label，不受影响。"
+        },
+        "huber": {
+          "folds": {
+            "v2": {
+              "train_runs": [
+                "v3",
+                "v4a",
+                "v5"
+              ],
+              "n_train": 100000,
+              "n_val": 30000,
+              "val_mae": 5.026476,
+              "naive_mae": 7.465561,
+              "ratio": 0.6733,
+              "spearman_rho": 0.6113,
+              "val_ratio_curve": [
+                0.6607,
+                0.6539,
+                0.6524,
+                0.6512,
+                0.6508,
+                0.6488,
+                0.6485,
+                0.648,
+                0.6467,
+                0.6479,
+                0.6501,
+                0.6535,
+                0.6519,
+                0.6537,
+                0.6568,
+                0.6603,
+                0.6652,
+                0.6654,
+                0.6672,
+                0.6733
+              ],
+              "final_loss": 2.419633,
+              "seed": 20273326,
+              "pairwise": {
+                "n_pairs": 1000000,
+                "n_valid": 524826,
+                "tie_frac": 0.475174,
+                "acc": 0.826661,
+                "ci_lo": 0.825692,
+                "ci_hi": 0.827684,
+                "boot_B": 1000
+              }
+            },
+            "v3": {
+              "train_runs": [
+                "v2",
+                "v4a",
+                "v5"
+              ],
+              "n_train": 110000,
+              "n_val": 20000,
+              "val_mae": 4.447033,
+              "naive_mae": 7.431606,
+              "ratio": 0.5984,
+              "spearman_rho": 0.6317,
+              "val_ratio_curve": [
+                0.6125,
+                0.6086,
+                0.6082,
+                0.6075,
+                0.6054,
+                0.6035,
+                0.6072,
+                0.6058,
+                0.6082,
+                0.606,
+                0.6011,
+                0.6017,
+                0.6031,
+                0.6023,
+                0.5989,
+                0.6,
+                0.6008,
+                0.599,
+                0.5996,
+                0.5984
+              ],
+              "final_loss": 2.817519,
+              "seed": 20318466,
+              "pairwise": {
+                "n_pairs": 1000000,
+                "n_valid": 483801,
+                "tie_frac": 0.516199,
+                "acc": 0.856075,
+                "ci_lo": 0.85505,
+                "ci_hi": 0.85702,
+                "boot_B": 1000
+              }
+            },
+            "v4a": {
+              "train_runs": [
+                "v2",
+                "v3",
+                "v5"
+              ],
+              "n_train": 85000,
+              "n_val": 45000,
+              "val_mae": 2.70248,
+              "naive_mae": 6.100064,
+              "ratio": 0.443,
+              "spearman_rho": 0.6096,
+              "val_ratio_curve": [
+                0.3568,
+                0.3558,
+                0.3627,
+                0.3765,
+                0.39,
+                0.4039,
+                0.4067,
+                0.411,
+                0.4196,
+                0.416,
+                0.4162,
+                0.4244,
+                0.4258,
+                0.4221,
+                0.4283,
+                0.432,
+                0.4333,
+                0.4355,
+                0.4367,
+                0.443
+              ],
+              "final_loss": 2.74655,
+              "seed": 20330384,
+              "pairwise": {
+                "n_pairs": 1000000,
+                "n_valid": 493109,
+                "tie_frac": 0.506891,
+                "acc": 0.838628,
+                "ci_lo": 0.837525,
+                "ci_hi": 0.839689,
+                "boot_B": 1000
+              }
+            },
+            "v5": {
+              "train_runs": [
+                "v2",
+                "v3",
+                "v4a"
+              ],
+              "n_train": 95000,
+              "n_val": 35000,
+              "val_mae": 5.366181,
+              "naive_mae": 8.113661,
+              "ratio": 0.6614,
+              "spearman_rho": 0.6165,
+              "val_ratio_curve": [
+                0.6771,
+                0.6748,
+                0.6719,
+                0.6704,
+                0.6686,
+                0.6656,
+                0.6647,
+                0.6647,
+                0.6628,
+                0.6637,
+                0.6604,
+                0.6611,
+                0.6611,
+                0.6598,
+                0.66,
+                0.6597,
+                0.6596,
+                0.6609,
+                0.6611,
+                0.6614
+              ],
+              "final_loss": 2.36301,
+              "seed": 20295404,
+              "pairwise": {
+                "n_pairs": 1000000,
+                "n_valid": 462022,
+                "tie_frac": 0.537978,
+                "acc": 0.855959,
+                "ci_lo": 0.854965,
+                "ci_hi": 0.856942,
+                "boot_B": 1000
+              }
+            }
+          },
+          "median_pairwise_acc": 0.847294,
+          "median_rho": 0.6139,
+          "gate_conds": {
+            "all_ratio_lt1": true,
+            "median_acc_ge_0p60": true,
+            "all_ci_lo_gt_0p5": true
+          }
+        },
+        "loglabel": {
+          "folds": {
+            "v2": {
+              "train_runs": [
+                "v3",
+                "v4a",
+                "v5"
+              ],
+              "n_train": 100000,
+              "n_val": 30000,
+              "val_mae": 5.567111,
+              "naive_mae": 7.465561,
+              "ratio": 0.7457,
+              "spearman_rho": 0.6281,
+              "val_ratio_curve": [
+                0.6621,
+                0.6551,
+                0.6498,
+                0.6439,
+                0.6457,
+                0.6481,
+                0.6554,
+                0.6542,
+                0.6684,
+                0.6772,
+                0.6911,
+                0.6972,
+                0.7154,
+                0.7283,
+                0.7471,
+                0.7162,
+                0.7296,
+                0.7358,
+                0.7164,
+                0.7457
+              ],
+              "final_loss": 0.113326,
+              "seed": 20330406,
+              "pairwise": {
+                "n_pairs": 1000000,
+                "n_valid": 524826,
+                "tie_frac": 0.475174,
+                "acc": 0.836113,
+                "ci_lo": 0.835061,
+                "ci_hi": 0.837118,
+                "boot_B": 1000
+              }
+            },
+            "v3": {
+              "train_runs": [
+                "v2",
+                "v4a",
+                "v5"
+              ],
+              "n_train": 110000,
+              "n_val": 20000,
+              "val_mae": 4.777423,
+              "naive_mae": 7.431606,
+              "ratio": 0.6429,
+              "spearman_rho": 0.6264,
+              "val_ratio_curve": [
+                0.6227,
+                0.6157,
+                0.6122,
+                0.617,
+                0.6123,
+                0.6177,
+                0.6218,
+                0.6168,
+                0.6157,
+                0.611,
+                0.6241,
+                0.6281,
+                0.6313,
+                0.6351,
+                0.6289,
+                0.633,
+                0.6474,
+                0.6389,
+                0.6416,
+                0.6429
+              ],
+              "final_loss": 0.149907,
+              "seed": 20349092,
+              "pairwise": {
+                "n_pairs": 1000000,
+                "n_valid": 483801,
+                "tie_frac": 0.516199,
+                "acc": 0.855831,
+                "ci_lo": 0.854868,
+                "ci_hi": 0.856799,
+                "boot_B": 1000
+              }
+            },
+            "v4a": {
+              "train_runs": [
+                "v2",
+                "v3",
+                "v5"
+              ],
+              "n_train": 85000,
+              "n_val": 45000,
+              "val_mae": 3.209521,
+              "naive_mae": 6.100064,
+              "ratio": 0.5261,
+              "spearman_rho": 0.5778,
+              "val_ratio_curve": [
+                0.3827,
+                0.3902,
+                0.4177,
+                0.438,
+                0.4385,
+                0.4509,
+                0.4763,
+                0.4501,
+                0.4751,
+                0.4851,
+                0.4843,
+                0.4906,
+                0.475,
+                0.5115,
+                0.4856,
+                0.539,
+                0.5459,
+                0.5608,
+                0.5388,
+                0.5261
+              ],
+              "final_loss": 0.130059,
+              "seed": 20331992,
+              "pairwise": {
+                "n_pairs": 1000000,
+                "n_valid": 493109,
+                "tie_frac": 0.506891,
+                "acc": 0.819032,
+                "ci_lo": 0.817961,
+                "ci_hi": 0.820135,
+                "boot_B": 1000
+              }
+            },
+            "v5": {
+              "train_runs": [
+                "v2",
+                "v3",
+                "v4a"
+              ],
+              "n_train": 95000,
+              "n_val": 35000,
+              "val_mae": 5.736812,
+              "naive_mae": 8.113661,
+              "ratio": 0.7071,
+              "spearman_rho": 0.6024,
+              "val_ratio_curve": [
+                0.6849,
+                0.6756,
+                0.6703,
+                0.6703,
+                0.6718,
+                0.6749,
+                0.6759,
+                0.6754,
+                0.6767,
+                0.6807,
+                0.6872,
+                0.6833,
+                0.6929,
+                0.6949,
+                0.6932,
+                0.6974,
+                0.6991,
+                0.7022,
+                0.7089,
+                0.7071
+              ],
+              "final_loss": 0.132394,
+              "seed": 20332829,
+              "pairwise": {
+                "n_pairs": 1000000,
+                "n_valid": 462022,
+                "tie_frac": 0.537978,
+                "acc": 0.84609,
+                "ci_lo": 0.845098,
+                "ci_hi": 0.847103,
+                "boot_B": 1000
+              }
+            }
+          },
+          "median_pairwise_acc": 0.841101,
+          "median_rho": 0.6144,
+          "gate_conds": {
+            "all_ratio_lt1": true,
+            "median_acc_ge_0p60": true,
+            "all_ci_lo_gt_0p5": true
+          }
+        }
+      },
+      "gate0": {
+        "rule": "Huber 或 log-label 满足：① 4 折 ratio 全<1；② pairwise acc 中位数 ≥0.60；③ 逐折 CI 下限 >0.5 → 通过（任一条件不满足→不通过）。基于实测判定。",
+        "per_loss_pass": {
+          "huber": true,
+          "loglabel": true
+        },
+        "pass": true
+      }
+    },
+    "t2": {
+      "pooled": {
+        "n": 130000,
+        "spearman_rho_dn_label": 0.0326
+      },
+      "per_run": {
+        "v2": {
+          "n": 30000,
+          "tr": 0.5,
+          "spearman_rho_dn_label": 0.0179,
+          "dn_mean": 0.414913,
+          "dn_p50": 0.5,
+          "dn_p90": 0.5,
+          "dn_max": 0.5,
+          "frac_dn_eq0": 0.1667,
+          "bins_by_norm_ratio": {
+            "r_eq_0": {
+              "n": 5000,
+              "label_mean": 1.3784,
+              "label_median": 0.0,
+              "label_p90": 4.9451
+            },
+            "r_le_1": {
+              "n": 24230,
+              "label_mean": 5.7247,
+              "label_median": 0.0,
+              "label_p90": 6.0511
+            },
+            "r_gt_1": {
+              "n": 770,
+              "label_mean": 6.5373,
+              "label_median": 0.0,
+              "label_p90": 5.049
+            }
+          },
+          "episode": {
+            "n_ep": 300,
+            "spearman_rho_epdn_epfti": 0.0034,
+            "ep_fti_mean": 8.7059,
+            "ep_fti_std": 35.4199
+          }
+        },
+        "v3": {
+          "n": 20000,
+          "tr": 0.25,
+          "spearman_rho_dn_label": 0.0012,
+          "dn_mean": 0.186636,
+          "dn_p50": 0.25,
+          "dn_p90": 0.25,
+          "dn_max": 0.25,
+          "frac_dn_eq0": 0.25,
+          "bins_by_norm_ratio": {
+            "r_eq_0": {
+              "n": 5000,
+              "label_mean": 1.3784,
+              "label_median": 0.0,
+              "label_p90": 4.9451
+            },
+            "r_le_1": {
+              "n": 14562,
+              "label_mean": 5.7558,
+              "label_median": 0.0,
+              "label_p90": 5.1867
+            },
+            "r_gt_1": {
+              "n": 438,
+              "label_mean": 5.5554,
+              "label_median": 0.0,
+              "label_p90": 3.5193
+            }
+          },
+          "episode": {
+            "n_ep": 200,
+            "spearman_rho_epdn_epfti": -0.1057,
+            "ep_fti_mean": 7.7102,
+            "ep_fti_std": 37.3939
+          }
+        },
+        "v4a": {
+          "n": 45000,
+          "tr": 0.25,
+          "spearman_rho_dn_label": -0.0116,
+          "dn_mean": 0.166218,
+          "dn_p50": 0.25,
+          "dn_p90": 0.25,
+          "dn_max": 0.25,
+          "frac_dn_eq0": 0.3333,
+          "bins_by_norm_ratio": {
+            "r_eq_0": {
+              "n": 15000,
+              "label_mean": 2.8831,
+              "label_median": 0.0,
+              "label_p90": 4.008
+            },
+            "r_le_1": {
+              "n": 29040,
+              "label_mean": 1.9469,
+              "label_median": 0.0,
+              "label_p90": 3.0591
+            },
+            "r_gt_1": {
+              "n": 960,
+              "label_mean": 2.1579,
+              "label_median": 0.0,
+              "label_p90": 3.1161
+            }
+          },
+          "episode": {
+            "n_ep": 450,
+            "spearman_rho_epdn_epfti": -0.028,
+            "ep_fti_mean": 4.4587,
+            "ep_fti_std": 21.3752
+          }
+        },
+        "v5": {
+          "n": 35000,
+          "tr": 0.25,
+          "spearman_rho_dn_label": -0.0004,
+          "dn_mean": 0.09942,
+          "dn_p50": 0.116286,
+          "dn_p90": 0.215789,
+          "dn_max": 0.25,
+          "frac_dn_eq0": 0.4286,
+          "bins_by_norm_ratio": {
+            "r_eq_0": {
+              "n": 15000,
+              "label_mean": 3.177,
+              "label_median": 0.0,
+              "label_p90": 3.5326
+            },
+            "r_le_0p5": {
+              "n": 4477,
+              "label_mean": 4.6897,
+              "label_median": 0.0,
+              "label_p90": 4.3344
+            },
+            "r_le_1": {
+              "n": 15487,
+              "label_mean": 8.1642,
+              "label_median": 0.0,
+              "label_p90": 4.5577
+            },
+            "r_gt_1": {
+              "n": 36,
+              "label_mean": 26.4318,
+              "label_median": 0.1151,
+              "label_p90": 8.0675
+            }
+          },
+          "episode": {
+            "n_ep": 350,
+            "spearman_rho_epdn_epfti": 0.0511,
+            "ep_fti_mean": 9.4164,
+            "ep_fti_std": 75.2339
+          }
+        }
+      },
+      "per_run_iter_stratified": {
+        "v2": {
+          "buffer_iter_02.npz": {
+            "n": 5000,
+            "rho": 0.07,
+            "dn_mean": 0.49742
+          },
+          "buffer_iter_03.npz": {
+            "n": 5000,
+            "rho": -0.0176,
+            "dn_mean": 0.499612
+          },
+          "buffer_iter_04.npz": {
+            "n": 5000,
+            "rho": 0.0046,
+            "dn_mean": 0.496953
+          },
+          "buffer_iter_05.npz": {
+            "n": 5000,
+            "rho": -0.0726,
+            "dn_mean": 0.497067
+          },
+          "buffer_iter_06.npz": {
+            "n": 5000,
+            "rho": -0.0915,
+            "dn_mean": 0.498428
+          }
+        },
+        "v3": {
+          "buffer_iter_02.npz": {
+            "n": 5000,
+            "rho": 0.0582,
+            "dn_mean": 0.249111
+          },
+          "buffer_iter_03.npz": {
+            "n": 5000,
+            "rho": 0.0267,
+            "dn_mean": 0.25
+          },
+          "buffer_iter_04.npz": {
+            "n": 5000,
+            "rho": -0.1112,
+            "dn_mean": 0.247433
+          }
+        },
+        "v4a": {
+          "buffer_iter_02.npz": {
+            "n": 5000,
+            "rho": -0.0126,
+            "dn_mean": 0.24965
+          },
+          "buffer_iter_03.npz": {
+            "n": 5000,
+            "rho": -0.0269,
+            "dn_mean": 0.248421
+          },
+          "buffer_iter_04.npz": {
+            "n": 5000,
+            "rho": 0.0538,
+            "dn_mean": 0.249336
+          },
+          "buffer_iter_05.npz": {
+            "n": 5000,
+            "rho": 0.0,
+            "dn_mean": 0.24967
+          },
+          "buffer_iter_06.npz": {
+            "n": 5000,
+            "rho": 0.034,
+            "dn_mean": 0.249414
+          },
+          "buffer_iter_07.npz": {
+            "n": 5000,
+            "rho": -0.0048,
+            "dn_mean": 0.249472
+          }
+        },
+        "v5": {
+          "buffer_iter_02.npz": {
+            "n": 5000,
+            "rho": -0.1583,
+            "dn_mean": 0.118959
+          },
+          "buffer_iter_03.npz": {
+            "n": 5000,
+            "rho": -0.221,
+            "dn_mean": 0.161872
+          },
+          "buffer_iter_04.npz": {
+            "n": 5000,
+            "rho": 0.0792,
+            "dn_mean": 0.195074
+          },
+          "buffer_iter_05.npz": {
+            "n": 5000,
+            "rho": 0.2609,
+            "dn_mean": 0.220034
+          }
+        }
+      },
+      "note": "观测性分析：obs 特征未控制，iter 间 steering 参数漂移构成混淆；分层（逐 run×iter）ρ 用于展示混淆存在，不作因果解释。"
+    }
+  },
+  "elapsed_s": 128.3
+}

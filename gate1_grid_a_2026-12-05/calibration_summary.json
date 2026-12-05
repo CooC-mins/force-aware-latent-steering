@@ -1,0 +1,41 @@
+{
+  "outdir": "gate1_grid_a_2026-12-05",
+  "eval_seeds": "50000-50049",
+  "offset": "+10mm",
+  "arm": "baseline",
+  "bounds": [
+    0.3,
+    0.8
+  ],
+  "per_seed": {
+    "seed2": {
+      "n_eps": 50,
+      "n_expected": 50,
+      "missing_seeds": [],
+      "success_mean": 0.6,
+      "in_bounds": true
+    },
+    "seed3": {
+      "n_eps": 50,
+      "n_expected": 50,
+      "missing_seeds": [],
+      "success_mean": 0.74,
+      "in_bounds": true
+    },
+    "seed4": {
+      "n_eps": 50,
+      "n_expected": 50,
+      "missing_seeds": [],
+      "success_mean": 0.78,
+      "in_bounds": true
+    },
+    "seed5": {
+      "n_eps": 50,
+      "n_expected": 50,
+      "missing_seeds": [],
+      "success_mean": 0.84,
+      "in_bounds": false
+    }
+  },
+  "calibration_pass": false
+}
