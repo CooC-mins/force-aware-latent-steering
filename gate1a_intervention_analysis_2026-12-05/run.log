@@ -1,0 +1,24 @@
+== loading 35 jsonl ==
+episode fields: ['seed', 'arm', 'filter', 'threshold', 'ep_seed', 'dx_m', 'init_state_hash', 'success_native', 'first_success_env_step', 'first_success_chunk', 'oe_ms_peak', 'oe_sum_peak', 'oe_fti', 'contact_steps', 'ge_flag', 'ge_peak', 'n_intervened', 'intervention_rate_all', 'intervention_rate_contact', 'int_dnorm_mean', 'int_df_mean', 'int_ineffective_rate', 'exceed_steps', 'exceed_rate', 'n_steps', 'steps']
+step tuple fields: ['oe_sum_pre', 'oe_sum_post', 'oe_ms_post', 'ge_ms_post', 'intervened', 'type', 'diff_norm', 'eef_step_mm', 'oe_normal', 'succ_i']
+intervention-marker reconstruction: hard mismatches=0, rounding-boundary(|pre-T|<=0.0005)=1
+n_intervened field mismatches: 0
+pairing complete: True total eps: 3500 pairs/seed: {'1': 100, '2': 100, '3': 100, '4': 100, '5': 100}
+source checksums: 39 / 39 checked; mismatched: [] missing: []
+frozen delta-success verification all_match: True
+frozen intervention_stats (all-step rate) match: True
+wrote paired_episode_transitions.jsonl: 3000 rows
+== coverage done ==
+== transitions done; (n01-n10)/N == frozen delta-success for main arms ==
+== decomposition done ==
+== consistency audit done ==
+== timing done ==
+== fig1 done ==
+== fig2 done ==
+== intervention_results.json written ==
+== manifest written ==
+ANALYSIS CORE DONE
+== intervention_report.md written ==
+== product checksums written ==
+ALL DONE
+EXIT=0
