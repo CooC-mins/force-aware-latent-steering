@@ -1,0 +1,5 @@
+{
+  "stop_reason": "critic_val_worse_than_naive_x3(iter5); paired_oe_ms_peak_worse(mid5, +1.777N, pre=9.07)",
+  "elapsed_s": 4146.1,
+  "iter": 5
+}

@@ -1,0 +1,44 @@
+{
+  "type": "final",
+  "pre": {
+    "n": 100,
+    "success": 0.68,
+    "oe_ms_peak": 9.074668999999998,
+    "oe_fti": 3.5971909999999996,
+    "q_mean": -26.792390000000005,
+    "cost_mean": 0.185275
+  },
+  "post": {
+    "n": 100,
+    "success": 0.66,
+    "oe_ms_peak": 8.241252999999999,
+    "oe_fti": 4.220144,
+    "q_mean": -29.951002999999996,
+    "cost_mean": 0.21491100000000002
+  },
+  "paired": {
+    "n_pairs": 100,
+    "d_success": -0.02,
+    "d_oe_ms_peak": -0.8334160000000003,
+    "d_oe_fti": 0.6229529999999999,
+    "d_q_mean": -3.1586130000000003
+  },
+  "mid5_paired": {
+    "n_pairs": 100,
+    "d_success": 0.02,
+    "d_oe_ms_peak": 1.7772200000000005,
+    "d_oe_fti": -0.45401799999999976,
+    "d_q_mean": 0.9963179999999998
+  },
+  "reversal": {
+    "d_fti_final_minus_mid": 1.077,
+    "d_success_final_minus_mid": -0.04,
+    "reversal_fti_gt_1N": true,
+    "reversal_success_gt_3pp": true
+  },
+  "iters_completed": 5,
+  "lambda_final": 1.3337257400000002,
+  "fti_amplitude_A": 27.0207,
+  "A_pass_line": 5.2,
+  "elapsed_s": 4146.1
+}
