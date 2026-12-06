@@ -1,0 +1,13 @@
+[     0.0s] 装载 v2/v3/v4a/v5 池化 buffer ...
+[     0.4s]   池化 episodes=1300 chunks=130000 label mean=4.1667
+[     0.5s]   防泄漏检查全过；train eps=1040 holdout eps=260
+[     0.7s]   OOD-A: q_x99=4.7771 q_delta99=0.500000
+[    11.9s]   critic member seed=101 final_loss=2.803591
+[    22.3s]   critic member seed=202 final_loss=2.164177
+[    32.6s]   critic member seed=303 final_loss=2.638473
+[    32.8s]   ensemble pooled MAE=2.7757 naive=7.0336 ratio=0.3946
+[    33.0s]   OOD-B: q_sigma99=4.599979 → ood_thresholds.json 冻结
+[    38.4s]   steering 训练：全批量 n=104000 steps=2000 λ=1.15 β=0.01 tr=0.25 seed=7001
+[  1464.5s]   steering final objective=23.517269 → steering_final_seed7001.pt
+[  1464.7s]   sanity=fail (C_pess 1.6793→1.4427, median‖Δ‖=0.2500, sat=0.942)
+[  1466.0s] [R1 stage1 DONE] sanity=fail GPU≈{'ensemble_s': 31.9, 'steering_s': 1426.1, 'total_gpu_s': 1464.7} → r1_2026-12-05/

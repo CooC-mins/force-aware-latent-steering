@@ -1,0 +1,12 @@
+{
+  "v1_samples_in_pool": 0,
+  "v1_excluded_explicit": true,
+  "train_holdout_episode_intersection": [],
+  "eval_first_60000_60099_in_pool": [],
+  "eval_repl_60100_60199_in_pool": [],
+  "smoke_env_69900_69901_in_pool": [],
+  "pool_seed_min": 61000,
+  "pool_seed_max": 70299,
+  "pool_seed_segments": "warmup 61000-61099（v4a/v5）；train 62000+（v4a/v5）、70000+（v2/v3）",
+  "all_pass": true
+}

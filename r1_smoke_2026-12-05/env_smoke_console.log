@@ -1,0 +1,19 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[2026-12-06 00:29:15,581][robosuite_logs][WARNING] - No private macro file found!
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[2026-12-06 00:29:15,582][robosuite_logs][WARNING] - It is recommended to use a private macro file
+[robosuite WARNING] To setup, run: python /data/miniconda/envs/dsrl/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[2026-12-06 00:29:15,582][robosuite_logs][WARNING] - To setup, run: python /data/miniconda/envs/dsrl/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py
+[2026-12-06 00:29:15,592][OpenGL.platform.ctypesloader][INFO] - Failed to load library ( 'libOpenGL.so.0' ): libOpenGL.so.0: cannot open shared object file: No such file or directory
+[2026-12-06 00:29:15,594][OpenGL.acceleratesupport][INFO] - No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
+[2026-12-06 00:29:15,605][OpenGL.platform.ctypesloader][INFO] - Failed to load library ( 'libOpenGL.so.0' ): libOpenGL.so.0: cannot open shared object file: No such file or directory
+Created environment with name NutAssemblySquare
+Action size is 7
+[2026-12-06 00:29:19,105][root][INFO] - Number of network parameters: 2305212
+[2026-12-06 00:29:19,309][root][INFO] - Actor weights not found. Using pre-trained weights!
+[2026-12-06 00:29:19,310][root][INFO] - Loaded base policy weights from ./dppo/log/robomimic-pretrain/square/square_pre_diffusion_mlp_ta4_td100_ddim-100steps/2025-04-11_19-13-26_44/checkpoint/state_3000.pt
+[env_smoke] pre  seed=69900 fti=2.9881 succ=1
+[env_smoke] pre  seed=69901 fti=2.8078 succ=1
+[env_smoke] post seed=69900 fti=2.2058 succ=1
+[env_smoke] post seed=69901 fti=2.4221 succ=1
+[env_smoke DONE] runtime_ok=True paired=True hash_paired=True elapsed=41.9s

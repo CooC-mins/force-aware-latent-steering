@@ -1,0 +1,28 @@
+{
+  "member_logs": {
+    "101": {
+      "seed": 101,
+      "final_loss": 4.162425,
+      "loss_curve": []
+    },
+    "202": {
+      "seed": 202,
+      "final_loss": 3.943193,
+      "loss_curve": []
+    },
+    "303": {
+      "seed": 303,
+      "final_loss": 3.544416,
+      "loss_curve": []
+    }
+  },
+  "ensemble_pooled_mae": 4.170589447021484,
+  "ensemble_pooled_naive_mae": 7.0336432456970215,
+  "ensemble_pooled_ratio": 0.5929486755776148,
+  "gpu_timing": {
+    "ensemble_s": 1.5,
+    "steering_s": 14.1,
+    "total_gpu_s": 21.1
+  },
+  "sanity": "fail"
+}

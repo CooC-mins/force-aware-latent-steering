@@ -1,0 +1,35 @@
+{
+  "1_freeze_bitwise": {
+    "pass": true,
+    "load_q_s": 6.0
+  },
+  "2_zero_residual_m0_path": {
+    "pass": true
+  },
+  "3_tr_projection": {
+    "pass": true
+  },
+  "4_data_leakage": {
+    "pass": true,
+    "pool_seed_range": [
+      61000,
+      70299
+    ],
+    "n_train_ep": 1040,
+    "n_holdout_ep": 260
+  },
+  "5_zero_rollout": {
+    "pass": true
+  },
+  "6_reproducibility_and_ensemble": {
+    "pass": true,
+    "sigma_min": 0.05883600562810898,
+    "sigma_max": 0.4928796887397766
+  },
+  "summary": {
+    "n_pass": 6,
+    "n_total": 6,
+    "all_pass": true,
+    "device": "cpu"
+  }
+}

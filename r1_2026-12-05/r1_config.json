@@ -1,0 +1,82 @@
+{
+  "exec_order": "转告KimiCode_R1离线冻结critic与固定λ_2026-12-05.md（判据写死，未改）",
+  "stage": "1（实现+单测+smoke+训练+sanity+OOD 统计；post-eval 属阶段 2，未执行）",
+  "seeds": {
+    "split": 20261205,
+    "ensemble": [
+      101,
+      202,
+      303
+    ],
+    "steering": 7001,
+    "smoke_env": [
+      69900,
+      69901
+    ]
+  },
+  "lambda_fixed": 1.15,
+  "beta_norm": 0.01,
+  "trust_region": 0.25,
+  "critic": {
+    "arch": "CostCritic(51→256→256→1)",
+    "loss": "SmoothL1(Huber) β=1.0，原始 FTI 标签尺度",
+    "normalizer": "无（D2+ 实际实现不拟合任何标准化器 → R1 不加，显式写明）",
+    "steps": 5000,
+    "mb": 8192,
+    "lr": 0.0003,
+    "budget_source": "D2+ (steering/d2plus.py) 每折固定 5000 步、无内部验证选 epoch → §2.2 直接继承固定值 5000",
+    "train_data": "全部合法池化数据（train+holdout，§1.2.2；holdout 仅 steering sanity）",
+    "ensemble_rule": "mu=mean, sigma=population_std, C_pess=mu+1.0·sigma（原始 FTI 单位）"
+  },
+  "steering": {
+    "arch": "ResidualSteering 23→128→128→28，末层零初始化（零残差），mode=mlp",
+    "input": "obs-only 23 维（沿用 v4a/M0 实际实现）",
+    "ambiguity_note": "执行单 §3.1 公式写 raw_delta(obs, epsilon)，但同节要求沿用 v4a/M0 实现（实际为 obs-only 输入）且 §4.1.2 要求零残差与 M0 基线一致。按沿用实现 obs-only 执行；epsilon 不进网络输入，仅作为被加对象 ε+Δ。",
+    "batch": "train split 全批量 n=104000（v4a steering 即全批量口径）",
+    "steps": 2000,
+    "lr": 0.0003,
+    "lr_source": "v4a/M0 LR_STEERING=3e-4",
+    "log_every": 50,
+    "save": "仅 step 2000 final checkpoint",
+    "removed": "adaptive Lagrangian / λ 更新 / λ EMA / rollout 反馈全部删除",
+    "init": "零残差（不加载 v2-v5 steering 权重）"
+  },
+  "frozen_q": {
+    "ckpt": "logs/robomimic-dsrl/robomimic_square_dsrl_2026-11-17_21-11-19_1/2026-11-17_21-11-19_1/checkpoint/ft_policy_240000_steps.zip",
+    "ckpt_sha256": "1c069f9ce7213ffb08a8e01d75a434ed21b143d625e251cdd34127015ed727bc",
+    "q_task": "min(Q1,Q2) of model.critic_noise（pilot_v5 行 347-348 口径）",
+    "freeze": "actor/critic/critic_target/critic_noise/DP 全部 requires_grad=False"
+  },
+  "task": "x_offset=+10mm（池化数据与后续 post-eval 同一任务）",
+  "data_hashes": {
+    "steering_pilot_v2_2026-12-04/buffer_iter_01.npz": "720dca54c430eb8e2edc041c0675314fdf4aaa397884bf7806736e90ccf3319b",
+    "steering_pilot_v2_2026-12-04/buffer_iter_02.npz": "ff2af665e4afaf7c9ad79e22de1aebc01cc8b130f29d19d3f149f179786a18eb",
+    "steering_pilot_v2_2026-12-04/buffer_iter_03.npz": "da38e68942f63e969cc103187107b2b3461508d3da4e3832d6d9a71ef8b74b2a",
+    "steering_pilot_v2_2026-12-04/buffer_iter_04.npz": "86719f9ef409b63188f379d171d293bfa89a0e7208a0c3e12be52a3a2734b291",
+    "steering_pilot_v2_2026-12-04/buffer_iter_05.npz": "e56d6f02a163554eecf96488bcb37517719532c0eb6f1ca0aa193593a3f70a65",
+    "steering_pilot_v2_2026-12-04/buffer_iter_06.npz": "a953afb30f5b433bbb51de974fbd2cb519a686beeb4f950ba5e5fad5859047d5",
+    "steering_pilot_v3_2026-12-04/buffer_iter_01.npz": "720dca54c430eb8e2edc041c0675314fdf4aaa397884bf7806736e90ccf3319b",
+    "steering_pilot_v3_2026-12-04/buffer_iter_02.npz": "4ac7305f0449e42d0eb5507f145c1f704c65cbb9b5cae282e199ca7fe7ade939",
+    "steering_pilot_v3_2026-12-04/buffer_iter_03.npz": "fe53c4bbaefc49d14455ed0e13411a15220d3404edfe90b4ce5316336865bf36",
+    "steering_pilot_v3_2026-12-04/buffer_iter_04.npz": "4180907ef4a1cacd05f00ec3eecd4cec7f86463c596fb918a653b682b7db2c93",
+    "steering_pilot_v4a_2026-12-04/buffer_warmup.npz": "2ae615f940c643a45496192c5b35fe73968d4a048f14fa8457ec84d8cf6b28f2",
+    "steering_pilot_v4a_2026-12-04/buffer_iter_01.npz": "a73cac43e615b9dcf13d4032de31eee81851e4b44c12d0809c8f4851fa11ddd4",
+    "steering_pilot_v4a_2026-12-04/buffer_iter_02.npz": "7ebf74334be0331f62a440204a71049d801a32e260d3dc30eb362a9dbb99777e",
+    "steering_pilot_v4a_2026-12-04/buffer_iter_03.npz": "cf8a42321c68097b528afaec340e24d4335a0038092bdb0c01154a36ee22de96",
+    "steering_pilot_v4a_2026-12-04/buffer_iter_04.npz": "51a8f8d75eb4cac64cbd5364afe6ea6eb1adcbc289c8aad9694bf97089167f7b",
+    "steering_pilot_v4a_2026-12-04/buffer_iter_05.npz": "fce0db78934f4a958ec17c9e970d4113cfff7011b7394f66dd1b8e0871f3b41d",
+    "steering_pilot_v4a_2026-12-04/buffer_iter_06.npz": "53c1a17bf01abbde33b3470a4a695099c248a9db4940a4ba05260e5e77b2479b",
+    "steering_pilot_v4a_2026-12-04/buffer_iter_07.npz": "6b1171535844691e3cfbfa187fb4d68a9b8e1210460e8bece3c5aba8b2e6f869",
+    "steering_pilot_v5_2026-12-04/buffer_warmup.npz": "e4455f4f433f1e6a6229cc069d30e30a70031745562552f94d7c746c89e153f1",
+    "steering_pilot_v5_2026-12-04/buffer_iter_01.npz": "0b1bc57d0d2f927a0a91d383a298372cdeb98ed040fe13d253c04ae3d6688700",
+    "steering_pilot_v5_2026-12-04/buffer_iter_02.npz": "29b254d0a37425c8be49ae21879d6b0002c764ca782e60c21cf1502a8d32b796",
+    "steering_pilot_v5_2026-12-04/buffer_iter_03.npz": "8c69bf8e150038c2f0d966be465129cafea33783ad48bd29051b1efbe70995e2",
+    "steering_pilot_v5_2026-12-04/buffer_iter_04.npz": "88399fcc95a570938f5bbe345e5ca6b2a6916b09e0e62adbdc48f70c2e187f34",
+    "steering_pilot_v5_2026-12-04/buffer_iter_05.npz": "e665da92a81782a338ffe4ffd726f761a3e6c7dbf508addac86ecd4e5c96e3d8"
+  },
+  "ood_freeze_order": "d_x/q_delta99 在任何训练前；q_sigma99 在 ensemble 训练后、steering 训练前（sigma_C 需已训练 ensemble）",
+  "rollout_calls_during_training": 0,
+  "device": "cuda:0",
+  "torch": "2.4.0+cu121",
+  "smoke": false
+}

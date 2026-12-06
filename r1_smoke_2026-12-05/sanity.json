@@ -1,0 +1,55 @@
+{
+  "holdout_stats": {
+    "n_holdout": 26000,
+    "q_mean_d0": -18.22844886779785,
+    "q_mean_dfinal": -18.190406799316406,
+    "d_q_pred": 0.038043439388275146,
+    "mu_C_d0": 0.37576043605804443,
+    "mu_C_dfinal": 0.34799718856811523,
+    "sigma_C_d0": 0.06529942154884338,
+    "sigma_C_dfinal": 0.06529933214187622,
+    "C_pess_d0": 0.4410598576068878,
+    "C_pess_dfinal": 0.41329649090766907,
+    "d_C_pess_pred": -0.027763359248638153,
+    "delta_norm_min": 0.24999995529651642,
+    "delta_norm_p25": 0.2499999850988388,
+    "delta_norm_median": 0.25,
+    "delta_norm_p75": 0.25,
+    "delta_norm_p90": 0.25,
+    "delta_norm_max": 0.2500000298023224,
+    "delta_std": 0.04684774950146675,
+    "delta_all_finite": true,
+    "delta_within_tr": true,
+    "sat_rate": 1.0,
+    "trunc_rate": 1.0
+  },
+  "sanity": {
+    "1_numeric_and_descent": {
+      "pass": true,
+      "finite": true,
+      "objective_first10_mean": 21.774307250976562,
+      "objective_last10_mean": 21.707326889038086,
+      "rule": "无 NaN/Inf 且 最后10% steps 均值 < 最初10% steps 均值"
+    },
+    "2_cost_optimizable": {
+      "pass": false,
+      "C_pess_d0_mean": 0.4410598576068878,
+      "C_pess_dfinal_mean": 0.41329649090766907,
+      "ratio": 0.9370530638406818,
+      "rule": "mean(C_pess(Δ_final)) ≤ 0.8·mean(C_pess(Δ=0)) 且两者均为正"
+    },
+    "3_delta_not_collapsed": {
+      "pass": true,
+      "median_norm": 0.25,
+      "delta_std": 0.04684774950146675,
+      "max_norm": 0.2500000298023224,
+      "all_finite": true,
+      "rule": "median‖Δ‖≥0.01 且元素有限 且 std(Δ)>1e-6 且范数全在 tr 内"
+    },
+    "4_logging_complete": {
+      "pass": true,
+      "rule": "predicted Q 变化 / mu_C,sigma_C,C_pess 变化 / Δ 范数分位数 / sat 比例 齐全"
+    },
+    "sanity": "fail"
+  }
+}
