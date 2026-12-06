@@ -1,0 +1,17 @@
+scope,arm,seed,n00,n01,n10,n11,N,net_transition_n01_minus_n10,delta_success,delta_success_ci_lo,delta_success_ci_hi,delta_equals_mean_f_minus_b,source
+all5,ForceDamp_T5,all5,91,35,43,331,500,-8,-0.016,-0.052,0.018,True,intervention_results.json:transitions
+all5,ForceDamp_T10,all5,100,26,43,331,500,-17,-0.034,-0.068,-0.00195,True,intervention_results.json:transitions
+all5,ForceDamp_T21,all5,92,34,50,324,500,-16,-0.032,-0.068,0.00205,True,intervention_results.json:transitions
+all5,ForceStop_T5,all5,87,39,53,321,500,-14,-0.028,-0.06405,0.008,True,intervention_results.json:transitions
+all5,ForceStop_T10,all5,98,28,45,329,500,-17,-0.034,-0.068,-0.002,True,intervention_results.json:transitions
+all5,ForceStop_T21,all5,96,30,49,325,500,-19,-0.038,-0.072,-0.004,True,intervention_results.json:transitions
+per_seed,ForceDamp_T21,s1,17,6,7,70,100,-1,-0.01,-0.08,0.06,True,intervention_results.json:transitions.per_seed
+per_seed,ForceDamp_T21,s2,34,7,11,48,100,-4,-0.04,-0.12,0.04,True,intervention_results.json:transitions.per_seed
+per_seed,ForceDamp_T21,s3,15,10,16,59,100,-6,-0.06,-0.16,0.04,True,intervention_results.json:transitions.per_seed
+per_seed,ForceDamp_T21,s4,13,7,8,72,100,-1,-0.01,-0.09,0.07,True,intervention_results.json:transitions.per_seed
+per_seed,ForceDamp_T21,s5,13,4,8,75,100,-4,-0.04,-0.11,0.03,True,intervention_results.json:transitions.per_seed
+per_seed,ForceStop_T21,s1,17,6,10,67,100,-4,-0.04,-0.11,0.03,True,intervention_results.json:transitions.per_seed
+per_seed,ForceStop_T21,s2,38,3,16,43,100,-13,-0.13,-0.21,-0.05,True,intervention_results.json:transitions.per_seed
+per_seed,ForceStop_T21,s3,15,10,12,63,100,-2,-0.02,-0.11,0.07,True,intervention_results.json:transitions.per_seed
+per_seed,ForceStop_T21,s4,13,7,7,73,100,0,0,-0.07025,0.08,True,intervention_results.json:transitions.per_seed
+per_seed,ForceStop_T21,s5,13,4,4,79,100,0,0,-0.05,0.05,True,intervention_results.json:transitions.per_seed

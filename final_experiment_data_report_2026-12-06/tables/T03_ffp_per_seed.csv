@@ -1,0 +1,7 @@
+seed,n_episodes_per_method,baseline_success_native,ffp_success_native,paired_diff_ffp_minus_baseline,seed_t_CI,hier_boot_CI,source,note
+s1,200,0.8,0.82,0.02,,,formal_reeval_96w_2026-12-02/success_table.csv,每格 200 episodes，共同 eval seeds 50000-50199
+s2,200,0.67,0.835,0.165,,,formal_reeval_96w_2026-12-02/success_table.csv,每格 200 episodes，共同 eval seeds 50000-50199
+s3,200,0.785,0.815,0.03,,,formal_reeval_96w_2026-12-02/success_table.csv,每格 200 episodes，共同 eval seeds 50000-50199
+s4,200,0.83,0.84,0.01,,,formal_reeval_96w_2026-12-02/success_table.csv,每格 200 episodes，共同 eval seeds 50000-50199
+s5,200,0.82,0.835,0.015,,,formal_reeval_96w_2026-12-02/success_table.csv,每格 200 episodes，共同 eval seeds 50000-50199
+all-5,1000,0.781,0.829,0.048,"[-0.0337154, 0.129715]","[-0.001025, 0.115]",contactgroup_stats.json:stats(metric=success),"分层 bootstrap B=2000 rng=20261203（rng 见 contactgroup_analysis.py:229）；注意 success_stratified_objpeg_2026-12-02.json 为另一次 bootstrap 执行：其 oe_ms_peak boot CI=[-1.973, 3.908] 与 contactgroup_stats.json 的 [-2.044, 3.997] 略有差异，以 contactgroup_stats.json 为准（success_stratified 未含 success 指标）"

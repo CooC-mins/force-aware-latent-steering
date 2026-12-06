@@ -1,0 +1,112 @@
+module,item,run_or_fold,value,unit,note
+m1_loro,val_run,v2,v2,,
+m1_loro,train_runs,v2,v3+v4a+v5,,
+m1_loro,n_train,v2,100000,,
+m1_loro,n_val,v2,30000,,
+m1_loro,val_mae,v2,8.465538,N·s,
+m1_loro,naive_mae,v2,7.465561,N·s,
+m1_loro,ratio_val_over_naive,v2,1.1339,,
+m1_loro,spearman_rho,v2,0.3718,,
+m1_loro,final_loss,v2,233.678864,,
+m1_loro,val_run,v3,v3,,
+m1_loro,train_runs,v3,v2+v4a+v5,,
+m1_loro,n_train,v3,110000,,
+m1_loro,n_val,v3,20000,,
+m1_loro,val_mae,v3,8.054174,N·s,
+m1_loro,naive_mae,v3,7.431605,N·s,
+m1_loro,ratio_val_over_naive,v3,1.0838,,
+m1_loro,spearman_rho,v3,0.413,,
+m1_loro,final_loss,v3,508.018616,,
+m1_loro,val_run,v4a,v4a,,
+m1_loro,train_runs,v4a,v2+v3+v5,,
+m1_loro,n_train,v4a,85000,,
+m1_loro,n_val,v4a,45000,,
+m1_loro,val_mae,v4a,6.731245,N·s,
+m1_loro,naive_mae,v4a,6.100062,N·s,
+m1_loro,ratio_val_over_naive,v4a,1.1035,,
+m1_loro,spearman_rho,v4a,0.3611,,
+m1_loro,final_loss,v4a,473.870575,,
+m1_loro,val_run,v5,v5,,
+m1_loro,train_runs,v5,v2+v3+v4a,,
+m1_loro,n_train,v5,95000,,
+m1_loro,n_val,v5,35000,,
+m1_loro,val_mae,v5,7.237302,N·s,
+m1_loro,naive_mae,v5,8.113661,N·s,
+m1_loro,ratio_val_over_naive,v5,0.892,,
+m1_loro,spearman_rho,v5,0.4568,,
+m1_loro,final_loss,v5,165.559174,,
+m1_loro,median_rho,all,0.3924,,
+m1_loro,learnable_verdict,all,False,,3/4 折 ratio>1 → MSE critic 不可学（LORO 四折留一 run 交叉验证）
+m2_mechanical_integrator,n_iters,v2,6,,
+m2_mechanical_integrator,noise_vs_dev_ratio,v2,1.396,,CI 半宽均值 / |fti−target| 偏差均值
+m2_mechanical_integrator,lag1_autocorr_lam,v2,0.859,,
+m2_mechanical_integrator,lag1_autocorr_fti,v2,-0.3313,,
+m2_mechanical_integrator,fti_amplitude_A,v2,13.8441,N·s,
+m2_mechanical_integrator,mech_check_max_abs_err,v2,0,,机械关系 Δλ=0.01·(fti−3.61) 逐位误差 ≤5e-7
+m2_mechanical_integrator,n_iters,v3,4,,
+m2_mechanical_integrator,noise_vs_dev_ratio,v3,1.7462,,CI 半宽均值 / |fti−target| 偏差均值
+m2_mechanical_integrator,lag1_autocorr_lam,v3,0.7982,,
+m2_mechanical_integrator,lag1_autocorr_fti,v3,-0.8663,,
+m2_mechanical_integrator,fti_amplitude_A,v3,10.3806,N·s,
+m2_mechanical_integrator,mech_check_max_abs_err,v3,0,,机械关系 Δλ=0.01·(fti−3.61) 逐位误差 ≤5e-7
+m2_mechanical_integrator,n_iters,v4a,7,,
+m2_mechanical_integrator,noise_vs_dev_ratio,v4a,1.7341,,CI 半宽均值 / |fti−target| 偏差均值
+m2_mechanical_integrator,lag1_autocorr_lam,v4a,0.5036,,
+m2_mechanical_integrator,lag1_autocorr_fti,v4a,-0.2413,,
+m2_mechanical_integrator,fti_amplitude_A,v4a,7.9475,N·s,
+m2_mechanical_integrator,mech_check_max_abs_err,v4a,3.8e-07,,机械关系 Δλ=0.01·(fti−3.61) 逐位误差 ≤5e-7
+m2_mechanical_integrator,n_iters,v5,5,,
+m2_mechanical_integrator,noise_vs_dev_ratio,v5,1.6379,,CI 半宽均值 / |fti−target| 偏差均值
+m2_mechanical_integrator,lag1_autocorr_lam,v5,0.6064,,
+m2_mechanical_integrator,lag1_autocorr_fti,v5,-0.0129,,
+m2_mechanical_integrator,fti_amplitude_A,v5,27.0207,N·s,
+m2_mechanical_integrator,mech_check_max_abs_err,v5,4.8e-07,,机械关系 Δλ=0.01·(fti−3.61) 逐位误差 ≤5e-7
+m2_mechanical_integrator,verdict,all,λ 是带噪 fti 的机械积分器,,"机械关系 Δλ=0.01·(fti−3.61) 逐位成立（max err ≤5e-7），λ 由 FTI 同 iter 驱动（同时点耦合）。λ 的 lag-1 自相关为正（0.50–0.86，趋势/积分型），fti 的 lag-1 自相关在 v2/v3/v4a 为负（交替振荡），两者周期结构不同；互相关 |corr| 峰值在 v2/v3/v4a 落在 k=−1（corr(fti_t, λ_{t−1})，负号源于 fti 交替自相关与 λ 的积分趋势），v5 峰值在 k=0（同时点 0.977）。按预注册定义「λ 振荡与 FTI 同周期且 λ 滞后于 FTI」，数据不支持「相位源」嫌疑：λ 是带噪 fti 的机械积分器，自身不呈现与 fti 同周期的振荡；带噪对偶上升的噪声量级见各 run CI 半宽（与 |fti−3.61| 同量级）。n=4~7，自相关/互相关均为描述性。"
+m3_gradient_dominance,lambda,v2,1.30575212,,
+m3_gradient_dominance,n_samples,v2,4096,,
+m3_gradient_dominance,global_grad_lamC_norm,v2,2.94742131,,
+m3_gradient_dominance,global_grad_negQ_norm,v2,0.8055734,,
+m3_gradient_dominance,ratio_negQ_over_lamC,v2,0.2733,,|∇−Q|/|∇λC| — 约束梯度主导
+m3_gradient_dominance,norm_pre_p50,v2,0.528076,,
+m3_gradient_dominance,norm_pre_p90,v2,0.629408,,
+m3_gradient_dominance,frac_over_tr,v2,0.7567,,tr=0.5
+m3_gradient_dominance,sat_rate_traj_min,v2,0.803512,,
+m3_gradient_dominance,sat_rate_traj_max,v2,0.99397,,
+m3_gradient_dominance,lambda,v3,1.16400998,,
+m3_gradient_dominance,n_samples,v3,4096,,
+m3_gradient_dominance,global_grad_lamC_norm,v3,1.37661493,,
+m3_gradient_dominance,global_grad_negQ_norm,v3,0.4494746,,
+m3_gradient_dominance,ratio_negQ_over_lamC,v3,0.3265,,|∇−Q|/|∇λC| — 约束梯度主导
+m3_gradient_dominance,norm_pre_p50,v3,0.264262,,
+m3_gradient_dominance,norm_pre_p90,v3,0.386335,,
+m3_gradient_dominance,frac_over_tr,v3,0.66,,tr=0.25
+m3_gradient_dominance,sat_rate_traj_min,v3,0.866735,,
+m3_gradient_dominance,sat_rate_traj_max,v3,0.996509,,
+m3_gradient_dominance,lambda,v4a,1.08224248,,
+m3_gradient_dominance,n_samples,v4a,4096,,
+m3_gradient_dominance,global_grad_lamC_norm,v4a,1.06314099,,
+m3_gradient_dominance,global_grad_negQ_norm,v4a,0.59938478,,
+m3_gradient_dominance,ratio_negQ_over_lamC,v4a,0.5638,,|∇−Q|/|∇λC| — 约束梯度主导
+m3_gradient_dominance,norm_pre_p50,v4a,0.260023,,
+m3_gradient_dominance,norm_pre_p90,v4a,0.367102,,
+m3_gradient_dominance,frac_over_tr,v4a,0.82,,tr=0.25
+m3_gradient_dominance,sat_rate_traj_min,v4a,0.847943,,
+m3_gradient_dominance,sat_rate_traj_max,v4a,0.978434,,
+m3_gradient_dominance,lambda,v5,1.33372574,,
+m3_gradient_dominance,n_samples,v5,4096,,
+m3_gradient_dominance,global_grad_lamC_norm,v5,9.86788368,,
+m3_gradient_dominance,global_grad_negQ_norm,v5,0.45451531,,
+m3_gradient_dominance,ratio_negQ_over_lamC,v5,0.0461,,|∇−Q|/|∇λC| — 约束梯度主导
+m3_gradient_dominance,norm_pre_p50,v5,0.286135,,
+m3_gradient_dominance,norm_pre_p90,v5,0.302421,,
+m3_gradient_dominance,frac_over_tr,v5,0.8,,tr=0.25
+m3_gradient_dominance,sat_rate_traj_min,v5,0.86764,,
+m3_gradient_dominance,sat_rate_traj_max,v5,0.977778,,
+m3_gradient_dominance,conclusion,all,约束梯度主导（Q/λC 0.046–0.564）+ sat 0.80–0.99,,全局 |∇(−Q)|/|∇(λ·C)| > 10 →「约束从未咬住」
+m4_drowned_mapping,n_points,pooled,22,,
+m4_drowned_mapping,spearman_rho,pooled,0.0062,,
+m4_drowned_mapping,linreg_R2,pooled,0.0054,,
+m4_drowned_mapping,linreg_slope,pooled,3.539557,,
+m4_drowned_mapping,sign_match_rate,pooled,0.5,,
+m4_drowned_mapping,drowned_verdict,pooled,True,,sign match <60% 或 |R²|<0.05 →「映射被噪声淹没」
+m4_drowned_mapping,caveat,pooled,各 run 未存档逐 iter 参数快照，精确 Δθ 不可得；Δnorm_out 与 v5 Δ|θ| 均为代理。,,代理局限：未存档逐 iter 参数快照，Δnorm_out 与 v5 Δ|θ| 均为代理

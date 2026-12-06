@@ -1,0 +1,11 @@
+seed,n_eps,n_success,success_mean,wilson95_ci_lo,wilson95_ci_hi,wilson_ci_note,in_bounds,flag,source,note
+seed2,50,30,0.6,0.461814,0.723916,Wilson 95% CI 由本脚本用 scipy z=1.959964 复算,True,,gate1_grid_a_2026-12-05/calibration_summary.json,
+seed3,50,37,0.74,0.604468,0.841285,Wilson 95% CI 由本脚本用 scipy z=1.959964 复算,True,,gate1_grid_a_2026-12-05/calibration_summary.json,
+seed4,50,39,0.78,0.647585,0.872461,Wilson 95% CI 由本脚本用 scipy z=1.959964 复算,True,,gate1_grid_a_2026-12-05/calibration_summary.json,
+seed5,50,42,0.84,0.714858,0.916626,Wilson 95% CI 由本脚本用 scipy z=1.959964 复算,False,calibration_out_of_range,gate1_grid_a_2026-12-05/calibration_summary.json,
+seed1,50,36,0.72,0.583349,0.825258,Wilson 95% CI 由本脚本用 scipy z=1.959964 复算,True,,gate1_2026-12-03/calibration.json (offset_x_+10mm),seed1 参照值来自 pilot 校准，本批 grid_a 无 calibration 记录
+summary,,,,,,,,,gate1_grid_a_2026-12-05/calibration_summary.json + PROTOCOL_AMENDMENT.md,"calibration_pass=False（seed5 点估计越界）；区间 [0.3, 0.8]"
+amendment.main_analysis,,,,,,,,,gate1_grid_a_2026-12-05/PROTOCOL_AMENDMENT.md,all-5 主分析固定纳入全部 5 seeds，不得事后改换
+amendment.seed5_flag,,,,,,,,,gate1_grid_a_2026-12-05/PROTOCOL_AMENDMENT.md,seed5 标记 calibration_out_of_range，逐 seed 单独展示，不得作为异常值删除
+amendment.sensitivity,,,,,,,,,gate1_grid_a_2026-12-05/PROTOCOL_AMENDMENT.md,seeds1-4 增加校准区间内敏感性分析，不替代 all-5 主分析
+amendment.bounds,,,,,,,,,gate1_grid_a_2026-12-05/PROTOCOL_AMENDMENT.md,"预注册校准区间 [0.3, 0.8]，措辞：seed5 点估计高于上界、CI 覆盖上界"

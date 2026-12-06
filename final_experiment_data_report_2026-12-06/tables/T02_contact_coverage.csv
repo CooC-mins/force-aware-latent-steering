@@ -1,0 +1,38 @@
+section,item,value,unit,source_file,note
+coverage,A_mean (cfrc_ext 3-body abs-sum-norm mean),2.569711215,N,gate0_2026-12-02/force_coverage.json,分子 A：MuJoCo cfrc_ext 前 3 body 外力绝对值求和后归一（训练口径力度量）
+coverage,G_mean_all_gripper_contacts,7.047208439,N,gate0_2026-12-02/force_coverage.json,分母 G：全部 gripper0 接触逐接触范数和（mj_contactForce 逐接触）
+coverage,A_over_G_ratio_mean_when_G>0,0.3863458044,-,gate0_2026-12-02/force_coverage.json,cfrc_ext 覆盖率 ≈ 39%，仅 G>0 的步
+coverage,n_steps,300,steps,gate0_2026-12-02/force_coverage.json,审计 rollout 步数
+coverage,frac_steps_G>0,0.3,-,gate0_2026-12-02/force_coverage.json,有 gripper 接触的步占比
+coverage,corr_A_G,0.7972517773,-,gate0_2026-12-02/force_coverage.json,"corr(A,G)"
+coverage,A_p95,11.5386209,N,gate0_2026-12-02/force_coverage.json,
+coverage,A_max,32.47021195,N,gate0_2026-12-02/force_coverage.json,
+coverage,G_p95,31.00087251,N,gate0_2026-12-02/force_coverage.json,
+coverage,G_max,55.35186006,N,gate0_2026-12-02/force_coverage.json,
+coverage,contactForce_ok,True,-,gate0_2026-12-02/force_audit_data.json,mj_contactForce 数值可用性交叉检查（另一 checkpoint，500 步 policy_rollout）
+coverage,D_all_contacts_summary.max,1051.279241,N,gate0_2026-12-02/force_audit_data.json,该审计中全部接触范数最大值（跨文件量级参照）
+contact_groups,gripper-object.definition,gkind= gripper × obj 的接触对（gripper0_finger/pad × SquareNut_g4），按 census classification_basis 分类,-,contact_pair_census_2026-12-02.csv,census 中该组接触对数 n_pairs=25
+contact_groups,gripper-object.field_source,mj_contactForce 逐接触 6D 力，取法向 3 维范数（per-contact norm）,-,contactgroup_analysis_2026-12-02.md,逐接触力原始来源
+contact_groups,gripper-object.episode_peak_median,55.7,N,contactgroup_analysis_2026-12-02.md,
+contact_groups,gripper-object.episode_peak_p90,89.5,N,contactgroup_analysis_2026-12-02.md,
+contact_groups,gripper-object.episode_peak_max,227.4,N,contactgroup_analysis_2026-12-02.md,
+contact_groups,object-env.definition,gkind= obj × env 的接触对（SquareNut_g4 × table/peg 等环境几何）,-,contact_pair_census_2026-12-02.csv,census 中该组接触对数 n_pairs=0
+contact_groups,object-env.field_source,mj_contactForce 逐接触 6D 力，取法向 3 维范数（per-contact norm）,-,contactgroup_analysis_2026-12-02.md,逐接触力原始来源
+contact_groups,object-env.episode_peak_median,7.3,N,contactgroup_analysis_2026-12-02.md,
+contact_groups,object-env.episode_peak_p90,34.6,N,contactgroup_analysis_2026-12-02.md,
+contact_groups,object-env.episode_peak_max,217.6,N,contactgroup_analysis_2026-12-02.md,
+contact_groups,other.definition,其余接触对（gripper×env 碰撞、robot 连杆×env 等），属诊断项但含最大力失效模式,-,contact_pair_census_2026-12-02.csv,census 中该组接触对数 n_pairs=27
+contact_groups,other.field_source,mj_contactForce 逐接触 6D 力，取法向 3 维范数（per-contact norm）,-,contactgroup_analysis_2026-12-02.md,逐接触力原始来源
+contact_groups,other.max_pair,None × gripper0_hand_collision,-,contact_pair_census_2026-12-02.csv,other 组最大接触对
+contact_groups,other.max_pair_force_max,1406.671,N,contact_pair_census_2026-12-02.csv,gripper0_hand × peg max=1406.671N（全部接触对中最大）
+oe_metric_formula,oe_fti,fti = Σ_steps sum_norms × 0.05,N·s,d2plus_2026-12-05/d2plus_report.md + gate1_grid_a_2026-12-05/PROTOCOL_AMENDMENT.md (DT=0.05),object-env 组逐底层步 sum_norms 累加乘仿真步长；episode 级 oe_fti 字段见 episodes_s*_*.jsonl schema
+oe_metric_formula,oe_ms_peak,episode 内最大单接触范数 (max single),N,gate1a_intervention_analysis_2026-12-05/intervention_results.json schema episode_fields,object-env 组内最大单个接触对的力范数峰值
+threshold_source,baseline_oe_quantiles.p50,0.232,N,contactgroup_stats.json:baseline_oe_quantiles,baseline oe 非零步 sum_norms 分布分位数
+threshold_source,baseline_oe_quantiles.p75,4.766,N,contactgroup_stats.json:baseline_oe_quantiles,baseline oe 非零步 sum_norms 分布分位数
+threshold_source,baseline_oe_quantiles.p90,21.245,N,contactgroup_stats.json:baseline_oe_quantiles,baseline oe 非零步 sum_norms 分布分位数
+threshold_source,baseline_oe_quantiles.p95,38.865,N,contactgroup_stats.json:baseline_oe_quantiles,baseline oe 非零步 sum_norms 分布分位数
+threshold_source,baseline_oe_quantiles.p99,98.464,N,contactgroup_stats.json:baseline_oe_quantiles,baseline oe 非零步 sum_norms 分布分位数
+threshold_source,threshold_21N,21,N,contactgroup_analysis_2026-12-02.md,映射依据=p90；阈值是分布设计轴（p90/p95/固定/p99），非物理安全限
+threshold_source,threshold_39N,39,N,contactgroup_analysis_2026-12-02.md,映射依据=p95；阈值是分布设计轴（p90/p95/固定/p99），非物理安全限
+threshold_source,threshold_50N,50,N,contactgroup_analysis_2026-12-02.md,映射依据=fixed；阈值是分布设计轴（p90/p95/固定/p99），非物理安全限
+threshold_source,threshold_98N,98,N,contactgroup_analysis_2026-12-02.md,映射依据=p99；阈值是分布设计轴（p90/p95/固定/p99），非物理安全限

@@ -1,0 +1,6 @@
+node,value,source
+cfrc_ext_A,coverage 38.635%,force_coverage.json
+gripper_object,med/p90/max 55.7/89.5/227.4 N,T02
+object_env,med/p90/max 7.3/34.6/217.6 N,T02
+other,max gripper0_hand×peg 1406.671 N,T02
+oe_endpoints,oe_fti (N·s) / oe_ms_peak (N),T02

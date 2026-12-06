@@ -1,0 +1,13 @@
+arm,seed_or_scope,d_success_point,ci_lo,ci_hi,flag
+ForceDamp_T21,s1,-0.01,-0.08,0.06,
+ForceDamp_T21,s2,-0.04,-0.12,0.04,
+ForceDamp_T21,s3,-0.06,-0.16,0.04,
+ForceDamp_T21,s4,-0.01,-0.09,0.07,
+ForceDamp_T21,s5,-0.04,-0.11,0.03,calibration_out_of_range
+ForceDamp_T21,seeds1_4_pooled,-0.03,-0.07,0.0125,
+ForceStop_T21,s1,-0.04,-0.11,0.03,
+ForceStop_T21,s2,-0.13,-0.21,-0.05,
+ForceStop_T21,s3,-0.02,-0.11,0.07,
+ForceStop_T21,s4,0.0,-0.07025,0.08,
+ForceStop_T21,s5,0.0,-0.05,0.05,calibration_out_of_range
+ForceStop_T21,seeds1_4_pooled,-0.0475,-0.09,-0.0075,

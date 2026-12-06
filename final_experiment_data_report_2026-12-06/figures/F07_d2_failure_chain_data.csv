@@ -1,0 +1,5 @@
+stage,values,evidence
+m1_mse_critic_unlearnable,"['1.1339', '1.0838', '1.1035', '0.892']",T09 m1
+m2_lambda_mechanical_integrator,"['1.396', '1.7462', '1.7341', '1.6379']",T09 m2
+m3_constraint_gradient_dominant,"['0.2733', '0.3265', '0.5638', '0.0461']; sat [0.8035,0.9965]",T09 m3
+m4_mapping_drowned,"n=22, rho=0.0062, R2=0.0054, sign=0.5000",T09 m4

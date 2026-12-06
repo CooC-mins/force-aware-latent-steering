@@ -1,0 +1,5 @@
+arm,stratum,n00,n01,n10,n11,net_n01_minus_n10,share_of_arm_n10
+ForceStop_T21,I0,88,19,33,238,-14,0.673469
+ForceStop_T21,I1,8,11,16,87,-5,0.326531
+ForceDamp_T21,I0,84,25,39,212,-14,0.78
+ForceDamp_T21,I1,8,9,11,112,-2,0.22

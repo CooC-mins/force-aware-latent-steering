@@ -1,0 +1,908 @@
+{
+ "summary": {
+  "n_checks": 75,
+  "n_pass": 71,
+  "n_mismatch": 4,
+  "n_not_archived": 0,
+  "mismatch_ids": [
+   "ffp_boot_ci_transcription",
+   "fti_archived_only_t21_cross0",
+   "fti_stop_t10_recompute_cross0",
+   "calibration_seed_coverage"
+  ]
+ },
+ "checks": [
+  {
+   "check_id": "ffp_dsuccess_all5",
+   "frozen_value": 0.048,
+   "recomputed_value": 0.048,
+   "diff": 0.0,
+   "status": "pass",
+   "source_file": "contactgroup_stats.json:stats(metric=success)",
+   "note": ""
+  },
+  {
+   "check_id": "ffp_boot_ci_transcription",
+   "frozen_value": "[-0.002, +0.114]",
+   "recomputed_value": [
+    -0.001025,
+    0.115
+   ],
+   "diff": null,
+   "status": "mismatch",
+   "source_file": "contactgroup_stats.json:stats(metric=success).hier_boot_CI",
+   "note": "指南转录偏差：指南写 [-0.002,+0.114]，冻结文件为 [-0.001025,+0.115]；以冻结文件为准"
+  },
+  {
+   "check_id": "gate1a_damp_t21_dsuccess",
+   "frozen_value": -0.032,
+   "recomputed_value": -0.032,
+   "diff": 0.0,
+   "status": "pass",
+   "source_file": "gate1_grid_a_2026-12-05/grid_a_results.json",
+   "note": ""
+  },
+  {
+   "check_id": "gate1a_damp_t21_dsuccess_ci",
+   "frozen_value": [
+    -0.068,
+    0.002
+   ],
+   "recomputed_value": [
+    -0.068,
+    0.0020499999999997274
+   ],
+   "diff": 4.9999999999727346e-05,
+   "status": "pass",
+   "source_file": "gate1_grid_a_2026-12-05/grid_a_results.json",
+   "note": ""
+  },
+  {
+   "check_id": "gate1a_damp_t21_doe_fti",
+   "frozen_value": 1.69,
+   "recomputed_value": 1.6908015999999997,
+   "diff": 0.0008015999999997359,
+   "status": "pass",
+   "source_file": "gate1_grid_a_2026-12-05/grid_a_results.json",
+   "note": ""
+  },
+  {
+   "check_id": "gate1a_damp_t21_doe_fti_ci",
+   "frozen_value": [
+    -2.66,
+    6.03
+   ],
+   "recomputed_value": [
+    -2.65623113,
+    6.025205384999997
+   ],
+   "diff": 0.004794615000003333,
+   "status": "pass",
+   "source_file": "gate1_grid_a_2026-12-05/grid_a_results.json",
+   "note": ""
+  },
+  {
+   "check_id": "gate1a_stop_t21_dsuccess",
+   "frozen_value": -0.038,
+   "recomputed_value": -0.038,
+   "diff": 0.0,
+   "status": "pass",
+   "source_file": "gate1_grid_a_2026-12-05/grid_a_results.json",
+   "note": ""
+  },
+  {
+   "check_id": "gate1a_stop_t21_dsuccess_ci",
+   "frozen_value": [
+    -0.072,
+    -0.004
+   ],
+   "recomputed_value": [
+    -0.072,
+    -0.004
+   ],
+   "diff": 0.0,
+   "status": "pass",
+   "source_file": "gate1_grid_a_2026-12-05/grid_a_results.json",
+   "note": ""
+  },
+  {
+   "check_id": "gate1a_stop_t21_doe_fti",
+   "frozen_value": -1.32,
+   "recomputed_value": -1.32021,
+   "diff": -0.00021000000000004349,
+   "status": "pass",
+   "source_file": "gate1_grid_a_2026-12-05/grid_a_results.json",
+   "note": ""
+  },
+  {
+   "check_id": "gate1a_stop_t21_doe_fti_ci",
+   "frozen_value": [
+    -4.9,
+    1.77
+   ],
+   "recomputed_value": [
+    -4.902071629999999,
+    1.7681763449999974
+   ],
+   "diff": 0.0020716299999987697,
+   "status": "pass",
+   "source_file": "gate1_grid_a_2026-12-05/grid_a_results.json",
+   "note": ""
+  },
+  {
+   "check_id": "gate1a_stop_t21_seed2_dsuccess",
+   "frozen_value": -0.13,
+   "recomputed_value": -0.13,
+   "diff": 0.0,
+   "status": "pass",
+   "source_file": "gate1_grid_a_2026-12-05/grid_a_results.json",
+   "note": ""
+  },
+  {
+   "check_id": "gate1a_stop_t21_seed2_dsuccess_ci",
+   "frozen_value": [
+    -0.21,
+    -0.05
+   ],
+   "recomputed_value": [
+    -0.21,
+    -0.05
+   ],
+   "diff": 0.0,
+   "status": "pass",
+   "source_file": "gate1_grid_a_2026-12-05/grid_a_results.json",
+   "note": ""
+  },
+  {
+   "check_id": "fti_archived_only_t21_cross0",
+   "frozen_value": "六档 FTI CI 全跨 0（指南表述）",
+   "recomputed_value": "归档仅 T21 两臂，跨0={'ForceDamp_T21': True, 'ForceStop_T21': True}",
+   "diff": null,
+   "status": "mismatch",
+   "source_file": "gate1_grid_a_2026-12-05/grid_a_results.json; gate1a T5/T10 Δoe_fti not archived",
+   "note": "T5/T10 四臂 Δoe_fti 未归档（归档仅 T21）→ 指南表述无法由冻结文件全部支持；复算 Stop_T10=−3.2539 [−6.8078,−0.6682] 不跨 0（见下条）。可能原因：commit 5922f98 提交信息过强；T5/T10 FTI 属探索性重算非冻结终点。"
+  },
+  {
+   "check_id": "fti_stop_t10_recompute_cross0",
+   "frozen_value": "跨 0（指南含义）",
+   "recomputed_value": {
+    "point": -3.253935,
+    "ci_lo": -6.807829,
+    "ci_hi": -0.668184,
+    "cross0": false
+   },
+   "diff": null,
+   "status": "mismatch",
+   "source_file": "gate1_grid_a_2026-12-05/episodes_s*_ForceStop_T10.jsonl（本脚本复算，B=2000 rng=20261205）",
+   "note": "复算 Stop_T10 Δoe_fti = −3.2539 [−6.8078,−0.6682]，CI 不跨 0，与指南「全跨 0」表述矛盾；但该终点为探索性重算，非冻结终点"
+  },
+  {
+   "check_id": "calibration_seed_coverage",
+   "frozen_value": "seed1-5 各 50 eps（指南表述）",
+   "recomputed_value": {
+    "archived_seeds": [
+     "seed2",
+     "seed3",
+     "seed4",
+     "seed5"
+    ],
+    "seed1_reference": 0.72,
+    "seed1_n": 50
+   },
+   "diff": null,
+   "status": "mismatch",
+   "source_file": "gate1_grid_a_2026-12-05/calibration_summary.json; gate1_2026-12-03/calibration.json",
+   "note": "归档仅 seed2-5；seed1 参照值 0.72（36/50）来自 pilot 校准，本批无记录"
+  },
+  {
+   "check_id": "intervention_steps_stop_t21",
+   "frozen_value": "859/200000=0.429%",
+   "recomputed_value": {
+    "num": 859,
+    "den": 200000,
+    "pct": 0.429
+   },
+   "diff": null,
+   "status": "pass",
+   "source_file": "gate1a_intervention_analysis_2026-12-05/intervention_results.json",
+   "note": ""
+  },
+  {
+   "check_id": "intervention_episodes_stop_t21",
+   "frozen_value": "122/500=24.4%",
+   "recomputed_value": {
+    "num": 122,
+    "den": 500,
+    "pct": 24.4
+   },
+   "diff": null,
+   "status": "pass",
+   "source_file": "gate1a_intervention_analysis_2026-12-05/intervention_results.json",
+   "note": ""
+  },
+  {
+   "check_id": "intervention_steps_damp_t21",
+   "frozen_value": "1653/200000=0.827%",
+   "recomputed_value": {
+    "num": 1653,
+    "den": 200000,
+    "pct": 0.827
+   },
+   "diff": null,
+   "status": "pass",
+   "source_file": "gate1a_intervention_analysis_2026-12-05/intervention_results.json",
+   "note": ""
+  },
+  {
+   "check_id": "intervention_episodes_damp_t21",
+   "frozen_value": "140/500=28.0%",
+   "recomputed_value": {
+    "num": 140,
+    "den": 500,
+    "pct": 28.0
+   },
+   "diff": null,
+   "status": "pass",
+   "source_file": "gate1a_intervention_analysis_2026-12-05/intervention_results.json",
+   "note": ""
+  },
+  {
+   "check_id": "transitions_stop_t21",
+   "frozen_value": [
+    96,
+    30,
+    49,
+    325
+   ],
+   "recomputed_value": [
+    96,
+    30,
+    49,
+    325
+   ],
+   "diff": null,
+   "status": "pass",
+   "source_file": "gate1a_intervention_analysis_2026-12-05/intervention_results.json",
+   "note": ""
+  },
+  {
+   "check_id": "transitions_damp_t21",
+   "frozen_value": [
+    92,
+    34,
+    50,
+    324
+   ],
+   "recomputed_value": [
+    92,
+    34,
+    50,
+    324
+   ],
+   "diff": null,
+   "status": "pass",
+   "source_file": "gate1a_intervention_analysis_2026-12-05/intervention_results.json",
+   "note": ""
+  },
+  {
+   "check_id": "share_n10_I0_stop_t21",
+   "frozen_value": "33/49=67.3%",
+   "recomputed_value": "33/49=67.3%",
+   "diff": null,
+   "status": "pass",
+   "source_file": "gate1a_intervention_analysis_2026-12-05/intervention_results.json",
+   "note": ""
+  },
+  {
+   "check_id": "share_n10_I0_damp_t21",
+   "frozen_value": "39/50=78.0%",
+   "recomputed_value": "39/50=78.0%",
+   "diff": null,
+   "status": "pass",
+   "source_file": "gate1a_intervention_analysis_2026-12-05/intervention_results.json",
+   "note": ""
+  },
+  {
+   "check_id": "seed2_stop_decomposition",
+   "frozen_value": "-13 = -8 + (-5)",
+   "recomputed_value": {
+    "I0_net": -8,
+    "I1_net": -5,
+    "sum": -13,
+    "transition_net": -13
+   },
+   "diff": null,
+   "status": "pass",
+   "source_file": "gate1a_intervention_analysis_2026-12-05/intervention_results.json",
+   "note": ""
+  },
+  {
+   "check_id": "identity_n01_minus_n10_over_N_ForceDamp_T5",
+   "frozen_value": "Δsuccess = (n01−n10)/N",
+   "recomputed_value": {
+    "identity": -0.016,
+    "delta_success": -0.016
+   },
+   "diff": null,
+   "status": "pass",
+   "source_file": "gate1a_intervention_analysis_2026-12-05/intervention_results.json",
+   "note": ""
+  },
+  {
+   "check_id": "identity_n01_minus_n10_over_N_ForceDamp_T10",
+   "frozen_value": "Δsuccess = (n01−n10)/N",
+   "recomputed_value": {
+    "identity": -0.034,
+    "delta_success": -0.034
+   },
+   "diff": null,
+   "status": "pass",
+   "source_file": "gate1a_intervention_analysis_2026-12-05/intervention_results.json",
+   "note": ""
+  },
+  {
+   "check_id": "identity_n01_minus_n10_over_N_ForceDamp_T21",
+   "frozen_value": "Δsuccess = (n01−n10)/N",
+   "recomputed_value": {
+    "identity": -0.032,
+    "delta_success": -0.032
+   },
+   "diff": null,
+   "status": "pass",
+   "source_file": "gate1a_intervention_analysis_2026-12-05/intervention_results.json",
+   "note": ""
+  },
+  {
+   "check_id": "identity_n01_minus_n10_over_N_ForceStop_T5",
+   "frozen_value": "Δsuccess = (n01−n10)/N",
+   "recomputed_value": {
+    "identity": -0.028,
+    "delta_success": -0.028
+   },
+   "diff": null,
+   "status": "pass",
+   "source_file": "gate1a_intervention_analysis_2026-12-05/intervention_results.json",
+   "note": ""
+  },
+  {
+   "check_id": "identity_n01_minus_n10_over_N_ForceStop_T10",
+   "frozen_value": "Δsuccess = (n01−n10)/N",
+   "recomputed_value": {
+    "identity": -0.034,
+    "delta_success": -0.034
+   },
+   "diff": null,
+   "status": "pass",
+   "source_file": "gate1a_intervention_analysis_2026-12-05/intervention_results.json",
+   "note": ""
+  },
+  {
+   "check_id": "identity_n01_minus_n10_over_N_ForceStop_T21",
+   "frozen_value": "Δsuccess = (n01−n10)/N",
+   "recomputed_value": {
+    "identity": -0.038,
+    "delta_success": -0.038
+   },
+   "diff": null,
+   "status": "pass",
+   "source_file": "gate1a_intervention_analysis_2026-12-05/intervention_results.json",
+   "note": ""
+  },
+  {
+   "check_id": "transition_row_sum_ForceDamp_T5",
+   "frozen_value": "n00+n01+n10+n11 = N",
+   "recomputed_value": {
+    "sum": 500,
+    "N": 500
+   },
+   "diff": null,
+   "status": "pass",
+   "source_file": "gate1a_intervention_analysis_2026-12-05/intervention_results.json",
+   "note": ""
+  },
+  {
+   "check_id": "transition_row_sum_ForceDamp_T10",
+   "frozen_value": "n00+n01+n10+n11 = N",
+   "recomputed_value": {
+    "sum": 500,
+    "N": 500
+   },
+   "diff": null,
+   "status": "pass",
+   "source_file": "gate1a_intervention_analysis_2026-12-05/intervention_results.json",
+   "note": ""
+  },
+  {
+   "check_id": "transition_row_sum_ForceDamp_T21",
+   "frozen_value": "n00+n01+n10+n11 = N",
+   "recomputed_value": {
+    "sum": 500,
+    "N": 500
+   },
+   "diff": null,
+   "status": "pass",
+   "source_file": "gate1a_intervention_analysis_2026-12-05/intervention_results.json",
+   "note": ""
+  },
+  {
+   "check_id": "transition_row_sum_ForceStop_T5",
+   "frozen_value": "n00+n01+n10+n11 = N",
+   "recomputed_value": {
+    "sum": 500,
+    "N": 500
+   },
+   "diff": null,
+   "status": "pass",
+   "source_file": "gate1a_intervention_analysis_2026-12-05/intervention_results.json",
+   "note": ""
+  },
+  {
+   "check_id": "transition_row_sum_ForceStop_T10",
+   "frozen_value": "n00+n01+n10+n11 = N",
+   "recomputed_value": {
+    "sum": 500,
+    "N": 500
+   },
+   "diff": null,
+   "status": "pass",
+   "source_file": "gate1a_intervention_analysis_2026-12-05/intervention_results.json",
+   "note": ""
+  },
+  {
+   "check_id": "transition_row_sum_ForceStop_T21",
+   "frozen_value": "n00+n01+n10+n11 = N",
+   "recomputed_value": {
+    "sum": 500,
+    "N": 500
+   },
+   "diff": null,
+   "status": "pass",
+   "source_file": "gate1a_intervention_analysis_2026-12-05/intervention_results.json",
+   "note": ""
+  },
+  {
+   "check_id": "d2_m1_ratios",
+   "frozen_value": [
+    1.134,
+    1.084,
+    1.104,
+    0.892
+   ],
+   "recomputed_value": [
+    1.1339,
+    1.0838,
+    1.1035,
+    0.892
+   ],
+   "diff": 0.000500000000000167,
+   "status": "pass",
+   "source_file": "d2_2026-12-05/d2_results.json",
+   "note": ""
+  },
+  {
+   "check_id": "d2_m1_rhos",
+   "frozen_value": [
+    0.372,
+    0.413,
+    0.361,
+    0.457
+   ],
+   "recomputed_value": [
+    0.3718,
+    0.413,
+    0.3611,
+    0.4568
+   ],
+   "diff": 0.00020000000000003348,
+   "status": "pass",
+   "source_file": "d2_2026-12-05/d2_results.json",
+   "note": ""
+  },
+  {
+   "check_id": "d2_m1_median_rho",
+   "frozen_value": 0.3924,
+   "recomputed_value": 0.3924,
+   "diff": 0.0,
+   "status": "pass",
+   "source_file": "d2_2026-12-05/d2_results.json",
+   "note": ""
+  },
+  {
+   "check_id": "d2_m1_verdict_false",
+   "frozen_value": 0,
+   "recomputed_value": 0,
+   "diff": 0.0,
+   "status": "pass",
+   "source_file": "d2_2026-12-05/d2_results.json",
+   "note": ""
+  },
+  {
+   "check_id": "d2_m2_noise_dev_range",
+   "frozen_value": "1.4–1.75",
+   "recomputed_value": {
+    "min": 1.396,
+    "max": 1.7462
+   },
+   "diff": null,
+   "status": "pass",
+   "source_file": "d2_2026-12-05/d2_results.json",
+   "note": "实测范围 1.3960–1.7462，舍入后与指南 1.4–1.75 一致"
+  },
+  {
+   "check_id": "d2_m3_Q_over_lamC_range",
+   "frozen_value": "0.05–0.56",
+   "recomputed_value": {
+    "min": 0.0461,
+    "max": 0.5638
+   },
+   "diff": null,
+   "status": "pass",
+   "source_file": "d2_2026-12-05/d2_results.json",
+   "note": "实测范围 0.0461–0.5638，舍入后与指南 0.05–0.56 一致"
+  },
+  {
+   "check_id": "d2_m4_n",
+   "frozen_value": 22,
+   "recomputed_value": 22,
+   "diff": 0.0,
+   "status": "pass",
+   "source_file": "d2_2026-12-05/d2_results.json",
+   "note": ""
+  },
+  {
+   "check_id": "d2_m4_rho",
+   "frozen_value": 0.0062,
+   "recomputed_value": 0.0062,
+   "diff": 0.0,
+   "status": "pass",
+   "source_file": "d2_2026-12-05/d2_results.json",
+   "note": ""
+  },
+  {
+   "check_id": "d2_m4_R2",
+   "frozen_value": 0.0054,
+   "recomputed_value": 0.0054,
+   "diff": 0.0,
+   "status": "pass",
+   "source_file": "d2_2026-12-05/d2_results.json",
+   "note": ""
+  },
+  {
+   "check_id": "d2_m4_slope",
+   "frozen_value": 3.5396,
+   "recomputed_value": 3.539557,
+   "diff": -4.300000000023729e-05,
+   "status": "pass",
+   "source_file": "d2_2026-12-05/d2_results.json",
+   "note": ""
+  },
+  {
+   "check_id": "d2_m4_sign_match",
+   "frozen_value": 0.5,
+   "recomputed_value": 0.5,
+   "diff": 0.0,
+   "status": "pass",
+   "source_file": "d2_2026-12-05/d2_results.json",
+   "note": ""
+  },
+  {
+   "check_id": "d2_m4_drowned_verdict",
+   "frozen_value": 1,
+   "recomputed_value": 1,
+   "diff": 0.0,
+   "status": "pass",
+   "source_file": "d2_2026-12-05/d2_results.json",
+   "note": ""
+  },
+  {
+   "check_id": "d2plus_huber_ratios",
+   "frozen_value": [
+    0.673,
+    0.598,
+    0.443,
+    0.661
+   ],
+   "recomputed_value": [
+    0.6733,
+    0.5984,
+    0.443,
+    0.6614
+   ],
+   "diff": 0.00040000000000006697,
+   "status": "pass",
+   "source_file": "d2plus_2026-12-05/d2plus_results.json",
+   "note": ""
+  },
+  {
+   "check_id": "d2plus_log_ratios",
+   "frozen_value": [
+    0.746,
+    0.643,
+    0.526,
+    0.707
+   ],
+   "recomputed_value": [
+    0.7457,
+    0.6429,
+    0.5261,
+    0.7071
+   ],
+   "diff": 0.00029999999999996696,
+   "status": "pass",
+   "source_file": "d2plus_2026-12-05/d2plus_results.json",
+   "note": ""
+  },
+  {
+   "check_id": "d2plus_huber_median_acc",
+   "frozen_value": 0.847,
+   "recomputed_value": 0.847294,
+   "diff": 0.00029400000000001647,
+   "status": "pass",
+   "source_file": "d2plus_2026-12-05/d2plus_results.json",
+   "note": ""
+  },
+  {
+   "check_id": "d2plus_huber_min_ci_lo",
+   "frozen_value": 0.826,
+   "recomputed_value": 0.825692,
+   "diff": -0.00030799999999997496,
+   "status": "pass",
+   "source_file": "d2plus_2026-12-05/d2plus_results.json",
+   "note": ""
+  },
+  {
+   "check_id": "d2plus_loglabel_median_acc",
+   "frozen_value": 0.841,
+   "recomputed_value": 0.841101,
+   "diff": 0.00010100000000001774,
+   "status": "pass",
+   "source_file": "d2plus_2026-12-05/d2plus_results.json",
+   "note": ""
+  },
+  {
+   "check_id": "d2plus_loglabel_min_ci_lo",
+   "frozen_value": 0.818,
+   "recomputed_value": 0.817961,
+   "diff": -3.8999999999900226e-05,
+   "status": "pass",
+   "source_file": "d2plus_2026-12-05/d2plus_results.json",
+   "note": ""
+  },
+  {
+   "check_id": "d2plus_gate0",
+   "frozen_value": "pass",
+   "recomputed_value": true,
+   "diff": null,
+   "status": "pass",
+   "source_file": "d2plus_2026-12-05/d2plus_results.json",
+   "note": "per_loss_pass={'huber': True, 'loglabel': True}"
+  },
+  {
+   "check_id": "r1_objective_first10",
+   "frozen_value": 23.8141,
+   "recomputed_value": 23.814100971221922,
+   "diff": 9.712219224411456e-07,
+   "status": "pass",
+   "source_file": "r1_2026-12-05/sanity.json",
+   "note": ""
+  },
+  {
+   "check_id": "r1_objective_last10",
+   "frozen_value": 23.5196,
+   "recomputed_value": 23.519560499191286,
+   "diff": -3.9500808714620916e-05,
+   "status": "pass",
+   "source_file": "r1_2026-12-05/sanity.json",
+   "note": ""
+  },
+  {
+   "check_id": "r1_cpess_d0",
+   "frozen_value": 1.6793,
+   "recomputed_value": 1.6793149709701538,
+   "diff": 1.4970970153793672e-05,
+   "status": "pass",
+   "source_file": "r1_2026-12-05/sanity.json",
+   "note": ""
+  },
+  {
+   "check_id": "r1_cpess_dfinal",
+   "frozen_value": 1.4427,
+   "recomputed_value": 1.4426543712615967,
+   "diff": -4.562873840341375e-05,
+   "status": "pass",
+   "source_file": "r1_2026-12-05/sanity.json",
+   "note": ""
+  },
+  {
+   "check_id": "r1_cpess_ratio_recompute",
+   "frozen_value": "≈0.859 (=1.4427/1.6793 复算)",
+   "recomputed_value": 0.859073,
+   "diff": null,
+   "status": "pass",
+   "source_file": "r1_2026-12-05/sanity.json",
+   "note": "本脚本按指南公式复算，与归档 sanity.json ratio 一致"
+  },
+  {
+   "check_id": "r1_delta_median",
+   "frozen_value": 0.25,
+   "recomputed_value": 0.25,
+   "diff": 0.0,
+   "status": "pass",
+   "source_file": "r1_2026-12-05/sanity.json",
+   "note": ""
+  },
+  {
+   "check_id": "r1_delta_std",
+   "frozen_value": 0.0471,
+   "recomputed_value": 0.0471116378903389,
+   "diff": 1.163789033889473e-05,
+   "status": "pass",
+   "source_file": "r1_2026-12-05/sanity.json",
+   "note": ""
+  },
+  {
+   "check_id": "r1_sat",
+   "frozen_value": 0.942,
+   "recomputed_value": 0.9418076923076923,
+   "diff": -0.0001923076923076028,
+   "status": "pass",
+   "source_file": "r1_2026-12-05/sanity.json",
+   "note": ""
+  },
+  {
+   "check_id": "r1_dq_pred",
+   "frozen_value": 0.133,
+   "recomputed_value": 0.13330934941768646,
+   "diff": 0.0003093494176864553,
+   "status": "pass",
+   "source_file": "r1_2026-12-05/sanity.json",
+   "note": ""
+  },
+  {
+   "check_id": "r1_mu_C_d0",
+   "frozen_value": 1.377,
+   "recomputed_value": 1.3765530586242676,
+   "diff": -0.00044694137573242365,
+   "status": "pass",
+   "source_file": "r1_2026-12-05/sanity.json",
+   "note": ""
+  },
+  {
+   "check_id": "r1_mu_C_dfinal",
+   "frozen_value": 1.169,
+   "recomputed_value": 1.1688917875289917,
+   "diff": -0.00010821247100833986,
+   "status": "pass",
+   "source_file": "r1_2026-12-05/sanity.json",
+   "note": ""
+  },
+  {
+   "check_id": "r1_sigma_C_d0",
+   "frozen_value": 0.303,
+   "recomputed_value": 0.30276206135749817,
+   "diff": -0.00023793864250182262,
+   "status": "pass",
+   "source_file": "r1_2026-12-05/sanity.json",
+   "note": ""
+  },
+  {
+   "check_id": "r1_sigma_C_dfinal",
+   "frozen_value": 0.274,
+   "recomputed_value": 0.27376270294189453,
+   "diff": -0.00023729705810549007,
+   "status": "pass",
+   "source_file": "r1_2026-12-05/sanity.json",
+   "note": ""
+  },
+  {
+   "check_id": "r1_sanity_pattern",
+   "frozen_value": {
+    "1": true,
+    "2": false,
+    "3": true,
+    "4": true
+   },
+   "recomputed_value": {
+    "1": true,
+    "2": false,
+    "3": true,
+    "4": true
+   },
+   "diff": null,
+   "status": "pass",
+   "source_file": "r1_2026-12-05/sanity.json",
+   "note": "sanity 1/3/4 pass，2 fail → overall fail"
+  },
+  {
+   "check_id": "r1_member_losses",
+   "frozen_value": [
+    2.803591,
+    2.164177,
+    2.638473
+   ],
+   "recomputed_value": [
+    2.803591,
+    2.164177,
+    2.638473
+   ],
+   "diff": 0.0,
+   "status": "pass",
+   "source_file": "r1_2026-12-05/stage1_summary.json",
+   "note": ""
+  },
+  {
+   "check_id": "ffp_completeness",
+   "frozen_value": "2000 episodes / 1000 pairs, overall_ok",
+   "recomputed_value": {
+    "overall_ok": true,
+    "n_eps_total": 2000,
+    "ok_files": 10
+   },
+   "diff": null,
+   "status": "pass",
+   "source_file": "formal_reeval_96w_2026-12-02/completeness_report.json",
+   "note": ""
+  },
+  {
+   "check_id": "gate1a_pairing_integrity",
+   "frozen_value": "3500/3500 eps, error 0, 100×5 pairs",
+   "recomputed_value": {
+    "n_episodes_total": 3500,
+    "n_error_rows": 0,
+    "complete": true,
+    "n_pairs_per_seed": {
+     "1": 100,
+     "2": 100,
+     "3": 100,
+     "4": 100,
+     "5": 100
+    }
+   },
+   "diff": null,
+   "status": "pass",
+   "source_file": "gate1_grid_a_2026-12-05/grid_a_results.json:pairing_integrity",
+   "note": ""
+  },
+  {
+   "check_id": "r1_leakage",
+   "frozen_value": "v1=0; train 1040 / holdout 260 无交集; rollout=0",
+   "recomputed_value": {
+    "v1_samples_in_pool": 0,
+    "train_holdout_intersection": [],
+    "n_train_ep": 1040,
+    "n_holdout_ep": 260,
+    "leakage_all_pass": true,
+    "unit_tests_all_pass": true,
+    "rollout_calls": 0
+   },
+   "diff": null,
+   "status": "pass",
+   "source_file": "r1_2026-12-05/leakage_checks.json; unit_tests.json; r1_config.json",
+   "note": ""
+  },
+  {
+   "check_id": "units_direction_dsuccess_pp",
+   "frozen_value": "−0.13 (小数) = −13pp（指南 pp 换算）",
+   "recomputed_value": {
+    "decimal": -0.13,
+    "pp": -13.0
+   },
+   "diff": null,
+   "status": "pass",
+   "source_file": "gate1_grid_a_2026-12-05/grid_a_results.json",
+   "note": "Δ=filter−baseline；success 小数↔pp 换算抽查一致"
+  },
+  {
+   "check_id": "tables_no_nan_inf",
+   "frozen_value": "无 NaN/Inf 静默删除（指南声明）",
+   "recomputed_value": {
+    "n_offending_rows": 0,
+    "details": []
+   },
+   "diff": null,
+   "status": "pass",
+   "source_file": "final_experiment_data_report_2026-12-06/tables/*.csv",
+   "note": "本脚本扫描全部生成表格的单元格，无 NaN/Inf 字面量；missing 字段统一写 not_logged/空串并注释"
+  }
+ ]
+}

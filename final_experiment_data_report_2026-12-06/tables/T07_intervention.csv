@@ -1,0 +1,7 @@
+arm,num_intervened_steps,den_total_steps,all_step_intervention_rate,episode_any_numerator,episode_any_denominator,episode_any_rate,episodes_without_intervention,interventions_per_episode_p50_all_eps,interventions_per_episode_p90_all_eps,interventions_per_episode_max_all_eps,first_intervention_step_p50_given_I1,contact_step_intervention_rate,source
+ForceDamp_T5,2879,200000,0.014395,275,500,0.55,225,1.0,8.0,252.0,105.0,0.23720854,gate1a_intervention_analysis_2026-12-05/intervention_results.json:coverage.all5
+ForceDamp_T10,2124,200000,0.01062,217,500,0.434,283,0.0,6.0,161.0,106.0,0.19074989,gate1a_intervention_analysis_2026-12-05/intervention_results.json:coverage.all5
+ForceDamp_T21,1653,200000,0.008265,140,500,0.28,360,0.0,3.0,229.0,107.5,0.10423104,gate1a_intervention_analysis_2026-12-05/intervention_results.json:coverage.all5
+ForceStop_T5,3106,200000,0.01553,287,500,0.574,213,2.0,12.100000000000023,242.0,106.0,0.17408362,gate1a_intervention_analysis_2026-12-05/intervention_results.json:coverage.all5
+ForceStop_T10,1315,200000,0.006575,225,500,0.45,275,0.0,5.100000000000023,98.0,107.0,0.093454623,gate1a_intervention_analysis_2026-12-05/intervention_results.json:coverage.all5
+ForceStop_T21,859,200000,0.004295,122,500,0.244,378,0.0,2.0,117.0,110.5,0.06524381,gate1a_intervention_analysis_2026-12-05/intervention_results.json:coverage.all5

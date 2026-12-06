@@ -1,0 +1,63 @@
+section,step,objective,q_mean,pess_mean,norm_pen_mean,item,value,note
+train_curve,1,24.174648,-21.246634,2.546098,0,,,
+train_curve,50,23.863199,-21.21529,2.302019,0.00058883,,,
+train_curve,100,23.769909,-21.197769,2.2361,0.00062087,,,
+train_curve,150,23.725899,-21.183439,2.210292,0.00062039,,,
+train_curve,200,23.693588,-21.172764,2.191482,0.00062015,,,
+train_curve,250,23.671366,-21.165058,2.17886,0.00062062,,,
+train_curve,300,23.654812,-21.158873,2.169843,0.00062076,,,
+train_curve,350,23.640976,-21.153009,2.162909,0.00062046,,,
+train_curve,400,23.628693,-21.147293,2.157201,0.00062003,,,
+train_curve,450,23.617546,-21.141922,2.152175,0.0006197,,,
+train_curve,500,23.607485,-21.136944,2.147756,0.00061934,,,
+train_curve,550,23.59848,-21.132372,2.143901,0.00061965,,,
+train_curve,600,23.590778,-21.128241,2.1408,0.00061952,,,
+train_curve,650,23.58412,-21.124636,2.138144,0.00061884,,,
+train_curve,700,23.578161,-21.121437,2.135743,0.00061947,,,
+train_curve,750,23.57275,-21.118446,2.133636,0.00061952,,,
+train_curve,800,23.567913,-21.115767,2.131764,0.00061976,,,
+train_curve,850,23.563639,-21.113405,2.130099,0.00062009,,,
+train_curve,900,23.559639,-21.111263,2.128484,0.0006199,,,
+train_curve,950,23.556221,-21.109264,2.127249,0.00061992,,,
+train_curve,1000,23.552923,-21.107363,2.126035,0.00061998,,,
+train_curve,1050,23.54999,-21.105749,2.124887,0.00062008,,,
+train_curve,1100,23.547255,-21.104183,2.123871,0.0006207,,,
+train_curve,1150,23.544605,-21.102703,2.122852,0.00062055,,,
+train_curve,1200,23.542206,-21.101406,2.121896,0.00062049,,,
+train_curve,1250,23.540155,-21.100321,2.121057,0.00062107,,,
+train_curve,1300,23.537779,-21.099003,2.120136,0.00062138,,,
+train_curve,1350,23.535885,-21.098024,2.119338,0.00062144,,,
+train_curve,1400,23.533949,-21.096931,2.118604,0.0006214,,,
+train_curve,1450,23.532114,-21.095974,2.117844,0.00062145,,,
+train_curve,1500,23.530519,-21.095148,2.117173,0.0006216,,,
+train_curve,1550,23.528946,-21.094278,2.116561,0.00062187,,,
+train_curve,1600,23.527372,-21.093306,2.116038,0.00062196,,,
+train_curve,1650,23.525917,-21.092543,2.115434,0.00062198,,,
+train_curve,1700,23.524563,-21.091848,2.114861,0.00062202,,,
+train_curve,1750,23.523184,-21.091057,2.114354,0.00062197,,,
+train_curve,1800,23.521923,-21.090427,2.113802,0.00062224,,,
+train_curve,1850,23.520687,-21.089668,2.113389,0.00062221,,,
+train_curve,1900,23.519489,-21.088957,2.112965,0.00062224,,,
+train_curve,1950,23.518415,-21.088343,2.112564,0.00062254,,,
+train_curve,2000,23.517269,-21.08773,2.112102,0.00062228,,,
+config,,,,,,steps,2000,r1_2026-12-05/r1_config.json
+config,,,,,,lambda_fixed,1.15,r1_2026-12-05/r1_config.json
+config,,,,,,beta_norm,0.01,r1_2026-12-05/r1_config.json
+config,,,,,,trust_region,0.25,r1_2026-12-05/r1_config.json
+config,,,,,,steering_seed,7001,r1_2026-12-05/r1_config.json
+config,,,,,,lr,0.0003,r1_2026-12-05/r1_config.json
+config,,,,,,batch,train split 全批量 n=104000（v4a steering 即全批量口径）,r1_2026-12-05/r1_config.json
+config,,,,,,arch,ResidualSteering 23→128→128→28，末层零初始化（零残差），mode=mlp,r1_2026-12-05/r1_config.json
+config,,,,,,log_every,50,r1_2026-12-05/r1_config.json
+critic_members,,,,,,member_101_final_loss,2.803591,r1_2026-12-05/stage1_summary.json
+critic_members,,,,,,member_202_final_loss,2.164177,r1_2026-12-05/stage1_summary.json
+critic_members,,,,,,member_303_final_loss,2.638473,r1_2026-12-05/stage1_summary.json
+gpu_timing,,,,,,ensemble_s,31.9,r1_2026-12-05/stage1_summary.json
+gpu_timing,,,,,,steering_s,1426.1,r1_2026-12-05/stage1_summary.json
+gpu_timing,,,,,,total_gpu_s,1464.7,r1_2026-12-05/stage1_summary.json
+gpu_timing,,,,,,ensemble_pooled_ratio,0.39463337,ensemble MAE vs naive（参考，非闸门）
+status_header,,,,,,gate0,pass,r1_2026-12-05/r1_report.md 状态头（regex 解析）
+status_header,,,,,,sanity,fail,r1_2026-12-05/r1_report.md 状态头（regex 解析）
+status_header,,,,,,ood_trigger,n/a,r1_2026-12-05/r1_report.md 状态头（regex 解析）
+status_header,,,,,,gate1_first,not_run,r1_2026-12-05/r1_report.md 状态头（regex 解析）
+status_header,,,,,,gate1_replication,not_run,r1_2026-12-05/r1_report.md 状态头（regex 解析）
