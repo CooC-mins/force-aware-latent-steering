@@ -1,0 +1,33 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /data/miniconda/envs/dsrl/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Created environment with name NutAssemblySquare
+Action size is 7
+nut pos @reset: [-0.1101  0.1457  0.89  ]
+peg1 pos: [0.23 0.1  0.85]
+peg2 pos: [ 0.23 -0.1   0.85]
+geom 13 body=2 pos=[0.23 0.1  0.85]
+geom 14 body=2 pos=[0.23 0.1  0.85]
+geom 15 body=3 pos=[ 0.23 -0.1   0.85]
+geom 16 body=3 pos=[ 0.23 -0.1   0.85]
+geom 13 size=[0.016 0.016 0.1  ] type=6
+geom 14 size=[0.016 0.016 0.1  ] type=6
+geom 15 size=[0.02 0.1  0.  ] type=5
+geom 16 size=[0.02 0.1  0.  ] type=5
+nut geom 88 SquareNut_g0 size=[0.0105 0.0438 0.01  ]
+nut geom 89 SquareNut_g1 size=[0.0312 0.0105 0.01  ]
+nut geom 90 SquareNut_g2 size=[0.0312 0.0105 0.01  ]
+nut geom 91 SquareNut_g3 size=[0.0105 0.0438 0.01  ]
+nut geom 92 SquareNut_g4 size=[0.0253 0.0159 0.01  ]
+eef z @reset: 1.0008099140278894
+after 40 -z steps: nut z= [-0.11125673  0.14626996  0.83080485] oe= []
+nut xy: [-0.1113  0.1463] peg1 xy: [0.23 0.1 ]
+push direction x sign: 1.0
+p2 step 0: tot=0.000 net=[0. 0. 0.] ncon=0 nutz=0.8306
+p2 step 20: tot=0.000 net=[0. 0. 0.] ncon=0 nutz=0.8281
+p2 step 40: tot=0.000 net=[0. 0. 0.] ncon=0 nutz=0.8368
+p2 step 60: tot=0.000 net=[0. 0. 0.] ncon=0 nutz=0.8345
+p2 step 80: tot=0.000 net=[0. 0. 0.] ncon=0 nutz=0.8381
+p2 step 100: tot=0.000 net=[0. 0. 0.] ncon=0 nutz=0.8300
+=== hits (tot>1N) count: 0
+probe4 done

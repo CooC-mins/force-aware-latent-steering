@@ -1,0 +1,243 @@
+{
+  "seed": 20261205,
+  "device": "cuda:0",
+  "variant": "state-only C(s)：CostCritic(obs_dim=23, noise_dim=0)，其余与 D2+ Huber 完全一致",
+  "folds": {
+    "v2": {
+      "train_runs": [
+        "v3",
+        "v4a",
+        "v5"
+      ],
+      "n_train": 100000,
+      "n_val": 30000,
+      "val_mae": 4.854782,
+      "naive_mae": 7.465561,
+      "ratio": 0.6503,
+      "spearman_rho": 0.6134,
+      "val_ratio_curve": [
+        0.6601,
+        0.658,
+        0.6527,
+        0.6495,
+        0.6453,
+        0.6421,
+        0.6393,
+        0.6377,
+        0.638,
+        0.6423,
+        0.6395,
+        0.6427,
+        0.6431,
+        0.6434,
+        0.6444,
+        0.6466,
+        0.6478,
+        0.6486,
+        0.6502,
+        0.6503
+      ],
+      "final_loss": 2.867362,
+      "seed": 20273326,
+      "pairwise": {
+        "n_pairs": 1000000,
+        "n_valid": 524826,
+        "tie_frac": 0.475174,
+        "acc": 0.82753,
+        "ci_lo": 0.826445,
+        "ci_hi": 0.828538,
+        "boot_B": 1000
+      }
+    },
+    "v3": {
+      "train_runs": [
+        "v2",
+        "v4a",
+        "v5"
+      ],
+      "n_train": 110000,
+      "n_val": 20000,
+      "val_mae": 4.579874,
+      "naive_mae": 7.431606,
+      "ratio": 0.6163,
+      "spearman_rho": 0.6487,
+      "val_ratio_curve": [
+        0.6118,
+        0.6087,
+        0.6062,
+        0.6072,
+        0.6071,
+        0.6065,
+        0.6097,
+        0.6082,
+        0.6057,
+        0.6045,
+        0.6078,
+        0.6091,
+        0.6102,
+        0.6122,
+        0.6114,
+        0.6118,
+        0.6138,
+        0.6151,
+        0.6138,
+        0.6163
+      ],
+      "final_loss": 3.566229,
+      "seed": 20318466,
+      "pairwise": {
+        "n_pairs": 1000000,
+        "n_valid": 483801,
+        "tie_frac": 0.516199,
+        "acc": 0.866327,
+        "ci_lo": 0.865403,
+        "ci_hi": 0.867276,
+        "boot_B": 1000
+      }
+    },
+    "v4a": {
+      "train_runs": [
+        "v2",
+        "v3",
+        "v5"
+      ],
+      "n_train": 85000,
+      "n_val": 45000,
+      "val_mae": 2.523302,
+      "naive_mae": 6.100064,
+      "ratio": 0.4137,
+      "spearman_rho": 0.6175,
+      "val_ratio_curve": [
+        0.3553,
+        0.3588,
+        0.3628,
+        0.3695,
+        0.3748,
+        0.3816,
+        0.3867,
+        0.3928,
+        0.3955,
+        0.3937,
+        0.398,
+        0.3982,
+        0.4011,
+        0.4006,
+        0.4022,
+        0.407,
+        0.4058,
+        0.4085,
+        0.4133,
+        0.4137
+      ],
+      "final_loss": 3.871959,
+      "seed": 20330384,
+      "pairwise": {
+        "n_pairs": 1000000,
+        "n_valid": 493109,
+        "tie_frac": 0.506891,
+        "acc": 0.843698,
+        "ci_lo": 0.842621,
+        "ci_hi": 0.84474,
+        "boot_B": 1000
+      }
+    },
+    "v5": {
+      "train_runs": [
+        "v2",
+        "v3",
+        "v4a"
+      ],
+      "n_train": 95000,
+      "n_val": 35000,
+      "val_mae": 5.310508,
+      "naive_mae": 8.113661,
+      "ratio": 0.6545,
+      "spearman_rho": 0.6337,
+      "val_ratio_curve": [
+        0.6745,
+        0.6732,
+        0.6694,
+        0.6671,
+        0.665,
+        0.6617,
+        0.6573,
+        0.6554,
+        0.6541,
+        0.6504,
+        0.6495,
+        0.6501,
+        0.6517,
+        0.6502,
+        0.6538,
+        0.6541,
+        0.6545,
+        0.655,
+        0.6555,
+        0.6545
+      ],
+      "final_loss": 3.029578,
+      "seed": 20295404,
+      "pairwise": {
+        "n_pairs": 1000000,
+        "n_valid": 462022,
+        "tie_frac": 0.537978,
+        "acc": 0.869004,
+        "ci_lo": 0.867984,
+        "ci_hi": 0.869961,
+        "boot_B": 1000
+      }
+    }
+  },
+  "median_pairwise_acc": 0.855012,
+  "median_rho": 0.6256,
+  "gate0_style_check": {
+    "all_ratio_lt1": true,
+    "median_acc_ge_0p60": true,
+    "all_ci_lo_gt_0p5": true
+  },
+  "gate0_style_pass": true,
+  "comparison_frozen_C_s_delta_huber": {
+    "source": "d2plus_2026-12-05/d2plus_results.json tasks.t1.losses.huber（冻结存档，只读）",
+    "folds": {
+      "v2": {
+        "ratio": 0.6733,
+        "val_mae": 5.026476,
+        "naive_mae": 7.465561,
+        "spearman_rho": 0.6113,
+        "pairwise_acc": 0.826661,
+        "pairwise_ci_lo": 0.825692,
+        "pairwise_ci_hi": 0.827684
+      },
+      "v3": {
+        "ratio": 0.5984,
+        "val_mae": 4.447033,
+        "naive_mae": 7.431606,
+        "spearman_rho": 0.6317,
+        "pairwise_acc": 0.856075,
+        "pairwise_ci_lo": 0.85505,
+        "pairwise_ci_hi": 0.85702
+      },
+      "v4a": {
+        "ratio": 0.443,
+        "val_mae": 2.70248,
+        "naive_mae": 6.100064,
+        "spearman_rho": 0.6096,
+        "pairwise_acc": 0.838628,
+        "pairwise_ci_lo": 0.837525,
+        "pairwise_ci_hi": 0.839689
+      },
+      "v5": {
+        "ratio": 0.6614,
+        "val_mae": 5.366181,
+        "naive_mae": 8.113661,
+        "spearman_rho": 0.6165,
+        "pairwise_acc": 0.855959,
+        "pairwise_ci_lo": 0.854965,
+        "pairwise_ci_hi": 0.856942
+      }
+    },
+    "median_pairwise_acc": 0.847294,
+    "median_rho": 0.6139
+  },
+  "elapsed_s": 101.8
+}

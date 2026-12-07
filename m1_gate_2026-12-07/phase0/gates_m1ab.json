@@ -1,0 +1,59 @@
+{
+  "n_episodes_loaded": 150,
+  "gate_m1a": {
+    "checks": [],
+    "i0_episodes": 3,
+    "n01": 0,
+    "n10": 0,
+    "pass": true
+  },
+  "gate_m1b": {
+    "delta_oe_ms_peak": {
+      "delta": -0.3756000000000002,
+      "ci": [
+        -2.2547550000000007,
+        1.2225474999999997
+      ],
+      "n_pairs": 10
+    },
+    "delta_oe_fti": {
+      "delta": 15.926000000000002,
+      "ci": [
+        -1.0917930000000007,
+        45.091618
+      ],
+      "n_pairs": 10
+    },
+    "delta_oe_sum_peak": {
+      "delta": -2.3234999999999997,
+      "ci": [
+        -4.2273249999999996,
+        -0.7608900000000002
+      ],
+      "n_pairs": 10
+    },
+    "success": {
+      "baseline": 0.7461538461538462,
+      "adm15": 0.9,
+      "stop21": 1.0,
+      "n": {
+        "baseline": 130,
+        "adm15": 10,
+        "stop21": 10
+      }
+    },
+    "delta_success_adm15_vs_baseline": {
+      "delta": -0.1,
+      "ci": [
+        -0.3,
+        0.0
+      ],
+      "n_pairs": 10
+    },
+    "pass": false,
+    "conditions": {
+      "delta_oe_ms_peak_ci_upper_lt_0": false,
+      "success_adm15_gt_stop21": false
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "created": "2026-12-07 20:33:23",
+  "label": "corrected force extraction + synchronized policy sampling（替代性重估）",
+  "arms": [
+    "baseline",
+    "stop21",
+    "adm15"
+  ],
+  "policy_seeds": [
+    1
+  ],
+  "eval_seeds": [
+    50000,
+    50001,
+    50002,
+    50003,
+    50004,
+    50005,
+    50006,
+    50007,
+    50008,
+    50009
+  ],
+  "n_episodes_total": 30,
+  "offset": "+10mm (qpos[9]+=0.01, 与 Gate 1 A 相同)",
+  "rng_sync_salt": "m1_phase0_v1",
+  "force_extractor": "src/steer_comply/force_sensor.py (bulk accessor; 统一接口)",
+  "max_chunks": 100,
+  "act_steps": 4,
+  "dt_s": 0.05,
+  "ckpts": {
+    "1": {
+      "path": "logs/robomimic-dsrl/robomimic_square_dsrl_2026-11-17_21-11-19_1/2026-11-17_21-11-19_1/checkpoint/ft_policy_240000_steps.zip",
+      "sha256": "1c069f9ce7213ffb08a8e01d75a434ed21b143d625e251cdd34127015ed727bc"
+    }
+  },
+  "config_echo": {
+    "quantity_note": "3500 = 5 policy seeds × 7 arms × 100 eval seeds × 单偏移条件(+10mm)；+15mm 仅用于 Oracle 阶段，不计入本 3500",
+    "pairing_key": "(policy_seed, eval_ep_seed, init_state_hash)",
+    "old_gate1a_merge": "不与旧非同步、错误力值 Gate 1 A 合并；不作独立复现合并"
+  }
+}

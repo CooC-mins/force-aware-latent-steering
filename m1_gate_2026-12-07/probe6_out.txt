@@ -1,0 +1,20 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /data/miniconda/envs/dsrl/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Created environment with name NutAssemblySquare
+Action size is 7
+phase1: settle -z x40
+  [p10] nut=[-0.1001  0.1457  0.8423] tot=0.000 net=[0. 0. 0.]
+  [p120] nut=[-0.1001  0.1457  0.83  ] tot=0.000 net=[0. 0. 0.]
+phase2: lift
+phase3: translate to peg1 xy + offset
+  [t0] nut=[-0.0986  0.1485  0.83  ] d=[ 0.3536 -0.0485]
+  [t40] nut=[-0.0986  0.1485  0.83  ] d=[ 0.3536 -0.0485]
+  [t80] nut=[-0.0986  0.1485  0.83  ] d=[ 0.3536 -0.0485]
+  [t120] nut=[-0.0986  0.1485  0.83  ] d=[ 0.3536 -0.0485]
+  [t160] nut=[-0.0986  0.1485  0.83  ] d=[ 0.3536 -0.0485]
+phase4: jam press -z
+Traceback (most recent call last):
+  File "/data/coding/dsrl/m1_gate_2026-12-07/probe_sign6.py", line 114, in <module>
+    print(f"jam steps with net norm>2N: {sel.sum()}, mean Fz on those = {fz_hist[sel].mean() if sel.any() else None:.3f}")
+TypeError: unsupported format string passed to NoneType.__format__

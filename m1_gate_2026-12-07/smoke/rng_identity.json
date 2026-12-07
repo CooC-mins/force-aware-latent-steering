@@ -1,0 +1,30 @@
+{
+  "r1_reproducibility": {
+    "pass": true,
+    "detail": "episode 50000 两次运行轨迹哈希一致=True"
+  },
+  "r2_noop_identity": {
+    "pass": true,
+    "detail": "baseline vs admittance(f_th=1e9) 2 episodes 动作+观测逐位一致、无干预标记"
+  },
+  "r3_I0_hash_identity": {
+    "pass": true,
+    "detail": "seeds=[50000, 50001, 50002, 50003]: 零干预 episode 轨迹全等 3/3，干预 episode 1"
+  },
+  "r3_first_divergence_at_first_intervention": {
+    "pass": true,
+    "detail": "干预 episode 前缀一致、首个分歧步==首个干预步：True（无干预 episode 则记 n/a 通过）"
+  },
+  "rng_stream_separation": {
+    "seeding": "EpisodeRNGSync 在 env.reset(seed) 之前播种 python random/numpy/torch/torch.cuda",
+    "policy_sampling": "SAC actor 采样消耗 torch 全局流（predict_diffused, deterministic=False）——同步对象",
+    "extractor": "EnvForceExtractor 无随机源（exact_contact 模式），不消耗任何 RNG 流",
+    "ddim": "DDIM eta=0 确定性去噪，无内部采样（dppo/model/diffusion/diffusion.py L284-287）",
+    "env": "env.reset(seed=eval_ep_seed) 在播种后调用，reset 内部采样被同一流覆盖"
+  },
+  "r4_rng_streams_documented": {
+    "pass": true,
+    "detail": "分流事实已记录（见 JSON）"
+  },
+  "overall": "PASS"
+}

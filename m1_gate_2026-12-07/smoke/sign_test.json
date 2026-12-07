@@ -1,0 +1,39 @@
+{
+  "p1_bulk_ortho_det": {
+    "pass": true,
+    "detail": "max ortho err=0.00e+00"
+  },
+  "p1_force_on_box_z": {
+    "pass": true,
+    "detail": "ΣFz_on_box=9.809N (expect ≈ +9.8N, > +2N)"
+  },
+  "p1_struct_reproduces_old_bug": {
+    "pass": true,
+    "detail": "struct accessor frames all-zero (旧生产路径错误复现)"
+  },
+  "p2_contacts_found": {
+    "pass": true,
+    "detail": "obj×peg 施压接触步数=20"
+  },
+  "p2_all_fz_positive": {
+    "pass": true,
+    "detail": "n=20, min Fz=11.248, mean Fz=31.093 (> +2N, 指向脱离侧)"
+  },
+  "p3_norm_conservation": {
+    "pass": true,
+    "detail": "n=20085, max |ratio-1|=0.00e+00"
+  },
+  "p3_ortho_bounded": {
+    "pass": true,
+    "detail": "max ortho err=1.04e-15"
+  },
+  "p3_geom_classification": {
+    "pass": true,
+    "detail": "obj×peg contacts=43, 分类无混淆=True"
+  },
+  "p3_obj_env_recovered": {
+    "pass": true,
+    "detail": "obj×env(table) contacts=6843（旧 struct 路径下被错误归零，corrected 恢复）"
+  },
+  "overall": "PASS"
+}

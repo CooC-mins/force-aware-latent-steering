@@ -1,0 +1,115 @@
+{
+  "controller_config": {
+    "type": "OperationalSpaceController",
+    "input_min": [
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0
+    ],
+    "input_max": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "output_min": [
+      -0.05,
+      -0.05,
+      -0.05,
+      -0.5,
+      -0.5,
+      -0.5
+    ],
+    "output_max": [
+      0.05,
+      0.05,
+      0.05,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  "cfg_pos_scale_per_axis": {
+    "pass": true,
+    "detail": "Δxyz output range per axis = [-0.05 -0.05 -0.05]..[0.05 0.05 0.05] m/step"
+  },
+  "cfg_rot_scale_per_axis": {
+    "pass": true,
+    "detail": "Δrot output range per axis = [-0.5 -0.5 -0.5]..[0.5 0.5 0.5] rad/step"
+  },
+  "displacement_measurement": {
+    "setpoint_m": 0.05,
+    "measured_m": [
+      0.006402626421327257,
+      0.0010342313738740847,
+      0.006260519432216914
+    ],
+    "ratio": [
+      0.12805252842654513,
+      0.020684627477481694,
+      0.12521038864433828
+    ]
+  },
+  "disp_order_of_magnitude": {
+    "pass": true,
+    "detail": "逐轴实测位移 [0.0064  0.00103 0.00626] m（设定 0.05，跟踪比 [0.128 0.021 0.125]；OSC 阻抗限速，非瞬时到位）"
+  },
+  "syn_no_contact_identity": {
+    "pass": true,
+    "detail": "dp_yield_norm=0.0（恒等容差 1e-12）"
+  },
+  "syn_threshold_trigger": {
+    "pass": true,
+    "detail": "10/15/21N：阈值以下不触发、以上触发"
+  },
+  "syn_intervention_nonzero": {
+    "pass": true,
+    "detail": "dp_yield_norm=0.02300"
+  },
+  "syn_tangential_preserved": {
+    "pass": true,
+    "detail": "切向 Δy 输入 0.8 → 输出 0.8000000000000002（完整保留，clip 前后一致）"
+  },
+  "syn_inward_blocked": {
+    "pass": true,
+    "detail": "硬怼分量 Δx=-0.4 → 输出 0.0600（法向挤压被阻断+退让）"
+  },
+  "syn_yield_dot_F_positive": {
+    "pass": true,
+    "detail": "dp_yield·F=0.46000 ≥ 0"
+  },
+  "syn_clip_loss_recorded": {
+    "pass": true,
+    "detail": "clip_loss_tangential=0.10000（clip 后切向损失，记录字段存在）"
+  },
+  "syn_saturated_clip": {
+    "pass": true,
+    "detail": "clip 后 |a_y|=1.0000 ≤ 1"
+  },
+  "syn_decay_counts_as_intervention": {
+    "pass": true,
+    "detail": "衰减期 y_norm=0.00300>0 → intervened=True, triggered=False"
+  },
+  "syn_y_decays_to_zero": {
+    "pass": true,
+    "detail": "y 在 15 步内衰减到干预阈值以下"
+  },
+  "syn_grip_rot_untouched": {
+    "pass": true,
+    "detail": "grip -1.0→-1.0, rot 维不变"
+  },
+  "syn_deterministic": {
+    "pass": true,
+    "detail": "两次相同序列输出逐位一致"
+  },
+  "syn_reset_clears_y": {
+    "pass": true,
+    "detail": "reset 前 y_norm=0.00600 → 0"
+  },
+  "overall": "PASS"
+}

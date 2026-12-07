@@ -1,0 +1,55 @@
+{
+  "verdict": "SCENARIO_C",
+  "python": "/data/miniconda/envs/dsrl/bin/python",
+  "mujoco_version": "2.3.5",
+  "robosuite_version": "1.4.1",
+  "summary": "mujoco 2.3.5 pybind 逐项访问器 d.contact[i].frame / .pos 返回垃圾数据（首元素 broadcast / 全零）；集合访问器 d.contact.frame / .pos 返回正确旋转矩阵与接触位置。gate1_filters.py / formal_reeval.py 使用逐项路径，故 Gate 0/1 的 oe_sum / oe_ms / oe_normal / oe_fti / oe_ms_peak 全部被污染。",
+  "robosuite_env_contacts": {
+    "state": "reset(seed=50000) + qpos[9]+=0.01 offset sync + settle -z x30, ncon=6",
+    "per_item_production_path": [
+      {"i": 0, "pair": "table_collision x gripper0_finger2_collision", "orth_err": 1.732, "det": 0.0, "res_norm": 242.284, "fw_norm": 0.0},
+      {"i": 1, "pair": "table_collision x SquareNut_g0", "orth_err": 1.732, "det": 0.0, "res_norm": 4.708, "fw_norm": 0.0},
+      {"i": 2, "pair": "table_collision x SquareNut_g0", "orth_err": 1.732, "det": 0.0, "res_norm": 2.572, "fw_norm": 0.0},
+      {"i": 3, "pair": "table_collision x SquareNut_g1", "orth_err": 1.732, "det": 0.0, "res_norm": 3.427, "fw_norm": 0.0},
+      {"i": 4, "pair": "table_collision x SquareNut_g1", "orth_err": 1.732, "det": 0.0, "res_norm": 2.284, "fw_norm": 0.0},
+      {"i": 5, "pair": "SquareNut_g0 x gripper0_hand_collision", "orth_err": 1.424, "det": 0.0, "res_norm": 12.814, "fw_norm": 10.039, "fw": [-5.796, -5.796, -5.796]}
+    ],
+    "collection_accessor_workaround": [
+      {"i": 0, "orth_err": 2.93e-44, "det": 1.0, "pos": [-0.112, 0.0292, 0.8193], "res_norm": 242.284, "fw": [-96.036, 28.828, 220.562]},
+      {"i": 1, "orth_err": 0.0, "det": 1.0, "pos": [-0.1588, 0.1284, 0.8175], "res_norm": 4.708, "fw": [-0.934, -1.24, 4.445]},
+      {"i": 2, "orth_err": 0.0, "det": 1.0, "pos": [-0.149, 0.1468, 0.8187], "res_norm": 2.572, "fw": [-0.578, -1.024, 2.287]},
+      {"i": 3, "orth_err": 0.0, "det": 1.0, "pos": [-0.153, 0.1393, 0.8182], "res_norm": 3.427, "fw": [-0.722, -1.111, 3.161]},
+      {"i": 4, "orth_err": 0.0, "det": 1.0, "pos": [-0.1346, 0.1293, 0.8189], "res_norm": 2.284, "fw": [-0.554, -1.01, 1.971]},
+      {"i": 5, "orth_err": 4.16e-16, "det": 1.0, "pos": [-0.1301, 0.111, 0.8364], "res_norm": 12.814, "fw": [-2.79, -4.386, 11.712]}
+    ]
+  },
+  "pure_mujoco_box_on_plane": {
+    "per_item": "frame 全零 (orth=1.732, det=0), pos broadcast 首元素; |res|=2.452 (=mg/4, 正确), |fw|=0",
+    "collection": "frame=[[0,0,1],[0,1,0],[-1,0,0]] 正交 det=1; pos=角点正确坐标; fw_z=+2.452 与重力平衡一致"
+  },
+  "stale_view_test": "持 c.frame ndarray 跨 1 个 env.step：6 个 view 中 2 个内容变化 => 生产路径为 live view（但即时读取即垃圾，stale 非主因）",
+  "production_evidence_gate1_jsonl": {
+    "file": "gate1_grid_a_2026-12-05/episodes_s1_ForceStop_T10.jsonl (前5 episode)",
+    "oe_normal_norm_stats": {"n": 611, "min": 0.0035, "max": 1.7320508, "mean": 1.0986},
+    "note": "合法接触法向范数应≈1.0；max=√3 恰为 (±1,±1,±1) 行 => 生产 oe_normal 为 garbage"
+  },
+  "sign_convention_validated_collection_path": {
+    "rule": "F_ctl(env/peg→obj) = +fw 若 obj=geom2，= -fw 若 obj=geom1（依据 mj_rnePostConstraint：mj_contactForce 世界系力 = 作用在 geom2 所在 body 上的力）",
+    "nut_pressed_down_on_table_F_ctl": [-2.789, -4.386, 11.864],
+    "F_ctl_z": 11.864,
+    "expectation": "> +2N ✓ （nut 下压桌面时 F_ctl[2]>0，符号口径成立）"
+  },
+  "distortion_analysis": {
+    "formula": "逐项路径 fw = (R[0,0]·全1矩阵).T @ res = n_x·(N+f1+f2)·(1,1,1)，‖fw‖=√3·|n_x|·|N+f1+f2|；真值 ‖res‖=√(N²+f1²+f2²)",
+    "examples": [
+      "table×SquareNut 接触法向≈±z => n_x=0 => 生产 fw=0（'2000 episodes obj×env 零非零接触' 为 bug 假象）",
+      "SquareNut×hand: 真值 12.814N -> 生产 10.039N，方向 (−5.796,−5.796,−5.796) 无物理意义"
+    ]
+  },
+  "consequences": [
+    "Gate 0/1 的 oe_sum、oe_ms、oe_normal、oe_fti、oe_ms_peak、ge_sum/ge_ms（凡用 frame.T@res[:3] 者）全部失真，需审计；不重跑、不覆盖旧结果",
+    "mj_contactForce 返回的接触系力 res[:3] 本身正确（box probe: mg/4；norm 合理）",
+    "修复方案（待指挥部批准）：用集合访问器 raw_data.contact.frame / .pos（已验证正交 det=1、pos 正确、方向符合物理），无需 monkey patch/安装；但需修改 gate1_filters.py（当前禁止改动），且冻结指标口径变化需重新审计",
+    "按指挥部 Scenario C：STOP — 未实现 steer_comply wrapper，未启动 Phase-0"
+  ]
+}

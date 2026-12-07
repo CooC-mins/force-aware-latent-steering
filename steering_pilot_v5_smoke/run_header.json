@@ -1,0 +1,52 @@
+{
+  "type": "run_header",
+  "spec": "steering pilot v5 (locked)",
+  "single_variable_change": "independent EMA network beta=0.5 per iter; rollout/eval use EMA, raw trains normally",
+  "ema_beta": 0.5,
+  "changes_vs_v4a": [
+    "EMA beta=0.5 (only change)",
+    "mid@5 = 100 paired seeds (reversal main evidence)",
+    "mid@10/15 cancelled"
+  ],
+  "label": "remaining episode oe_fti (exact, per-substep oe_sum)",
+  "trust_region": 0.25,
+  "cost_target": 3.61,
+  "lam_lr": 0.01,
+  "critic_loss": "plain_mse",
+  "val_baseline": "global_mean_remaining_fti_frozen_val",
+  "critic_steps_per_iter": 10,
+  "critic_minibatch": 64,
+  "n_iters": 1,
+  "train_eps": 1,
+  "eval_seeds": [
+    60000,
+    60000
+  ],
+  "warmup_seeds": [
+    61000,
+    61001
+  ],
+  "train_seed_base": 62000,
+  "seed_segments_disjoint": "eval 60000-60099 / warmup 61000-61099 / train 62000+",
+  "buffer_cap_eps": 800,
+  "fti_amplitude_pass": {
+    "formula": "A=max-min realized fti",
+    "A_v3": 10.4,
+    "A_pass": 5.2,
+    "aux_spike_max": 7.22,
+    "partial_band": "5.2-7 & spike 频率下降 & 单步反转消失 → 部分改善，人工看轨迹"
+  },
+  "reversal_criteria": {
+    "fti_final_minus_mid_gt": 1.0,
+    "success_final_minus_mid_lt": -0.03
+  },
+  "success_wording": "只写点估计未明显下降，禁写非劣成立",
+  "ema": "beta=0.5 per-iter, rollout/eval use EMA, raw trains normally",
+  "steering_updates": 5,
+  "lr_critic": 0.0003,
+  "lr_steering": 0.0003,
+  "torch_seed": 0,
+  "ckpt": "logs/robomimic-dsrl/robomimic_square_dsrl_2026-11-17_21-11-19_1/2026-11-17_21-11-19_1/checkpoint/ft_policy_240000_steps.zip",
+  "dx": 0.01,
+  "smoke": true
+}

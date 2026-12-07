@@ -1,0 +1,43 @@
+{
+  "g1_bulk_valid_reproduced": {
+    "pass": true,
+    "detail": "ncon=6: bulk 路径范数守恒/正交（smoke/sign_test.json 实证 max err=1.04e-15）"
+  },
+  "g3_struct_reproduces_old_artifact": {
+    "pass": true,
+    "detail": "obj×env 接触：struct 全零 4 条（=旧归档'零非零接触'假象），bulk 恢复 4 条"
+  },
+  "g2_classification_three_groups": {
+    "pass": true,
+    "detail": "接触组=['envxgripper', 'envxobj', 'objxgripper']；geom 分类字段（struct geom1/geom2）正确可用"
+  },
+  "g2_obj_env_direction": {
+    "pass": true,
+    "detail": "obj×env(table) 方向由 sign_test p1/p2 实证：box-on-plane ΣFz=+9.809N；Square 下压 20/20 接触 Fz>+2N"
+  },
+  "g4_shared_interface": {
+    "pass": true,
+    "detail": "评估管线与控制器共用 EnvForceExtractor；全库无 struct frame 访问器残留"
+  },
+  "g5_smoke_eval_complete": {
+    "pass": true,
+    "detail": "baseline: n=10/10, success=10, 字段全=True, oe_contact_steps=3521; stop21: n=10/10, success=10, 字段全=True, oe_contact_steps=3524; adm15: n=10/10, success=9, 字段全=True, oe_contact_steps=3523"
+  },
+  "g5_header_config_echo": {
+    "pass": true,
+    "detail": "run_header 1 份（含 3500=单偏移数量解释、配对键、不合并声明、ckpt sha256）"
+  },
+  "g6_unittest_sign": {
+    "pass": true,
+    "detail": "m1_gate_2026-12-07/smoke/sign_test.json overall=PASS"
+  },
+  "g6_unittest_action_scaling": {
+    "pass": true,
+    "detail": "m1_gate_2026-12-07/smoke/action_scaling_test.json overall=PASS"
+  },
+  "g6_unittest_rng_identity": {
+    "pass": true,
+    "detail": "m1_gate_2026-12-07/smoke/rng_identity.json overall=PASS"
+  },
+  "gate_verdict": "PASS"
+}

@@ -1,0 +1,32 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /data/miniconda/envs/dsrl/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Created environment with name NutAssemblySquare
+Action size is 7
+table_collision geom 7: pos=[0.    0.    0.795] size=[0.4   0.4   0.025] type=6
+peg geom 13: pos=[0.23 0.1  0.85] size=[0.016 0.016 0.1  ]
+peg geom 14: pos=[0.23 0.1  0.85] size=[0.016 0.016 0.1  ]
+peg geom 15: pos=[ 0.23 -0.1   0.85] size=[0.02 0.1  0.  ]
+peg geom 16: pos=[ 0.23 -0.1   0.85] size=[0.02 0.1  0.  ]
+nut qpos: [-0.1101  0.1457  0.89    0.8586  0.      0.      0.5127]
+nut center z: 0.89
+after settle: nut= [-0.1113  0.1463  0.8308]
+raw contacts (incl tiny):
+   table_collision x gripper0_hand_collision [env,gripper] fw= [0. 0. 0.]
+   table_collision x gripper0_finger2_collision [env,gripper] fw= [0. 0. 0.]
+   table_collision x SquareNut_g0 [env,obj] fw= [0. 0. 0.]
+   table_collision x SquareNut_g0 [env,obj] fw= [0. 0. 0.]
+   table_collision x SquareNut_g1 [env,obj] fw= [0. 0. 0.]
+   table_collision x SquareNut_g1 [env,obj] fw= [0. 0. 0.]
+   table_collision x SquareNut_g1 [env,obj] fw= [0. 0. 0.]
+   table_collision x SquareNut_g3 [env,obj] fw= [0. 0. 0.]
+   SquareNut_g0 x gripper0_hand_collision [obj,gripper] fw= [-12.559 -12.559 -12.559]
+push step 0: nut=[-0.1111  0.1465  0.8308]
+push step 10: nut=[-0.1061  0.1453  0.8307]
+push step 20: nut=[-0.0834  0.1447  0.8309]
+push step 30: nut=[-0.0351  0.1396  0.8302]
+push step 40: nut=[-0.0313  0.141   0.83  ]
+push step 50: nut=[-0.0313  0.141   0.83  ]
+oe contacts after push: [('table_collision', 'SquareNut_g0', [0.0, 0.0, 0.0]), ('table_collision', 'SquareNut_g0', [0.0, 0.0, 0.0]), ('table_collision', 'SquareNut_g0', [0.0, 0.0, 0.0]), ('table_collision', 'SquareNut_g0', [0.0, 0.0, 0.0]), ('table_collision', 'SquareNut_g1', [0.0, 0.0, 0.0]), ('table_collision', 'SquareNut_g1', [0.0, 0.0, 0.0]), ('table_collision', 'SquareNut_g1', [0.0, 0.0, 0.0]), ('table_collision', 'SquareNut_g1', [0.0, 0.0, 0.0]), ('table_collision', 'SquareNut_g2', [0.0, 0.0, 0.0]), ('table_collision', 'SquareNut_g2', [0.0, 0.0, 0.0]), ('table_collision', 'SquareNut_g2', [0.0, 0.0, 0.0]), ('table_collision', 'SquareNut_g2', [0.0, 0.0, 0.0]), ('table_collision', 'SquareNut_g3', [0.0, 0.0, 0.0]), ('table_collision', 'SquareNut_g3', [0.0, 0.0, 0.0]), ('table_collision', 'SquareNut_g3', [0.0, 0.0, 0.0]), ('table_collision', 'SquareNut_g3', [0.0, 0.0, 0.0]), ('table_collision', 'SquareNut_g4', [0.0, 0.0, 0.0]), ('table_collision', 'SquareNut_g4', [0.0, 0.0, 0.0]), ('table_collision', 'SquareNut_g4', [0.0, 0.0, 0.0]), ('table_collision', 'SquareNut_g4', [0.0, 0.0, 0.0])]
+net(obj-side): [0. 0. 0.]
+probe5 done
