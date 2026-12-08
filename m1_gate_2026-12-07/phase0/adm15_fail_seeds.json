@@ -1,0 +1,571 @@
+{
+  "definition": "Phase-0 adm15 success==False \u7684 (policy_seed, eval_ep_seed)\uff1b\u9884\u6ce8\u518c \u00a76 \u56f0\u96be\u79cd\u5b50\u96c6",
+  "count": 141,
+  "note": "\u6570\u91cf >=20\uff0c\u65e0\u9700\u6269\u5230 success \u6700\u4f4e 50 \u4e2a\u79cd\u5b50",
+  "seeds": [
+    {
+      "policy_seed": 1,
+      "eval_ep_seed": 50009
+    },
+    {
+      "policy_seed": 1,
+      "eval_ep_seed": 50016
+    },
+    {
+      "policy_seed": 1,
+      "eval_ep_seed": 50018
+    },
+    {
+      "policy_seed": 1,
+      "eval_ep_seed": 50021
+    },
+    {
+      "policy_seed": 1,
+      "eval_ep_seed": 50024
+    },
+    {
+      "policy_seed": 1,
+      "eval_ep_seed": 50026
+    },
+    {
+      "policy_seed": 1,
+      "eval_ep_seed": 50029
+    },
+    {
+      "policy_seed": 1,
+      "eval_ep_seed": 50033
+    },
+    {
+      "policy_seed": 1,
+      "eval_ep_seed": 50035
+    },
+    {
+      "policy_seed": 1,
+      "eval_ep_seed": 50054
+    },
+    {
+      "policy_seed": 1,
+      "eval_ep_seed": 50056
+    },
+    {
+      "policy_seed": 1,
+      "eval_ep_seed": 50066
+    },
+    {
+      "policy_seed": 1,
+      "eval_ep_seed": 50070
+    },
+    {
+      "policy_seed": 1,
+      "eval_ep_seed": 50075
+    },
+    {
+      "policy_seed": 1,
+      "eval_ep_seed": 50079
+    },
+    {
+      "policy_seed": 1,
+      "eval_ep_seed": 50080
+    },
+    {
+      "policy_seed": 1,
+      "eval_ep_seed": 50081
+    },
+    {
+      "policy_seed": 1,
+      "eval_ep_seed": 50086
+    },
+    {
+      "policy_seed": 1,
+      "eval_ep_seed": 50090
+    },
+    {
+      "policy_seed": 1,
+      "eval_ep_seed": 50091
+    },
+    {
+      "policy_seed": 1,
+      "eval_ep_seed": 50097
+    },
+    {
+      "policy_seed": 2,
+      "eval_ep_seed": 50000
+    },
+    {
+      "policy_seed": 2,
+      "eval_ep_seed": 50002
+    },
+    {
+      "policy_seed": 2,
+      "eval_ep_seed": 50006
+    },
+    {
+      "policy_seed": 2,
+      "eval_ep_seed": 50011
+    },
+    {
+      "policy_seed": 2,
+      "eval_ep_seed": 50012
+    },
+    {
+      "policy_seed": 2,
+      "eval_ep_seed": 50014
+    },
+    {
+      "policy_seed": 2,
+      "eval_ep_seed": 50016
+    },
+    {
+      "policy_seed": 2,
+      "eval_ep_seed": 50018
+    },
+    {
+      "policy_seed": 2,
+      "eval_ep_seed": 50020
+    },
+    {
+      "policy_seed": 2,
+      "eval_ep_seed": 50021
+    },
+    {
+      "policy_seed": 2,
+      "eval_ep_seed": 50023
+    },
+    {
+      "policy_seed": 2,
+      "eval_ep_seed": 50024
+    },
+    {
+      "policy_seed": 2,
+      "eval_ep_seed": 50026
+    },
+    {
+      "policy_seed": 2,
+      "eval_ep_seed": 50029
+    },
+    {
+      "policy_seed": 2,
+      "eval_ep_seed": 50031
+    },
+    {
+      "policy_seed": 2,
+      "eval_ep_seed": 50033
+    },
+    {
+      "policy_seed": 2,
+      "eval_ep_seed": 50034
+    },
+    {
+      "policy_seed": 2,
+      "eval_ep_seed": 50037
+    },
+    {
+      "policy_seed": 2,
+      "eval_ep_seed": 50039
+    },
+    {
+      "policy_seed": 2,
+      "eval_ep_seed": 50040
+    },
+    {
+      "policy_seed": 2,
+      "eval_ep_seed": 50041
+    },
+    {
+      "policy_seed": 2,
+      "eval_ep_seed": 50043
+    },
+    {
+      "policy_seed": 2,
+      "eval_ep_seed": 50044
+    },
+    {
+      "policy_seed": 2,
+      "eval_ep_seed": 50045
+    },
+    {
+      "policy_seed": 2,
+      "eval_ep_seed": 50046
+    },
+    {
+      "policy_seed": 2,
+      "eval_ep_seed": 50050
+    },
+    {
+      "policy_seed": 2,
+      "eval_ep_seed": 50054
+    },
+    {
+      "policy_seed": 2,
+      "eval_ep_seed": 50056
+    },
+    {
+      "policy_seed": 2,
+      "eval_ep_seed": 50059
+    },
+    {
+      "policy_seed": 2,
+      "eval_ep_seed": 50062
+    },
+    {
+      "policy_seed": 2,
+      "eval_ep_seed": 50063
+    },
+    {
+      "policy_seed": 2,
+      "eval_ep_seed": 50064
+    },
+    {
+      "policy_seed": 2,
+      "eval_ep_seed": 50066
+    },
+    {
+      "policy_seed": 2,
+      "eval_ep_seed": 50070
+    },
+    {
+      "policy_seed": 2,
+      "eval_ep_seed": 50072
+    },
+    {
+      "policy_seed": 2,
+      "eval_ep_seed": 50073
+    },
+    {
+      "policy_seed": 2,
+      "eval_ep_seed": 50075
+    },
+    {
+      "policy_seed": 2,
+      "eval_ep_seed": 50076
+    },
+    {
+      "policy_seed": 2,
+      "eval_ep_seed": 50079
+    },
+    {
+      "policy_seed": 2,
+      "eval_ep_seed": 50080
+    },
+    {
+      "policy_seed": 2,
+      "eval_ep_seed": 50081
+    },
+    {
+      "policy_seed": 2,
+      "eval_ep_seed": 50082
+    },
+    {
+      "policy_seed": 2,
+      "eval_ep_seed": 50084
+    },
+    {
+      "policy_seed": 2,
+      "eval_ep_seed": 50088
+    },
+    {
+      "policy_seed": 2,
+      "eval_ep_seed": 50093
+    },
+    {
+      "policy_seed": 2,
+      "eval_ep_seed": 50094
+    },
+    {
+      "policy_seed": 2,
+      "eval_ep_seed": 50097
+    },
+    {
+      "policy_seed": 3,
+      "eval_ep_seed": 50006
+    },
+    {
+      "policy_seed": 3,
+      "eval_ep_seed": 50009
+    },
+    {
+      "policy_seed": 3,
+      "eval_ep_seed": 50012
+    },
+    {
+      "policy_seed": 3,
+      "eval_ep_seed": 50018
+    },
+    {
+      "policy_seed": 3,
+      "eval_ep_seed": 50020
+    },
+    {
+      "policy_seed": 3,
+      "eval_ep_seed": 50023
+    },
+    {
+      "policy_seed": 3,
+      "eval_ep_seed": 50025
+    },
+    {
+      "policy_seed": 3,
+      "eval_ep_seed": 50026
+    },
+    {
+      "policy_seed": 3,
+      "eval_ep_seed": 50027
+    },
+    {
+      "policy_seed": 3,
+      "eval_ep_seed": 50033
+    },
+    {
+      "policy_seed": 3,
+      "eval_ep_seed": 50042
+    },
+    {
+      "policy_seed": 3,
+      "eval_ep_seed": 50045
+    },
+    {
+      "policy_seed": 3,
+      "eval_ep_seed": 50054
+    },
+    {
+      "policy_seed": 3,
+      "eval_ep_seed": 50055
+    },
+    {
+      "policy_seed": 3,
+      "eval_ep_seed": 50056
+    },
+    {
+      "policy_seed": 3,
+      "eval_ep_seed": 50057
+    },
+    {
+      "policy_seed": 3,
+      "eval_ep_seed": 50059
+    },
+    {
+      "policy_seed": 3,
+      "eval_ep_seed": 50074
+    },
+    {
+      "policy_seed": 3,
+      "eval_ep_seed": 50075
+    },
+    {
+      "policy_seed": 3,
+      "eval_ep_seed": 50079
+    },
+    {
+      "policy_seed": 3,
+      "eval_ep_seed": 50081
+    },
+    {
+      "policy_seed": 3,
+      "eval_ep_seed": 50084
+    },
+    {
+      "policy_seed": 3,
+      "eval_ep_seed": 50087
+    },
+    {
+      "policy_seed": 3,
+      "eval_ep_seed": 50089
+    },
+    {
+      "policy_seed": 3,
+      "eval_ep_seed": 50092
+    },
+    {
+      "policy_seed": 3,
+      "eval_ep_seed": 50094
+    },
+    {
+      "policy_seed": 3,
+      "eval_ep_seed": 50097
+    },
+    {
+      "policy_seed": 4,
+      "eval_ep_seed": 50001
+    },
+    {
+      "policy_seed": 4,
+      "eval_ep_seed": 50006
+    },
+    {
+      "policy_seed": 4,
+      "eval_ep_seed": 50018
+    },
+    {
+      "policy_seed": 4,
+      "eval_ep_seed": 50020
+    },
+    {
+      "policy_seed": 4,
+      "eval_ep_seed": 50023
+    },
+    {
+      "policy_seed": 4,
+      "eval_ep_seed": 50034
+    },
+    {
+      "policy_seed": 4,
+      "eval_ep_seed": 50040
+    },
+    {
+      "policy_seed": 4,
+      "eval_ep_seed": 50044
+    },
+    {
+      "policy_seed": 4,
+      "eval_ep_seed": 50045
+    },
+    {
+      "policy_seed": 4,
+      "eval_ep_seed": 50050
+    },
+    {
+      "policy_seed": 4,
+      "eval_ep_seed": 50054
+    },
+    {
+      "policy_seed": 4,
+      "eval_ep_seed": 50057
+    },
+    {
+      "policy_seed": 4,
+      "eval_ep_seed": 50066
+    },
+    {
+      "policy_seed": 4,
+      "eval_ep_seed": 50069
+    },
+    {
+      "policy_seed": 4,
+      "eval_ep_seed": 50070
+    },
+    {
+      "policy_seed": 4,
+      "eval_ep_seed": 50072
+    },
+    {
+      "policy_seed": 4,
+      "eval_ep_seed": 50073
+    },
+    {
+      "policy_seed": 4,
+      "eval_ep_seed": 50078
+    },
+    {
+      "policy_seed": 4,
+      "eval_ep_seed": 50079
+    },
+    {
+      "policy_seed": 4,
+      "eval_ep_seed": 50082
+    },
+    {
+      "policy_seed": 4,
+      "eval_ep_seed": 50086
+    },
+    {
+      "policy_seed": 4,
+      "eval_ep_seed": 50095
+    },
+    {
+      "policy_seed": 4,
+      "eval_ep_seed": 50097
+    },
+    {
+      "policy_seed": 4,
+      "eval_ep_seed": 50098
+    },
+    {
+      "policy_seed": 5,
+      "eval_ep_seed": 50003
+    },
+    {
+      "policy_seed": 5,
+      "eval_ep_seed": 50005
+    },
+    {
+      "policy_seed": 5,
+      "eval_ep_seed": 50006
+    },
+    {
+      "policy_seed": 5,
+      "eval_ep_seed": 50010
+    },
+    {
+      "policy_seed": 5,
+      "eval_ep_seed": 50012
+    },
+    {
+      "policy_seed": 5,
+      "eval_ep_seed": 50018
+    },
+    {
+      "policy_seed": 5,
+      "eval_ep_seed": 50019
+    },
+    {
+      "policy_seed": 5,
+      "eval_ep_seed": 50021
+    },
+    {
+      "policy_seed": 5,
+      "eval_ep_seed": 50023
+    },
+    {
+      "policy_seed": 5,
+      "eval_ep_seed": 50024
+    },
+    {
+      "policy_seed": 5,
+      "eval_ep_seed": 50026
+    },
+    {
+      "policy_seed": 5,
+      "eval_ep_seed": 50042
+    },
+    {
+      "policy_seed": 5,
+      "eval_ep_seed": 50043
+    },
+    {
+      "policy_seed": 5,
+      "eval_ep_seed": 50045
+    },
+    {
+      "policy_seed": 5,
+      "eval_ep_seed": 50050
+    },
+    {
+      "policy_seed": 5,
+      "eval_ep_seed": 50056
+    },
+    {
+      "policy_seed": 5,
+      "eval_ep_seed": 50059
+    },
+    {
+      "policy_seed": 5,
+      "eval_ep_seed": 50062
+    },
+    {
+      "policy_seed": 5,
+      "eval_ep_seed": 50066
+    },
+    {
+      "policy_seed": 5,
+      "eval_ep_seed": 50072
+    },
+    {
+      "policy_seed": 5,
+      "eval_ep_seed": 50081
+    },
+    {
+      "policy_seed": 5,
+      "eval_ep_seed": 50097
+    }
+  ]
+}

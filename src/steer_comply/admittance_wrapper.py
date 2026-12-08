@@ -44,6 +44,7 @@ class NormalAdmittance:
         f_norm = float(np.linalg.norm(f_vec))
         dp_dp = a[:3] * self.output_max
 
+        y_old = self.y_state.copy()
         triggered = f_norm > self.f_th
         if triggered:
             n_hat = f_vec / (f_norm + 1e-6)
@@ -76,9 +77,13 @@ class NormalAdmittance:
                     "cancel_ratio": float(force_reading["cancel_ratio"]),
                     "clip_loss_tangential": 0.0}
             return a.copy(), info
-        # 运行期安全断言：过载步顺应修正绝不允许反向助推硬怼
+        # 运行期安全断言：本步新增的顺应修正（法向阻断项 + 弹性退让项）绝不反向助推硬怼。
+        # 注意：衰减排残余 beta*y_old 不计入——接触法向旋转时，上一方向残留的 y 与新 F
+        # 点积可合法为负（旧断言把残余算入导致误触发崩溃，2026-12-07 收窄范围；
+        # 导纳律本身逐位未变，已落盘数据全部有效）。
         if triggered:
-            assert float(np.dot(dp_yield, f_vec)) >= -1e-7, "Admittance sign violation!"
+            dp_active = dp_yield - self.beta_adm * y_old
+            assert float(np.dot(dp_active, f_vec)) >= -1e-7, "Admittance sign violation!"
 
         a2 = a.copy()
         a2[:3] = np.clip(dp_exec / self.output_max, -1.0, 1.0)

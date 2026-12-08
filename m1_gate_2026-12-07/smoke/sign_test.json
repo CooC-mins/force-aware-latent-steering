@@ -25,15 +25,15 @@
   },
   "p3_ortho_bounded": {
     "pass": true,
-    "detail": "max ortho err=1.04e-15"
+    "detail": "max ortho err=1.11e-15"
   },
   "p3_geom_classification": {
     "pass": true,
-    "detail": "obj×peg contacts=43, 分类无混淆=True"
+    "detail": "obj×peg contacts=10, 分类无混淆=True"
   },
   "p3_obj_env_recovered": {
     "pass": true,
-    "detail": "obj×env(table) contacts=6843（旧 struct 路径下被错误归零，corrected 恢复）"
+    "detail": "obj×env(table) contacts=6897（旧 struct 路径下被错误归零，corrected 恢复）"
   },
   "overall": "PASS"
 }

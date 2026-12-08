@@ -1,58 +1,58 @@
 {
-  "n_episodes_loaded": 150,
+  "n_episodes_loaded": 3500,
   "gate_m1a": {
     "checks": [],
-    "i0_episodes": 3,
+    "i0_episodes": 508,
     "n01": 0,
     "n10": 0,
     "pass": true
   },
   "gate_m1b": {
     "delta_oe_ms_peak": {
-      "delta": -0.3756000000000002,
+      "delta": -0.7844220000000001,
       "ci": [
-        -2.2547550000000007,
-        1.2225474999999997
+        -1.1614361,
+        -0.42248405000000033
       ],
-      "n_pairs": 10
+      "n_pairs": 500
     },
     "delta_oe_fti": {
-      "delta": 15.926000000000002,
+      "delta": -18.609477599999998,
       "ci": [
-        -1.0917930000000007,
-        45.091618
+        -29.110101615,
+        -8.52643242
       ],
-      "n_pairs": 10
+      "n_pairs": 500
     },
     "delta_oe_sum_peak": {
-      "delta": -2.3234999999999997,
+      "delta": -5.939388,
       "ci": [
-        -4.2273249999999996,
-        -0.7608900000000002
+        -7.373003349999999,
+        -4.531039800000002
       ],
-      "n_pairs": 10
+      "n_pairs": 500
     },
     "success": {
-      "baseline": 0.7461538461538462,
-      "adm15": 0.9,
-      "stop21": 1.0,
+      "baseline": 0.746,
+      "adm15": 0.718,
+      "stop21": 0.72,
       "n": {
-        "baseline": 130,
-        "adm15": 10,
-        "stop21": 10
+        "baseline": 500,
+        "adm15": 500,
+        "stop21": 500
       }
     },
     "delta_success_adm15_vs_baseline": {
-      "delta": -0.1,
+      "delta": -0.028,
       "ci": [
-        -0.3,
-        0.0
+        -0.048,
+        -0.008
       ],
-      "n_pairs": 10
+      "n_pairs": 500
     },
     "pass": false,
     "conditions": {
-      "delta_oe_ms_peak_ci_upper_lt_0": false,
+      "delta_oe_ms_peak_ci_upper_lt_0": true,
       "success_adm15_gt_stop21": false
     }
   }
