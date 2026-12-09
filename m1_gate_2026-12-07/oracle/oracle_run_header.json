@@ -1,0 +1,29 @@
+{
+  "created": "2026-12-08 11:36:08",
+  "label": "Gate-M1c Oracle Best-of-K（底座 BC DP 路线，corrected force + synchronized RNG）",
+  "hard_seeds_file": "m1_gate_2026-12-07/phase0/adm15_fail_seeds.json",
+  "hard_seeds_sha256": "86e5e2742747ef8ca09a2718a6a3e0c5015010fd75624155961407980ae4cfab",
+  "n_hard_seeds": 141,
+  "offsets": {
+    "10mm": "qpos[9]+=0.01",
+    "15mm": "qpos[9]+=0.015"
+  },
+  "radii": [
+    "0.25",
+    "1.0",
+    "2.0",
+    "full_gaussian"
+  ],
+  "radius_semantics": "固定 L2 范数半径：w=r·u，u=randn/‖randn‖（28 维，沿用 calib_m0_5 惯例）；full_gaussian=标准 N(0,I) 不约束范数（E‖w‖≈√28≈5.29）",
+  "tries_per_radius_per_seed": 32,
+  "budget_total_tries": 36096,
+  "rng": "per-try salt=f'm1c_oracle_v1:<offset>:<radius>:t<try_idx>' → EpisodeRNGSync.derive_seed；env.reset(seed=ep_seed) 共享初始状态；w 由 torch 全局流逐 chunk 采样，try_seed 可逐位复现",
+  "base_policy": "DPPOBasePolicyWrapper(obs, w) 直接注入 DDIM 初始噪声；不加载 SAC actor；controllable_noise=True, DDIM eta=0（无隐藏随机源）",
+  "admittance": "NormalAdmittance(f_th=15.0) 全程开启，每 try reset()",
+  "protocol": "与 Phase-0 一致：qpos 偏移→sim.forward→env.step(zeros(7))；100 chunks×4 步无早停；corrected bulk extractor（EnvForceExtractor）",
+  "metrics": "success(native is_success), first_succ_step, oe_fti(=Σ oe_sum_pegenv×0.05), oe_ms_peak, oe_sum_peak, oe_contact_steps, intervention_steps/episode, w_norm_mean",
+  "pass_at_k": "K∈{1,4,8,16,32} 从同一组 32 tries 累计（前 K 个 try 中成功数/K）",
+  "gate_m1c_frozen": "逐种子恢复率（前 16 tries ≥1 成功即恢复）在 r=2.0 与 full_gaussian 两个放开半径上均 ≥30% → PASS；主判定 +10mm，+15mm 单列报告（保守读取，仿 M1b 双对照先例）",
+  "secondary_endpoint": "平均 Pass@16（全体 141 种子）与各半径逐种子恢复率均报告",
+  "notes": "oracle 阶段无 Gate-M1a 恒等式要求；adm reset 正确性仍按 I=0 语义核验（含衰减期 y）"
+}

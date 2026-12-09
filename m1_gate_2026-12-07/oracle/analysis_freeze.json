@@ -1,0 +1,20 @@
+{
+  "created": "2026-12-08 12:46:36",
+  "note": "M1c 分析链冻结（数据产生完成前锁定）；后续修复以 amendment 记录，不得修改主 Gate/候选顺序/恢复定义",
+  "files": {
+    "analyze_oracle_m1c.py": "c509f10762e36595acbd3a459681e84fd7627507a9dd51f5068cbca973d97edb",
+    "run_oracle_m1c.py": "65cfbcce4c97487b6cabdcf7620f646c60dad7df4915f8e0813e5400f008d57d",
+    "oracle/oracle_run_header.json": "830315006dec7ff0dad7d93f62c63bf42f151c9d51aca387825022cfd2590721",
+    "phase0/adm15_fail_seeds.json": "86e5e2742747ef8ca09a2718a6a3e0c5015010fd75624155961407980ae4cfab"
+  },
+  "amendments": [
+    {
+      "time": "2026-12-09 13:00",
+      "type": "analysis_display_bugfix",
+      "file": "analyze_oracle_m1c.py",
+      "old_sha256": "dfebd1dc96c7f6b32844cb6acae493300e490e8ab6420877c212fa44bfdde109",
+      "new_sha256": "c509f10762e36595acbd3a459681e84fd7627507a9dd51f5068cbca973d97edb",
+      "reason": "恢复率公式 np.mean([1,...])/n_seeds 恒等于 1/n_seeds，改为 len([...])/n_seeds；bug 由正确计算的 bootstrap CI 与显示值自相矛盾暴露。仅分析显示层修复：原始 tries 数据未动，主 Gate 规则、候选顺序、恢复定义、K、预算均未变。修复后经独立脚本交叉验证(r=2.0: 103/141=0.730; full_gaussian: 124/141=0.879) 且恢复率@K 单调性核验通过。"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "created": "2026-12-09 14:17:51",
+  "note": "逐 try JSONL 不提交 git（.gitignore *.jsonl）；本 manifest 以 size+sha256 与 commit 关联",
+  "files": {
+    "tries_10mm_0p25.jsonl": {
+      "size_bytes": 1703688,
+      "rows": 4512,
+      "sha256": "1ea0c58dad280e7fa081ca2b4e19dd93aaff11e9480b5b7c63ae12d86f9c6337"
+    },
+    "tries_10mm_1p0.jsonl": {
+      "size_bytes": 1689574,
+      "rows": 4512,
+      "sha256": "4c443067e25e28a7bd14ee131b1b6d34cb4140a08b29033e286de6fb96800336"
+    },
+    "tries_10mm_2p0.jsonl": {
+      "size_bytes": 1689387,
+      "rows": 4512,
+      "sha256": "91e1c695ca26e4a20bf10fae49c85f2bfbb3c6568e634c1a2a85570cc76475fc"
+    },
+    "tries_10mm_full_gaussian.jsonl": {
+      "size_bytes": 1791988,
+      "rows": 4512,
+      "sha256": "ea6381816888a3e985e760c456c40f2ddbcdd41250f4b6fbc47861a2c7829e50"
+    },
+    "tries_15mm_0p25.jsonl": {
+      "size_bytes": 1702775,
+      "rows": 4512,
+      "sha256": "4f72f93b0c9a5d7130c56d643aefb3548b9575e45e07145b879b38cea9f968e3"
+    },
+    "tries_15mm_1p0.jsonl": {
+      "size_bytes": 1689228,
+      "rows": 4512,
+      "sha256": "30c232c0b63a7dd77a0bf19834d8042acdfba52d4338c8cbae7a478bbafa0ce0"
+    },
+    "tries_15mm_2p0.jsonl": {
+      "size_bytes": 1689016,
+      "rows": 4512,
+      "sha256": "7b443cdb92f792cad4e3e2e9658552fbb0c25048960a6066e3687efffd6e5096"
+    },
+    "tries_15mm_full_gaussian.jsonl": {
+      "size_bytes": 1792026,
+      "rows": 4512,
+      "sha256": "7d74421ab04a5636774ba0aebfeb862a1d49a3cb1544e7f472421dd210f390e1"
+    }
+  },
+  "total_rows": 36096,
+  "expected_rows": 36096,
+  "integrity": "PASS"
+}

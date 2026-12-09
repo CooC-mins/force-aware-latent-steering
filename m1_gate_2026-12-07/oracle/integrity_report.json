@@ -1,0 +1,55 @@
+{
+  "created": "2026-12-09 14:17:51",
+  "check": "每组合 141 seeds × 32 tries；(policy_seed,ep_seed,try_idx) 去重；恢复率独立复算",
+  "combos": {
+    "tries_10mm_0p25.jsonl": {
+      "unique_tries": 4512,
+      "seeds": 141,
+      "all_32_tries_per_seed": true,
+      "recovery16_independent": "55/141=0.3901"
+    },
+    "tries_10mm_1p0.jsonl": {
+      "unique_tries": 4512,
+      "seeds": 141,
+      "all_32_tries_per_seed": true,
+      "recovery16_independent": "80/141=0.5674"
+    },
+    "tries_10mm_2p0.jsonl": {
+      "unique_tries": 4512,
+      "seeds": 141,
+      "all_32_tries_per_seed": true,
+      "recovery16_independent": "103/141=0.7305"
+    },
+    "tries_10mm_full_gaussian.jsonl": {
+      "unique_tries": 4512,
+      "seeds": 141,
+      "all_32_tries_per_seed": true,
+      "recovery16_independent": "124/141=0.8794"
+    },
+    "tries_15mm_0p25.jsonl": {
+      "unique_tries": 4512,
+      "seeds": 141,
+      "all_32_tries_per_seed": true,
+      "recovery16_independent": "55/141=0.3901"
+    },
+    "tries_15mm_1p0.jsonl": {
+      "unique_tries": 4512,
+      "seeds": 141,
+      "all_32_tries_per_seed": true,
+      "recovery16_independent": "70/141=0.4965"
+    },
+    "tries_15mm_2p0.jsonl": {
+      "unique_tries": 4512,
+      "seeds": 141,
+      "all_32_tries_per_seed": true,
+      "recovery16_independent": "90/141=0.6383"
+    },
+    "tries_15mm_full_gaussian.jsonl": {
+      "unique_tries": 4512,
+      "seeds": 141,
+      "all_32_tries_per_seed": true,
+      "recovery16_independent": "119/141=0.8440"
+    }
+  },
+  "integrity_pass": true
+}
