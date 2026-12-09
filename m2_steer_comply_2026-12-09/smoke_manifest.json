@@ -1,0 +1,50 @@
+{
+  "created": "2026-12-09",
+  "scope": "M2 task C smoke (25 eps/arm, gitignored artifacts linked by sha256)",
+  "files": {
+    "smoke/ckpt_ep25_blind_steer.pt": {
+      "sha256": "1ba5edd50bbb345a9ae3f17d77ddd9cea0c14d0df498fcbc891c420a79378ed4",
+      "bytes": 375272778
+    },
+    "smoke/ckpt_ep25_steer_comply.pt": {
+      "sha256": "209ca54b69fca18abf221dfe63500b3d003edc082a8191ab3931c9021b4af8a1",
+      "bytes": 375994326
+    },
+    "smoke/ckpt_final_blind_steer.pt": {
+      "sha256": "60778b4a276933b0dada71ccf0e86bd194bc964330e5cb03066b9c6e0c62d40b",
+      "bytes": 375273430
+    },
+    "smoke/ckpt_final_steer_comply.pt": {
+      "sha256": "b07482891d0d520c0e83202dd6fda010e148e9445b23c39a908c2a6e28840eaf",
+      "bytes": 375994530
+    },
+    "smoke/ckpt_latest_blind_steer.pt": {
+      "sha256": "529aba72613f99b657dc56d3461e076469c379162cd2d737f194495d2b20199b",
+      "bytes": 375273634
+    },
+    "smoke/ckpt_latest_steer_comply.pt": {
+      "sha256": "62159f78aa4415e39e0a5076537ec941bc7d0236af1b4f2ad027862aa5bd13ee",
+      "bytes": 375994734
+    },
+    "smoke/train_log_blind_steer.jsonl": {
+      "sha256": "a4d08674e42b8fcdf0595eab9f02d38a15d12b1a956bbaec6a01ad3f45bff9a3",
+      "bytes": 17529
+    },
+    "smoke/train_log_steer_comply.jsonl": {
+      "sha256": "bbcdfeffbe2f42d2d3ac69fb87f57c13573d588bcbf76e03979deebc82713036",
+      "bytes": 18157
+    },
+    "smoke/train_summary_blind_steer.json": {
+      "sha256": "0869c1735fa46c63f4316da6db680a86546fd2da640e20ee90e426677b4073cc",
+      "bytes": 392
+    },
+    "smoke/train_summary_steer_comply.json": {
+      "sha256": "c3e8d3c6719d9d355f87a92709d837fa4babd9a7be2b3d66085c5bcf697075a2",
+      "bytes": 394
+    },
+    "test_m2_hard_results.json": {
+      "sha256": "9ca7534baae221b8b3f2ff6b1363205678db668b16bb58912f509095758531fa",
+      "bytes": 1727
+    }
+  }
+}

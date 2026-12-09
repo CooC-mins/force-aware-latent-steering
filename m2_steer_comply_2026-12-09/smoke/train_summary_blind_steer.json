@@ -1,0 +1,10 @@
+{
+  "arm": "blind_steer",
+  "episodes_done": 25,
+  "stop_reason": "max_episodes",
+  "wall_s": 1486.3,
+  "dp_hash_before": "8a40a0667ab553c2f675e122ad6aee084992f701568f065923c63b3c18ddc916",
+  "dp_hash_after": "8a40a0667ab553c2f675e122ad6aee084992f701568f065923c63b3c18ddc916",
+  "ckpt_final": "m2_steer_comply_2026-12-09/smoke/ckpt_final_blind_steer.pt",
+  "finished": "2026-12-09 16:45:26"
+}

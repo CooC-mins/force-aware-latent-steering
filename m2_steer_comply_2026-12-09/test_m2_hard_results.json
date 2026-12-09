@@ -1,0 +1,64 @@
+{
+  "time": "2026-12-09 15:50:38",
+  "elapsed_s": 352.8,
+  "n_pass": 11,
+  "n_total": 11,
+  "all_pass": true,
+  "results": [
+    {
+      "test": "T1 bulk frame 正交/det/非法检测",
+      "pass": true,
+      "detail": "checked 1839 contact frames, illegal matrix rejected=True"
+    },
+    {
+      "test": "T2 下压反力符号",
+      "pass": true,
+      "detail": "30 个接触步 F_ctl[2]>0"
+    },
+    {
+      "test": "T3 过载 dot(dp_active,F)≥-1e-7",
+      "pass": true,
+      "detail": "200/200 触发步全部满足"
+    },
+    {
+      "test": "T4 过载切向保持",
+      "pass": true,
+      "detail": "‖Δt‖=0.00e+00, intervened=True"
+    },
+    {
+      "test": "T5 I=0 恒等（复用 test_rng_identity.py）",
+      "pass": true,
+      "detail": "overall: PASS -> m1_gate_2026-12-07/smoke/rng_identity.json"
+    },
+    {
+      "test": "T6 31D 维度/零记忆/一步延迟/无泄漏",
+      "pass": true,
+      "detail": "dim=31, h_-1=0:True, delay:True, finite:True"
+    },
+    {
+      "test": "T7 直接噪声动作维度/clip 语义",
+      "pass": true,
+      "detail": "w shape (1,4,7), clip→±2.0 exact"
+    },
+    {
+      "test": "T7b 同 try_seed 复现",
+      "pass": true,
+      "detail": "2 次运行 obs 轨迹哈希一致"
+    },
+    {
+      "test": "T8 奖励分项/episode 惩罚上界 ≤0.25/无 NaN",
+      "pass": true,
+      "detail": "pen_sum=0.00000, fields ok"
+    },
+    {
+      "test": "T9 DP 逐位不变 & SAC 参数更新",
+      "pass": true,
+      "detail": "dp_hash same=True, sac actor changed=True"
+    },
+    {
+      "test": "T10 reset/scaling/100-chunk 终止/日志字段",
+      "pass": true,
+      "detail": "done at chunk 100, scaling test ok=True"
+    }
+  ]
+}
