@@ -1,0 +1,14 @@
+{
+  "created": "2026-12-09 14:27:28",
+  "frozen_before_results": true,
+  "reference": "Phase-0 +10mm baseline success=True episodes 的 oe_fti/oe_ms_peak 分布",
+  "ref_fti_p95": 30.426899999999968,
+  "ref_peak_p95": 15.7252,
+  "classes": {
+    "A_within_ref": "success=True 且 oe_fti <= 30.4269 且 oe_ms_peak <= 15.7252（两条件同时）",
+    "B_high_force": "success=True 且不满足 A",
+    "C_not_recovered": "success=False"
+  },
+  "offset15_note": "+15mm 恢复 try 复用同一 +10mm 参考分布（Phase-0 无 +15mm），仅作描述性参照",
+  "discipline": "post hoc 次要分析；不改变 M1c PASS；不生成 M2 放行门；不扩样；禁止把「FTI≤失败局」当唯一安全门；分臂报告不混因果"
+}
