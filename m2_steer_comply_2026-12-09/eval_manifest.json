@@ -1,0 +1,70 @@
+{
+  "created": "2026-12-10",
+  "scope": "M2 task D: pilot train + six-arm eval (gitignored artifacts linked by sha256)",
+  "files": {
+    "eval/analysis_report.json": {
+      "sha256": "e3726839e6ee60cbb5c9e92ec186c7c120e854fbe48d20227975889924d68c34",
+      "bytes": 5308
+    },
+    "eval/episodes_blind_steer.jsonl": {
+      "sha256": "71bb5401e96ec962b22adcfd0681f3074cd5e484e0a672b53e4a266676215db4",
+      "bytes": 5223877
+    },
+    "eval/episodes_s1_adm15.jsonl": {
+      "sha256": "6f6afdcffd6fb515ec4bbb055b175fc55897b017e1fc616c396bff2bd02f22aa",
+      "bytes": 3754770
+    },
+    "eval/episodes_s1_baseline.jsonl": {
+      "sha256": "7f5634b32391d84b05486ab5627a2e78ca4922d41eb60f7e05bc8654968bcd47",
+      "bytes": 3684147
+    },
+    "eval/episodes_s1_damp21.jsonl": {
+      "sha256": "502d4e5721be9ad66d4832c685f8e670dd92836a5d5cb8f9905492ad6e07ddd8",
+      "bytes": 3691981
+    },
+    "eval/episodes_s1_stop21.jsonl": {
+      "sha256": "fc2516abbade98a2048457192c4be71bd1a9c08427486809e17caca88068c2c4",
+      "bytes": 3698365
+    },
+    "eval/episodes_steer_comply.jsonl": {
+      "sha256": "64eb361d4143eb000854a326cdb6970b6b75cd6df52043358cd2c1bf41a039a6",
+      "bytes": 5230660
+    },
+    "eval/run_header_1.json": {
+      "sha256": "4466c9c610a8d3618351bbac3743fe563131586d334df067ca5b8b5b1171210f",
+      "bytes": 2183
+    },
+    "train_log_steer_comply.jsonl": {
+      "sha256": "558ca8c9c9f61e59a0974ce28e0111ba934feca5e9fb48acaab8e3a2dfe91abe",
+      "bytes": 166268
+    },
+    "train_log_blind_steer.jsonl": {
+      "sha256": "826759e0178b6db0bad092153e08a631e2c5e32bfa57e4f5fd20727feee6861e",
+      "bytes": 160654
+    },
+    "ckpt_final_steer_comply.pt": {
+      "sha256": "05e2fff9738c3e18d6ede33ea3daec32d47e528114d1fd86d36642e6d2c4e5e1",
+      "bytes": 375994530
+    },
+    "ckpt_final_blind_steer.pt": {
+      "sha256": "6bd264fde4deac5473516472319ca4420458743a2a890dcf1eced3617dc8d6fd",
+      "bytes": 375273430
+    },
+    "ckpt_ep100_steer_comply.pt": {
+      "sha256": "7c4529f871e1c16aa08ffa6c19113139a9bfc097f7705d6208abf7f3cb0ef7b4",
+      "bytes": 375994530
+    },
+    "ckpt_ep100_blind_steer.pt": {
+      "sha256": "0e6def44f831bda34c4eebc05099f821c1763d24bd2e4f49061492a97b731d37",
+      "bytes": 375273430
+    },
+    "ckpt_ep200_steer_comply.pt": {
+      "sha256": "e403fe4f7d2e5807b5fad115af5c287e42f27d2848125eed9b4ae8cac6661bc0",
+      "bytes": 375994530
+    },
+    "ckpt_ep200_blind_steer.pt": {
+      "sha256": "f0abbc7ae3e4802aa0170528a8a1866704bd570d684d1a07b7ce4e89b1b6d333",
+      "bytes": 375273430
+    }
+  }
+}

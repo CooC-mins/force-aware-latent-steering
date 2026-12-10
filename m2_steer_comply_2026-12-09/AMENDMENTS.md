@@ -31,3 +31,10 @@ rng_sync.py / cfg / 底座 DP），不涉及任何已冻结的行为门槛、奖
 - 增补：每 episode 聚合 `ep_log["chunks"]` 的 8D h → `h_stats{min,max,p50,p95,sat_frac,nan}`；
   NaN/Inf 直接 raise（与既有 NaN 监控同级）。饱和口径：|h_i|≥1.0 的 chunk 比例。
 - 性质：**纯日志增补**，训练循环/奖励/超参/checkpoint 逻辑零改动。
+
+## #5 六臂评估运行事件：夜间系统挂起与断点续跑（2026-12-10）
+- 事件：评估链 00:50 启动后，00:55–11:29 系统 suspend，进程冻结 10.5h；11:29 唤醒自动继续。
+- 处置：旧后台任务 12h wall-clock 超时将至（12:50），主动 TaskStop；验证末行 JSON 完整后
+  以新窗口重启。eval_m2_pilot.py / run_phase0_gate.py 均按 ep_seed 去重续跑，无重复、无丢失。
+- 数据影响：**无**。最终 6×100 唯一 ep_seed 全覆盖 80100–80199（analysis_report g6 核验）。
+- 性质：运行环境事件，方法/协议/数据零改动。
