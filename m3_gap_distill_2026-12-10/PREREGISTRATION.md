@@ -128,3 +128,13 @@ run_w2a_online.py / build_w2b_dataset.py / train_w2b_distill.py / eval_w2b_disti
 | train_w2b_distill.py | 987d005f50de1db0 |
 | eval_w2b_distill.py | 1c5959550c36b236 |
 | analyze_w2b.py | 688c91e7cc50aa8c |
+
+## 9. Amendment #3（2026-12-10，runs 2–4 启动前）——评估并行化（纯工程优化）
+
+- **动机**：评估阶段 GPU 占用 ~5%（瓶颈为 CPU MuJoCo 物理步进），串行六臂评估耗时 3.5h/run。
+- **改动**：runs 2–4 采用 `run_m3_w1_one.sh` 包装——两臂**仍严格串行训练**（保护 4h wall-clock
+  预算语义与 run 7101 的可比性），评估改为**六臂六进程并行**（每进程独立跑 100 seeds）。
+- **正确性论证**：评估结果由 (policy_seed, ep_seed, salt) 逐位决定，进程并发不改变数值
+  （M1c 16-lane 先例已验证）；断点续跑按 ep_seed 去重逻辑不变；任一进程失败即整 run 失败。
+- **run1（7202）**：保持启动时的串行链不动，不中途重构。
+- 性质：执行并发度优化，协议/配置/行为零改动；总时间 46h → ~36h。
