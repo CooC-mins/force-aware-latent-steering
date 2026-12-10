@@ -1,0 +1,88 @@
+# M3 预注册：Oracle—在线缺口闭合、Run 层级统计与泛化（2026-12-10 冻结版）
+
+> 状态：**待批准**。批准前不动 GPU。本预注册延续 M2（`m2_steer_comply_2026-12-09/PREREGISTRATION.md`），
+> 全部 M1/M2 冻结结论逐位有效；M3 不对既有 Gate 做任何事后改判（尤其：不得用 W1 新数据重审 M2 pilot 的 D3=fail 判定）。
+> 纪律继承：corrected bulk extractor 唯一力路径；底座 DP 冻结（哈希前后一致）；不做事后救门/超参扫荡；
+> 同步 RNG + 共同 seeds + 100×4 无早停；只本地 commit 不 push；Normal Admittance 不称 CBF、不声称真机安全保证。
+
+## 1. 动机与定位
+
+M2 pilot 终点=`fail`（D3: g1/g2/g3 FAIL, g4/g5/g6 PASS），揭示"Oracle 事后可达（M1c 0.730@16）
+≠ 在线可学（SC succ 0.150）"。M2 pilot 为单次训练 run（seed 7101），结论限于该 run（B 层级声明）。
+M3 三个工作流（W1/W2/W3）针对论文级弱点补强，全部预注册在先。
+
+## 2. W1 — Multi-seed run 层级统计（机械重跑，无新行为假设）
+
+- **做法**：以 M2 冻结管线（脚本哈希见 §6）原样重跑两臂（steer_comply 31D / blind_steer 23D），
+  新训练 seed = **7202 / 7303 / 7404 / 7505**（与原 7101 合计 5 runs）。
+  每 run 预算不变：≤1000 eps 且 ≤4 GPU·h/臂，先到先停，只用最终预算点 checkpoint。
+- **评估**：每 run 使用**独立 fresh eval seed 块**（每块 100 seeds，见 §4），
+  两臂 + 四冻结对照臂（baseline/stop21/damp21/adm15，policy_seed=1，run_phase0_gate.py 原协议）。
+- **统计层级声明**：外层重采样单位 = 训练 run（n=5）；100 eval seeds 为内层配对单位。
+  报告 run 级 mean 与 bootstrap CI（对 run 重采样），以及每 run 的配对 Δ（对齐 ep_seed）。
+- **判定条款**：W1 不设行为门、不重开 D3。产出 = D3 六门各指标的 run 级方差与稳健性
+  （"fail 是否 run 间稳定"）。若出现 run 间结论翻转，如实报告，不改判 M2。
+
+## 3. W2 — Oracle—在线 selection gap 机制分析 + Oracle 蒸馏
+
+### W2a（机制分析，描述性，无门）
+- **同初始状态对齐**：M1c 的 141 困难种子（adm15_fail，+10mm 条件）与 M2 评估用 seeds
+  （80100–80199）属不同种子集——**禁止跨种子集直接比较**（Rev1.1）。
+  因此用 M2 steer_comply 最终 checkpoint（seed 7101）在这 141 个困难种子的初始状态上按同一协议
+  （policy_seed=1、salt=m1_phase0_v1、100×4 无早停）新跑一次在线评估，与 M1c 原始 tries 对齐比较。
+- **预注册指标**：在线逐 chunk w 与 Oracle r=2.0 成功 tries 的 w 的范数分布、
+  逐维符号一致率、在线 w 与最近 Oracle 成功 w 的余弦相似度分位数、成功率。
+  上述指标定义先于结果冻结；只报告分布，不作因果声称。
+
+### W2b（Oracle 蒸馏 → 正结果候选）
+- **数据**：M1c +10mm、r=2.0 主半径的全部 tries（141 seeds × 32 tries），含 w 向量、初始状态、成败。
+  蒸馏目标 = 每个困难种子上**首个成功 try 的 w***（若无成功 try 则该种子不入训练集；
+  该规则先于结果冻结，防止事后挑选）。输入 = try 起始时刻 obs23（与 M2 chunk env 的 23D 口径一致）。
+- **模型**：监督 MLP（obs23 → 28D w，输出 clip 到 w_max=2.0 语义），隐藏层 ≤2048×3（不超出现有网络族）。
+  训练/验证切分按种子 8:2（切分种子由 sha256 派生固定）。蒸馏模型**只在 chunk 0 输出一次 w**
+  （单步开环，与 Oracle 协议一致），不迭代、不微调底座 DP。
+- **评估**：fresh eval seed 块（§4），同六指标套件；对照 = Baseline 与 SC(seed 7101) 在同一批 seeds。
+- **W2b 行为门（点估计，CI 全报不改判）**：
+  ① succ(distilled) ≥ succ(SC) + 0.05；
+  ② succ(distilled) ≥ succ(Baseline) − 0.10（允许小幅代价，因蒸馏源自困难种子）；
+  ③ Δoe_ms_peak 与 Δoe_fti(distilled − Baseline) ≤ +0.5N / +5 N·s（不得显著恶化安全指标）；
+  ④ 完整性：DP 冻结哈希一致、无 NaN、日志完整。
+  判定：**pass → 候选正结果写入论文**；**fail → 如实报告负结果，归路线 A+ 素材**，不救门。
+
+## 4. Seed 段审计（无碰撞）
+
+| 用途 | 段 | 状态 |
+|---|---|---|
+| 既有占用 | 50000–50199 formal_reeval/M1c、60000–60049 calib、79000–79009 M2 smoke、80100–80199 M2 pilot eval、81000–81199 M2 全量预留 | 不动 |
+| W1 eval run2–run5 | 80200–80299 / 80300–80399 / 80400–80499 / 80500–80599 | 新申请 |
+| W2b 蒸馏评估 | 80600–80699 | 新申请 |
+| W1 训练 seed | 7202/7303/7404/7505（train ep seed = seed×10000+counter） | 新申请，与 7101 段无交叠 |
+| W2a 在线对齐 | 复用 M1c 困难种子初始状态（分析专用，不产生新 Gate 声明） | 合法 |
+
+## 5. 预算（单卡 V100 串行）
+
+- W1：训练 4 runs × ≤8h ≈ ≤32h；评估 4 runs ×(2 训练臂+4 对照臂)×100 eps×~21s ≈ ≤14h
+- W2a：141 eps ≈ ≤1h；W2b：监督训练 ≤1h + 评估 ≤2h
+- 合计 **≤~50 GPU·h**（约 2.1 天 wall），超预算即按已完成 run 数如实报告，不追加
+- W3（第二任务泛化）：**本预注册不授权**。决策条款：W1+W2 完成后，若 W2b 门 pass，
+  另立新预注册做完整版（transport 预训练+协议重建，~4–6 天）；否则只做 square +15mm 弱泛化附录。
+
+## 6. 冻结哈希（sha256 前 16 位）
+
+| 文件 | hash |
+|---|---|
+| train_m2_pilot.py | 9c9cf5960ac09d31 |
+| eval_m2_pilot.py | 60083bd54928d5a3 |
+| m2_chunk_env.py | 01eee6f41802d7cb |
+| m2_sac.py | 84f1e925b3d02398 |
+| analyze_m2_pilot.py | dd9f16fa3e3e075c |
+| run_phase0_gate.py | 65c250d843d9c152 |
+| rng_sync.py | 363bbfca7f18d9ab |
+| force_sensor.py | ce34fadf…（M1 冻结） |
+| admittance_wrapper.py | 6aec256f…（M1 冻结） |
+
+新增 W2 脚本（gap 分析/蒸馏）在写入后立即补哈希并 commit，先于运行。
+
+## 7. 终点条款
+
+W1+W2 完成后停止汇报；W2b=pass 且获批准 → 才进入 W3 预注册。E/F/G 及任何超参扫荡未授权。
