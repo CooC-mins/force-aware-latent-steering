@@ -91,3 +91,40 @@ seed=7101 时与原 `71010000+counter` 逐位等价）。属参数化非行为�
 ## 7. 终点条款
 
 W1+W2 完成后停止汇报；W2b=pass 且获批准 → 才进入 W3 预注册。E/F/G 及任何超参扫荡未授权。
+
+## 8. Amendment #2（2026-12-10，W2 数据收集前）——结构澄清与协议修正
+
+以下澄清/修正均在任何 W2 数据收集前冻结，不改变任何已收集数据或既有判定。
+
+### 8.1 结构澄清：141 困难种子 = (policy_seed, eval_ep_seed) 对
+`adm15_fail_seeds.json` 的 141 条为 5 个 policy seed 的 (ps, es) 对：
+ps dist {1:21, 2:47, 3:27, 4:24, 5:22}（Phase-0 为 5 seeds×7 arms）。
+tries 数据经 (ps, es, try_idx) 三元组复核：4512 unique tries / 141 pairs / 每对 32 tries，
+与归档 checksums.sha256 逐位一致（本日初查曾误以 (es,try) 为键误报 70 seeds/重复，已纠正并记录）。
+
+### 8.2 Oracle 协议澄清（纠正本文 §3 W2b 的错误描述）
+- Oracle **逐 chunk 重采样** w（每 chunk 独立 w=r·u，r=2.0 时 ‖w‖≡2.0；torch cuda 全局流，
+  由 per-try salt→try_seed 播种，可逐位复现）；tries 记录仅存 w_norm_mean，w 本体由 try_seed 重建。
+- Oracle tries 期间 adm15 ON（records: intervention_episode=True）。
+- 因此蒸馏目标 = 首个成功 try 的 **chunk-0 w（w\_0\*）**；蒸馏臂评估协议 = **chunk0 蒸馏 w
+  （2.0·MLP(obs23)/‖MLP(obs23)‖，固定范数投影，与 oracle 候选族一致），chunks 1–99 逐 chunk
+  i.i.d. r=2.0（episode 流播种，与 oracle 协议一致），adm15 ON**。纠正 §3 中「单步开环」表述。
+
+### 8.3 主/次分析范围
+- **主分析限定 ps=1 子集**（21 pairs，其中 19 对 ≥1 成功 try @r=2.0/10mm），与评估底座
+  （Baseline/SC=ps1 底座）严格对齐；W2a 在线对齐也限定 ps=1 的 21 个 eval_ep_seed。
+- **次要探索（预注册，不支撑终点判定）**：全 141 pairs 混合底座训练，检验「跨底座 w\* 迁移/初始几何主导」假设。
+- 数据集实际规模如实记录（主 19 对、次 118 对）；规模小是既定事实，不事后改设计。
+
+### 8.4 W2 新增脚本清单（写入后立即补哈希并 commit，先于运行）
+run_w2a_online.py / build_w2b_dataset.py / train_w2b_distill.py / eval_w2b_distill.py / analyze_w2b.py。
+评估 seed 块 80600–80699；对照 Baseline（run_phase0_gate.py）与 SC(ps1, seed7101 ckpt，eval_m2_pilot.py）同块配对。
+
+哈希（sha256 前 16 位，py_compile 通过）：
+| 文件 | hash |
+|---|---|
+| run_w2a_online.py | fc2ec539dedfbcc0 |
+| build_w2b_dataset.py | 81133336bfd72f7b |
+| train_w2b_distill.py | 987d005f50de1db0 |
+| eval_w2b_distill.py | 1c5959550c36b236 |
+| analyze_w2b.py | 688c91e7cc50aa8c |
