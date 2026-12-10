@@ -71,16 +71,21 @@ M3 三个工作流（W1/W2/W3）针对论文级弱点补强，全部预注册在
 
 | 文件 | hash |
 |---|---|
-| train_m2_pilot.py | 9c9cf5960ac09d31 |
-| eval_m2_pilot.py | 60083bd54928d5a3 |
-| m2_chunk_env.py | 01eee6f41802d7cb |
+| train_m2_pilot.py | e70bc9930ce892ca（W1 参数化后） |
+| eval_m2_pilot.py | dc34e57ccc3e0af6（W1 参数化后） |
+| m2_chunk_env.py | a6a3d49096dbfdb7（W1 参数化后） |
 | m2_sac.py | 84f1e925b3d02398 |
 | analyze_m2_pilot.py | dd9f16fa3e3e075c |
+| analyze_m3_w1.py | bfc0b9e803c93c4f |
 | run_phase0_gate.py | 65c250d843d9c152 |
 | rng_sync.py | 363bbfca7f18d9ab |
 | force_sensor.py | ce34fadf…（M1 冻结） |
 | admittance_wrapper.py | 6aec256f…（M1 冻结） |
 
+**Amendment #1（2026-12-10，数据收集前）**：train/eval/m2_chunk_env 三脚本做 W1 种子参数化
+（`--train-seed`/`--eval-seeds`/`--ckpt` 参数；ep_seed 派生改为 `seed*10000+counter`，
+seed=7101 时与原 `71010000+counter` 逐位等价）。属参数化非行为改动，改后先行 smoke 验证
+（ep_seed=72020000 派生正确、eval 参数块正确），再补哈希、commit，然后才启动 W1。
 新增 W2 脚本（gap 分析/蒸馏）在写入后立即补哈希并 commit，先于运行。
 
 ## 7. 终点条款

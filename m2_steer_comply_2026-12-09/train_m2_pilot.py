@@ -47,7 +47,7 @@ def dp_state_hash(base_policy):
     return h.hexdigest()
 
 
-def build_stack(arm):
+def build_stack(arm, train_seed=TRAIN_SEED):
     env = make_robomimic_env(env=cfg.env_name, normalization_path=cfg.normalization_path,
                              low_dim_keys=cfg.env.wrappers.robomimic_lowdim.low_dim_keys,
                              dppo_path=cfg.dppo_path)
@@ -63,13 +63,15 @@ def build_stack(arm):
     base_policy.base_policy.eval()
     adm = NormalAdmittance(f_th=15.0) if arm == "steer_comply" else None
     m2env = M2ChunkEnv(arm, env, sim, rob, fx, base_policy, admittance=adm,
-                       train_mode=True, train_seed=TRAIN_SEED)
+                       train_mode=True, train_seed=train_seed)
     return env, m2env, base_policy
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--arm", required=True, choices=["steer_comply", "blind_steer"])
+    ap.add_argument("--train-seed", type=int, default=TRAIN_SEED,   # W1: 7202/7303/7404/7505
+                    help="训练 seed；ep_seed = seed*10000+counter")
     ap.add_argument("--max-episodes", type=int, default=MAX_EPISODES)
     ap.add_argument("--gpu-h-cap", type=float, default=GPU_H_CAP)
     ap.add_argument("--outdir", type=str, default=M2DIR)
@@ -79,10 +81,10 @@ def main():
     log_path = os.path.join(args.outdir, f"train_log_{args.arm}.jsonl")
     ck_latest = os.path.join(args.outdir, f"ckpt_latest_{args.arm}.pt")
     ck_final = os.path.join(args.outdir, f"ckpt_final_{args.arm}.pt")
-    env, m2env, base_policy = build_stack(args.arm)
+    env, m2env, base_policy = build_stack(args.arm, train_seed=args.train_seed)
     obs_dim = m2env.observation_space.shape[0]
-    sac = M2SAC(obs_dim, 28, device=str(cfg.device), seed=TRAIN_SEED)
-    buf = ReplayBuffer(obs_dim, 28, device=str(cfg.device), seed=TRAIN_SEED)
+    sac = M2SAC(obs_dim, 28, device=str(cfg.device), seed=args.train_seed)
+    buf = ReplayBuffer(obs_dim, 28, device=str(cfg.device), seed=args.train_seed)
     dp_hash0 = dp_state_hash(base_policy)
 
     start_ep = 0
@@ -163,7 +165,7 @@ def main():
     torch.save(sac.state_dict(), ck_final)
     dp_hash1 = dp_state_hash(base_policy)
     assert dp_hash0 == dp_hash1, "底座 DP 权重在训练中被修改！engineering_invalid"
-    reg = {"arm": args.arm, "episodes_done": ep + 1, "stop_reason": stop_reason,
+    reg = {"arm": args.arm, "train_seed": args.train_seed, "episodes_done": ep + 1, "stop_reason": stop_reason,
            "wall_s": round(time.time() - t_start, 1),
            "dp_hash_before": dp_hash0, "dp_hash_after": dp_hash1,
            "ckpt_final": ck_final, "finished": time.strftime("%Y-%m-%d %H:%M:%S")}

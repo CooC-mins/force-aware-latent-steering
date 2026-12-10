@@ -50,10 +50,17 @@ def h_bytes(arr):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--arm", required=True, choices=["steer_comply", "blind_steer"])
+    ap.add_argument("--eval-seeds", type=str, default="80100-80199",   # W1: 每 run 独立块
+                    help="inclusive range, e.g. 80200-80299")
+    ap.add_argument("--ckpt", type=str, default=None,
+                    help="checkpoint 路径；默认 m2 根目录 ckpt_final_{arm}.pt")
+    ap.add_argument("--train-seed", type=int, default=7101)
     ap.add_argument("--outdir", type=str, default=os.path.join(M2DIR, "eval"))
     args = ap.parse_args()
 
-    ck = os.path.join(M2DIR, f"ckpt_final_{args.arm}.pt")
+    lo, hi = args.eval_seeds.split("-")
+    eval_seeds = list(range(int(lo), int(hi) + 1))
+    ck = args.ckpt if args.ckpt else os.path.join(M2DIR, f"ckpt_final_{args.arm}.pt")
     assert os.path.exists(ck), f"final checkpoint missing: {ck}"
     ck_hash = sha256_file(ck)
 
@@ -72,7 +79,7 @@ def main():
     adm = NormalAdmittance(f_th=15.0) if args.arm == "steer_comply" else None
     m2env = M2ChunkEnv(args.arm, env, sim, rob, fx, base_policy, admittance=adm, train_mode=False)
     obs_dim = m2env.observation_space.shape[0]
-    sac = M2SAC(obs_dim, 28, device=str(cfg.device), seed=7101)
+    sac = M2SAC(obs_dim, 28, device=str(cfg.device), seed=args.train_seed)
     sac.load_state_dict(torch.load(ck, map_location=str(cfg.device)))
 
     os.makedirs(args.outdir, exist_ok=True)
@@ -86,7 +93,7 @@ def main():
                 except Exception:
                     pass
     with open(epath, "a") as fout:
-        for es in EVAL_SEEDS:
+        for es in eval_seeds:
             if es in done:
                 continue
             t0 = time.time()
@@ -99,7 +106,7 @@ def main():
                 act_hashes.append(h_bytes(a))
                 obs_hashes.append(h_bytes(obs))
             el = m2env.ep_log
-            rec = {"arm": args.arm, "policy_seed": 1, "train_seed": 7101, "ep_seed": es,
+            rec = {"arm": args.arm, "policy_seed": 1, "train_seed": args.train_seed, "ep_seed": es,
                    "ep_rng_seed": el["derived_seed"], "salt": "m1_phase0_v1",
                    "init_state_hash": init_hash,
                    "act_hash": hashlib.md5("".join(act_hashes).encode()).hexdigest()[:16],

@@ -74,7 +74,7 @@ class M2ChunkEnv(gym.Env):
         """rng_sync: callable(env, policy_seed, ep_seed, salt)->(obs, derived_seed)。
         train_mode 下 ep_seed=None → 71010000+counter。"""
         if ep_seed is None:
-            ep_seed = 71010000 + self.ep_counter
+            ep_seed = self.train_seed * 10000 + self.ep_counter   # W1 参数化: seed*10000+counter（7101 时与旧 71010000+ 等价）
             self.ep_counter += 1
         self.ep_seed = int(ep_seed)
         policy_seed = self.train_seed if self.train_mode else 1
