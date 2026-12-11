@@ -164,3 +164,14 @@ run_w2a_online.py / build_w2b_dataset.py / train_w2b_distill.py / eval_w2b_disti
   （M1c 16-lane 先例已验证）；断点续跑按 ep_seed 去重逻辑不变；任一进程失败即整 run 失败。
 - **run1（7202）**：保持启动时的串行链不动，不中途重构。
 - 性质：执行并发度优化，协议/配置/行为零改动；总时间 46h → ~36h。
+
+## 12. Amendment #6（2026-12-11，runs 3–5 数据前）——外部审核三条意见的处理
+
+外部复核（独立 AI 审核员，纯文本口径）提出三条，处理如下：
+1. **剂量混淆（接受）**：4h wall-clock cap 为实际剂量变量，episodes_done 逐 run 不同
+  （229/219/226/…）。analyze_m3_w1.py 增补 per-run episodes_done/stop_reason 显式报告与
+  剂量混淆声明（run 级比较不可分离 seed 与训练量效应）。新哈希 07db32e6c9e0ebdf。
+2. **W2b g1 卡界（同意）**：机制结论按两次独立印证收敛为「chunk-0 不可承载 selection，
+  gap 为序列级现象」，写入 M3 最终报告。
+3. **tag 归档（部分误报）**：m1c-pass-2026-12-09 存在（loose ref，非 packed-refs）；
+  m2-pilot tag 确缺，补打 m2-pilot-2026-12-09→a8b6ee5、m3-w2-2026-12-11→c73a5f5（待批准）。

@@ -13,11 +13,16 @@ import numpy as np
 M2EVAL = "m2_steer_comply_2026-12-09/eval"
 M3DIR = "m3_gap_distill_2026-12-10"
 RUNS = [
-    {"train_seed": 7101, "block": (80100, 80199), "dir": M2EVAL},
-    {"train_seed": 7202, "block": (80200, 80299), "dir": os.path.join(M3DIR, "w1", "eval_s7202")},
-    {"train_seed": 7303, "block": (80300, 80399), "dir": os.path.join(M3DIR, "w1", "eval_s7303")},
-    {"train_seed": 7404, "block": (80400, 80499), "dir": os.path.join(M3DIR, "w1", "eval_s7404")},
-    {"train_seed": 7505, "block": (80500, 80599), "dir": os.path.join(M3DIR, "w1", "eval_s7505")},
+    {"train_seed": 7101, "block": (80100, 80199), "dir": M2EVAL,
+     "ckpt_dir": "m2_steer_comply_2026-12-09"},
+    {"train_seed": 7202, "block": (80200, 80299), "dir": os.path.join(M3DIR, "w1", "eval_s7202"),
+     "ckpt_dir": os.path.join(M3DIR, "w1", "s7202")},
+    {"train_seed": 7303, "block": (80300, 80399), "dir": os.path.join(M3DIR, "w1", "eval_s7303"),
+     "ckpt_dir": os.path.join(M3DIR, "w1", "s7303")},
+    {"train_seed": 7404, "block": (80400, 80499), "dir": os.path.join(M3DIR, "w1", "eval_s7404"),
+     "ckpt_dir": os.path.join(M3DIR, "w1", "s7404")},
+    {"train_seed": 7505, "block": (80500, 80599), "dir": os.path.join(M3DIR, "w1", "eval_s7505"),
+     "ckpt_dir": os.path.join(M3DIR, "w1", "s7505")},
 ]
 ARMS = ["baseline", "stop21", "damp21", "adm15", "blind_steer", "steer_comply"]
 BOOT = 10000
@@ -43,6 +48,12 @@ def run_metrics(run):
         assert sorted(recs.keys()) == seeds, f"{run['train_seed']}/{arm}: coverage"
         d[arm] = recs
     m = {"train_seed": run["train_seed"], "seeds": [run["block"][0], run["block"][1]]}
+    # 剂量协变量（同事审核第1条：episodes_done 逐 run 不同，必须显式报告）
+    for arm in ("steer_comply", "blind_steer"):
+        sp = os.path.join(run["ckpt_dir"], f"train_summary_{arm}.json")
+        s = json.load(open(sp))
+        m[f"episodes_done_{arm}"] = s["episodes_done"]
+        m[f"stop_reason_{arm}"] = s["stop_reason"]
     for arm in ARMS:
         m[f"succ_{arm}"] = float(np.mean([float(d[arm][s]["success"]) for s in seeds]))
         m[f"oe_fti_{arm}"] = float(np.mean([d[arm][s]["oe_fti"] for s in seeds]))
@@ -68,7 +79,8 @@ def boot_ci_runs(vals):
 
 def main():
     per_run = [run_metrics(r) for r in RUNS]
-    keys = [k for k in per_run[0] if k not in ("train_seed", "seeds")]
+    keys = [k for k in per_run[0] if k not in ("train_seed", "seeds")
+            and not k.startswith(("episodes_done_", "stop_reason_"))]
     run_level = {}
     for k in keys:
         vals = [m[k] for m in per_run]
@@ -77,7 +89,10 @@ def main():
                         "std": round(float(np.std(vals)), 4),
                         "ci95_runs": boot_ci_runs(vals)}
     out = {"created": __import__("time").strftime("%Y-%m-%d %H:%M:%S"),
-           "note": "外层单位=训练run(n=5)；无行为门，不改判M2 D3=fail；CI对run重采样。",
+           "note": "外层单位=训练run(n=5)；无行为门，不改判M2 D3=fail；CI对run重采样。"
+                   "剂量声明：各run episodes_done由4h wall-clock cap决定且逐run不同（见dose字段），"
+                   "run级比较无法分离seed效应与训练量效应；剂量变异~±3%为二阶因素，"
+                   "主结论仅依赖跨run定性一致性。",
            "per_run": [{k: (round(v, 4) if isinstance(v, float) else v)
                         for k, v in m.items()} for m in per_run],
            "run_level": run_level}
