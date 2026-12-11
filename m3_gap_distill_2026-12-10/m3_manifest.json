@@ -1,0 +1,102 @@
+{
+  "created": "2026-12-11",
+  "scope": "M3 W2 artifacts (jsonl/pt linked by sha256)",
+  "files": {
+    "m3_gap_distill_2026-12-10/w2/distill_dataset.jsonl": {
+      "sha256": "7c24ddb3ea80bec93a28239f83005f53255986999e71832092a4dc33d17d066b",
+      "bytes": 78179
+    },
+    "m3_gap_distill_2026-12-10/w2/distilled_all141.pt": {
+      "sha256": "6aed820817805467265a96070cff7c2ae8044b75029fac201cde2a9b89def3f3",
+      "bytes": 1159906
+    },
+    "m3_gap_distill_2026-12-10/w2/distilled_ps1.pt": {
+      "sha256": "8a7751956c6c97e1a2c05f702935c1523e1a57e1ba586710611c84c578844e27",
+      "bytes": 1159876
+    },
+    "m3_gap_distill_2026-12-10/w2/episodes_distilled_all141.jsonl": {
+      "sha256": "5d4ad06a05dd07c6af7f52adebbc24ef96aeb5af10de29a3c676d20ea2b43aa9",
+      "bytes": 109549
+    },
+    "m3_gap_distill_2026-12-10/w2/episodes_distilled_ps1.jsonl": {
+      "sha256": "0954ddd04b27a8ff7c31278b1e6074c73e5a4d4796817aed2bd6da78f7fc9d55",
+      "bytes": 108957
+    },
+    "m3_gap_distill_2026-12-10/w2/episodes_s1_baseline.jsonl": {
+      "sha256": "90428ba2c030c7c749839571ba8d3e5ce0da6dc931d445b25c8df0f6e147dac8",
+      "bytes": 3695935
+    },
+    "m3_gap_distill_2026-12-10/w2/episodes_steer_comply.jsonl": {
+      "sha256": "850352fea2357964a951c0d8ce401b7eb09d1ff03f93b2f4a0ca6428fb6c3c7a",
+      "bytes": 5231616
+    },
+    "m3_gap_distill_2026-12-10/w2/online_hard_ps1.jsonl": {
+      "sha256": "a70317f3d883502bebc376da4024aeea1aa35f0a25d5f7ee1a91ad1d408facc6",
+      "bytes": 519298
+    },
+    "m3_gap_distill_2026-12-10/w1/s7202/ckpt_ep100_blind_steer.pt": {
+      "sha256": "adda17fde257335a48983d417b7bfae5ee0a2b937fec619c6fee0a549cbe0163",
+      "bytes": 375273430
+    },
+    "m3_gap_distill_2026-12-10/w1/s7202/ckpt_ep100_steer_comply.pt": {
+      "sha256": "fba9e97f8d6e05886f2651a6e076e7f20f2ab557c3692fdd4b79f8ecf40e46ec",
+      "bytes": 375994530
+    },
+    "m3_gap_distill_2026-12-10/w1/s7202/ckpt_ep200_blind_steer.pt": {
+      "sha256": "19a245fc75ce0c2f02aca03075e89b7a98e99ff74ef2080fea3c6711ee030c96",
+      "bytes": 375273430
+    },
+    "m3_gap_distill_2026-12-10/w1/s7202/ckpt_ep200_steer_comply.pt": {
+      "sha256": "57596dd1fe669026ee4494bbe2b21c7504a1b635a64ae2b6b91e5908b3f774c0",
+      "bytes": 375994530
+    },
+    "m3_gap_distill_2026-12-10/w1/s7202/ckpt_final_blind_steer.pt": {
+      "sha256": "f4645327b59563c1184a7679b283bfc8bd1ee3b42b4c7669b57a327a354f3bec",
+      "bytes": 375273430
+    },
+    "m3_gap_distill_2026-12-10/w1/s7202/ckpt_final_steer_comply.pt": {
+      "sha256": "a61010427dd56830b6e037e0099dfa513f7e14ca294d48a4a5eedbd94dcb7af2",
+      "bytes": 375994530
+    },
+    "m3_gap_distill_2026-12-10/w1/s7202/ckpt_latest_blind_steer.pt": {
+      "sha256": "4e06491338d01cc774a4696fd2e59c4de3d3c5065b059f6dfb53cf6d6ad4071e",
+      "bytes": 375273634
+    },
+    "m3_gap_distill_2026-12-10/w1/s7202/ckpt_latest_steer_comply.pt": {
+      "sha256": "83f4b4295a1a81d9587d796dfa7f093cc41e7ed04110f0125cb7d76839542ad1",
+      "bytes": 375994734
+    },
+    "m3_gap_distill_2026-12-10/w1/s7202/train_log_blind_steer.jsonl": {
+      "sha256": "ef2a1d6294545189646721b7bae14bd464bd7c1cdc36efc07f2403e7b835e2fb",
+      "bytes": 162121
+    },
+    "m3_gap_distill_2026-12-10/w1/s7202/train_log_steer_comply.jsonl": {
+      "sha256": "4c56e009ea47f971d8a9f7c2d6f65e6722b98901a0127592bd30d8cbb1acbaa1",
+      "bytes": 166846
+    },
+    "m3_gap_distill_2026-12-10/w1/eval_s7202/episodes_blind_steer.jsonl": {
+      "sha256": "476fcb5a1711b7b3a15104a98ded6f75adfaff5e58ace394ed5eac10b7ac0fa7",
+      "bytes": 5205120
+    },
+    "m3_gap_distill_2026-12-10/w1/eval_s7202/episodes_s1_adm15.jsonl": {
+      "sha256": "e3b571ecf17a21383a88264ae0251ce2d180a783a6c6b35f9025c5b42c514c52",
+      "bytes": 3726291
+    },
+    "m3_gap_distill_2026-12-10/w1/eval_s7202/episodes_s1_baseline.jsonl": {
+      "sha256": "85ed82ca559d226add44480377fb3fcea868797e0bf9465f1d8e4098eaaecbcc",
+      "bytes": 3677456
+    },
+    "m3_gap_distill_2026-12-10/w1/eval_s7202/episodes_s1_damp21.jsonl": {
+      "sha256": "eaa7505e88ffb7087e4445ad285ca9f5854b1ebe054444f78cd1558356afaed0",
+      "bytes": 3682739
+    },
+    "m3_gap_distill_2026-12-10/w1/eval_s7202/episodes_s1_stop21.jsonl": {
+      "sha256": "a8a67d1e70347f1d2b44d0c77a4eff42bb737d33a9c62b6219bac8a0652add98",
+      "bytes": 3680356
+    },
+    "m3_gap_distill_2026-12-10/w1/eval_s7202/episodes_steer_comply.jsonl": {
+      "sha256": "f50a67a7e5aeac09efbaa786d9fb30ffbab5760f9c8b645a85cb8aaa6096d863",
+      "bytes": 5225602
+    }
+  }
+}

@@ -141,6 +141,20 @@ run_w2a_online.py / build_w2b_dataset.py / train_w2b_distill.py / eval_w2b_disti
 - 两修复均发生于对应输出数据收集/门判定之前；蒸馏数据集（118 对）重建逻辑未变、无需重跑。
 - 另：新增 analyze_w2a.py（gap 度量脚本，纯 CPU，指标定义见 §3 W2a 与脚本 docstring）。
 
+## 11. Amendment #5（2026-12-11，W2b 判定时）——两处工程事件与一处精确化
+
+- **并行评估编排失败**：W2b 首次并行启动时 shell 优先级错误（`cd && PY=… && E=… && cmd &`
+  将变量赋值吞入第一个后台任务），3/4 进程即死；ps1 臂完整跑完证明脚本无损。改用脚本文件
+  `run_w2b_eval.sh` 重跑，断点续跑无重复。期间曾以前台 timeout 100s 试跑 all141 产生 4 条 episode，
+  与后续正式运行同一脚本同一参数，按 ep_seed 去重后并入（等价于续跑）。
+- **analyze_w2b.py 成功率门改整数计数比较**：g1 点估计恰好卡在阈值（Δ=5/100），float64 路径
+  (22/100)−(17/100)=0.0499… 产生伪 FAIL。改为整数计数（nD−nS≥5）实现预注册阈值的精确语义；
+  修正后 g1=PASS，**verdict 不变（g2 FAIL）**，不构成事后救门。
+- W2b 终判：**fail**。g1 PASS（distilled_ps1 0.220 vs SC 0.170，恰 +0.05）、
+  g2 FAIL（0.220 vs baseline 0.710，需 ≥0.610）、g3 PASS（Δoe_fti −12.03、Δoe_peak −2.621，均不劣化）、g4 PASS。
+  机制一致性证据：distilled 两臂成功率 0.220 ≈ oracle 单 try 随机成功率 1013/4512=0.2247——
+  蒸馏相对随机单次尝试无增益，与 W2a「chunk-0 方向无信号」互证。selection gap 为序列级现象。
+
 ## 9. Amendment #3（2026-12-10，runs 2–4 启动前）——评估并行化（纯工程优化）
 
 - **动机**：评估阶段 GPU 占用 ~5%（瓶颈为 CPU MuJoCo 物理步进），串行六臂评估耗时 3.5h/run。

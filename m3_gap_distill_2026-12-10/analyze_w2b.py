@@ -60,8 +60,11 @@ def main():
                "oe_peak": round(float(peak(R).mean()), 3)}
            for n, R in [("distilled_ps1", D), ("steer_comply", S), ("baseline", B),
                         ("distilled_all141", A)]}
-    g1 = float(ds.mean() - sb.mean()) >= 0.05
-    g2 = float(ds.mean()) >= float(db.mean()) - 0.10
+    # Am#5：成功率门用整数计数精确比较（Δ=n_D−n_SC vs 5 个 episode），
+    # 避免 (22/100)−(17/100) 的 float64 舍入（0.0499…<0.05）伪影；点估计语义不变。
+    nD, nS, nB = int(ds.sum()), int(sb.sum()), int(db.sum())
+    g1 = (nD - nS) >= 5          # ≥ +0.05 × 100 seeds
+    g2 = nD >= nB - 10           # ≥ baseline − 0.10 × 100 seeds
     g3 = float(d_peak.mean()) <= 0.5 and float(d_fti.mean()) <= 5.0
     gates = {"g1_succ_d_minus_sc>=+0.05": bool(g1),
              "g2_succ_d>=baseline-0.10": bool(g2),
@@ -70,6 +73,7 @@ def main():
     verdict = "pass" if (g1 and g2 and g3 and integ) else \
               ("engineering_invalid" if not integ else "fail")
     paired = {
+        "counts": {"n_distilled_ps1": nD, "n_sc": nS, "n_baseline": nB},
         "d_succ_minus_sc": {"mean": round(float(ds.mean() - sb.mean()), 4),
                             "ci": boot_ci(ds - sb)},
         "d_succ_minus_base": {"mean": round(float(ds.mean() - db.mean()), 4),
