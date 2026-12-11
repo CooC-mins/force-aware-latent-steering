@@ -1,0 +1,26 @@
+[
+  {
+    "tag": "ps1",
+    "n_pairs": 19,
+    "n_train": 15,
+    "n_val": 4,
+    "best_loss": 0.150976,
+    "epochs": 201,
+    "seed": 20261210,
+    "split_seed": 2639589639,
+    "ckpt": "m3_gap_distill_2026-12-10/w2/distilled_ps1.pt",
+    "finished": "2026-12-11 13:39:09"
+  },
+  {
+    "tag": "all141",
+    "n_pairs": 118,
+    "n_train": 94,
+    "n_val": 24,
+    "best_loss": 0.146884,
+    "epochs": 201,
+    "seed": 20261210,
+    "split_seed": 346559069,
+    "ckpt": "m3_gap_distill_2026-12-10/w2/distilled_all141.pt",
+    "finished": "2026-12-11 13:39:19"
+  }
+]

@@ -66,7 +66,8 @@ def main():
     with open(out, "w") as f:
         for es in hard:
             obs = m2env.reset(ep_seed=es, rng_sync=EpisodeRNGSync.seed_all_for_episode)
-            ih = hashlib.md5(np.ascontiguousarray(obs).tobytes()).hexdigest()[:12]
+            # Phase-0 init_hash 口径：23D float64（h_bytes(obs)，env obs 原生 f64；已实证 match）
+            ih = hashlib.md5(np.ascontiguousarray(m2env._s).tobytes()).hexdigest()[:12]
             for _ in range(100):
                 a = sac.act(obs, deterministic=False)
                 obs, r, d, info = m2env.step(a)

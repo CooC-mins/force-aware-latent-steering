@@ -123,11 +123,23 @@ run_w2a_online.py / build_w2b_dataset.py / train_w2b_distill.py / eval_w2b_disti
 哈希（sha256 前 16 位，py_compile 通过）：
 | 文件 | hash |
 |---|---|
-| run_w2a_online.py | fc2ec539dedfbcc0 |
+| run_w2a_online.py | 9ddd5c6daf938442（Am#4 后） |
 | build_w2b_dataset.py | 81133336bfd72f7b |
-| train_w2b_distill.py | 987d005f50de1db0 |
+| train_w2b_distill.py | 5574f0a0fbb0de35（Am#4 后） |
 | eval_w2b_distill.py | 1c5959550c36b236 |
 | analyze_w2b.py | 688c91e7cc50aa8c |
+| analyze_w2a.py | ff0a48803c0cfcee |
+
+## 10. Amendment #4（2026-12-11，W2b 评估数据收集前）——W2 脚本两处 bug 修复
+
+- **run_w2a_online.py**：init_state_hash 口径误写。Phase-0 口径 = 23D **float64**
+  （env obs 原生 f64；取证实证 f64 逐位 match `1416c8113f1b`）。初版误哈希 31D obs，
+  第一次修复误用 float32 转换；最终版直接哈希 `m2env._s`（f64），重跑后 **21/21 对齐通过**。
+  注意：M2 eval 记录的 init_state_hash 为 31D float32 口径，仅内部自洽，不可与 Phase-0/Oracle
+  记录交叉比对（配对一律按 ep_seed，不靠 hash）。
+- **train_w2b_distill.py**：运算符优先级 bug（`Xv, Yv = t if cond else (None,None)` 误拆包），已修复。
+- 两修复均发生于对应输出数据收集/门判定之前；蒸馏数据集（118 对）重建逻辑未变、无需重跑。
+- 另：新增 analyze_w2a.py（gap 度量脚本，纯 CPU，指标定义见 §3 W2a 与脚本 docstring）。
 
 ## 9. Amendment #3（2026-12-10，runs 2–4 启动前）——评估并行化（纯工程优化）
 

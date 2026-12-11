@@ -35,7 +35,10 @@ def train_one(tag, recs):
     X = np.array([r["obs23"] for r in recs], dtype=np.float32)
     Y = np.array([r["w0"] for r in recs], dtype=np.float32)
     Xt, Yt = torch.as_tensor(X[tr]), torch.as_tensor(Y[tr])
-    Xv, Yv = torch.as_tensor(X[va]) if len(va) else (None, None)
+    if len(va):
+        Xv, Yv = torch.as_tensor(X[va]), torch.as_tensor(Y[va])
+    else:
+        Xv, Yv = None, None
     torch.manual_seed(SEED)
     model = nn.Sequential(nn.Linear(23, 512), nn.ReLU(),
                           nn.Linear(512, 512), nn.ReLU(),
