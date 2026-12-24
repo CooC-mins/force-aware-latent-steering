@@ -8,5 +8,15 @@
 from .rng_sync import EpisodeRNGSync
 from .force_sensor import EnvForceExtractor
 from .admittance_wrapper import NormalAdmittance
+from .stuck_detector import StuckDetector
+from .wrench_6d import WrenchExtractor6D
+from .snapshot_bank import capture_stuck_snapshot, restore_stuck_snapshot, snapshot_sha256
+from .rung1_switcher import Rung1RepulsiveLatentSwitcher
+from .spiral_macro import SpiralMacro
+from .recovery_env import StuckSnapshotRecoveryEnv
+from .wrench_ppo import SphericalGaussianLatentActorCritic
 
-__all__ = ["EpisodeRNGSync", "EnvForceExtractor", "NormalAdmittance"]
+__all__ = ["EpisodeRNGSync", "EnvForceExtractor", "NormalAdmittance", "StuckDetector",
+           "WrenchExtractor6D", "capture_stuck_snapshot", "restore_stuck_snapshot",
+           "snapshot_sha256", "Rung1RepulsiveLatentSwitcher", "SpiralMacro",
+           "StuckSnapshotRecoveryEnv", "SphericalGaussianLatentActorCritic"]

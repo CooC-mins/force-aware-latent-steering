@@ -1,0 +1,34 @@
+{
+  "created": "2026-12-23 23:33:51",
+  "script": "v2_stuck_gated_2026-12-16/step4_rung2/train_rung2_ppo.py",
+  "spec": "docs/V2_APPROVAL_AND_EXECUTION_SPEC_2026-12-16.md",
+  "hyper": {
+    "total_episodes": 3200,
+    "episodes_per_iter": 64,
+    "max_chunks": 25,
+    "gamma": 0.99,
+    "lam": 0.95,
+    "clip": 0.2,
+    "lr": 0.0003,
+    "epochs": 4,
+    "minibatch": 512,
+    "vf_coef": 0.5,
+    "ent_coef": 0.005,
+    "kl_coef": 0.02,
+    "max_grad_norm": 0.5,
+    "lost_weight": 0.25,
+    "r_max": 2.5,
+    "obs_dim": 63,
+    "act_dim": 28
+  },
+  "hashes": {
+    "cfg_yaml": "69150f21473ceafd",
+    "normalization_npz": "68ec0abfd989d5f0",
+    "base_policy_ckpt": "e4b391aedc33e8a9",
+    "snapshot_pkl": "0028cc47d3ea39fe",
+    "tier_jsonl": "a90f16c5fd7f840b"
+  },
+  "sampler_seed": 3198495889,
+  "recovery_salt": "v2_rung2_recovery",
+  "sealed_segment": "81000-81199 UNTOUCHED"
+}

@@ -1,0 +1,26 @@
+[12-24 00:28:03] 看门狗启动 pid=10142 sid=10142
+[12-24 00:28:03] 看门狗启动 pid=10142 sid=10142
+[12-24 00:58:05] 心跳: train_pid=5634 done=False iter=13 succ200=0.26
+[12-24 00:58:05] 心跳: train_pid=5634 done=False iter=13 succ200=0.26
+[12-24 01:28:07] 心跳: train_pid=5634 done=False iter=19 succ200=0.18
+[12-24 01:28:07] 心跳: train_pid=5634 done=False iter=19 succ200=0.18
+[12-24 01:58:08] 心跳: train_pid=5634 done=False iter=24 succ200=0.215
+[12-24 01:58:08] 心跳: train_pid=5634 done=False iter=24 succ200=0.215
+[12-24 02:28:10] 心跳: train_pid=5634 done=False iter=29 succ200=0.265
+[12-24 02:28:10] 心跳: train_pid=5634 done=False iter=29 succ200=0.265
+[12-24 02:58:12] 心跳: train_pid=5634 done=False iter=34 succ200=0.23
+[12-24 02:58:12] 心跳: train_pid=5634 done=False iter=34 succ200=0.23
+[12-24 03:28:14] 心跳: train_pid=5634 done=False iter=39 succ200=0.235
+[12-24 03:28:14] 心跳: train_pid=5634 done=False iter=39 succ200=0.235
+[12-24 03:58:16] 心跳: train_pid=5634 done=False iter=45 succ200=0.225
+[12-24 03:58:16] 心跳: train_pid=5634 done=False iter=45 succ200=0.225
+[12-24 04:10:16] 检测到 TRAIN_DONE，进入完成接力（10 分钟宽限等待人工接管）
+[12-24 04:10:16] 检测到 TRAIN_DONE，进入完成接力（10 分钟宽限等待人工接管）
+[12-24 04:20:17] 启动自动评估：eval_step4.py --ckpt ckpt_latest.pt (79500-79599)
+[12-24 04:20:17] 启动自动评估：eval_step4.py --ckpt ckpt_latest.pt (79500-79599)
+[12-24 04:41:37] 评估结束，jsonl 行数=100
+[12-24 04:41:37] 评估结束，jsonl 行数=100
+[12-24 04:41:37] 启动分析：analyze_step4.py
+[12-24 04:41:37] 启动分析：analyze_step4.py
+[12-24 04:41:38] 分析完成 -> STEP4_AUTO_SUMMARY.md
+[12-24 04:41:38] 分析完成 -> STEP4_AUTO_SUMMARY.md

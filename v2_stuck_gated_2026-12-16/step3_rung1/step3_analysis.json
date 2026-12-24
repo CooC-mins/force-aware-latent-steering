@@ -1,0 +1,163 @@
+{
+  "n_paired": 100,
+  "B": 10000,
+  "boot_seed": 20261218,
+  "arms": {
+    "baseline": {
+      "succ": 73,
+      "rate": 0.73
+    },
+    "adm15": {
+      "succ": 72,
+      "rate": 0.72
+    },
+    "rung1": {
+      "succ": 69,
+      "rate": 0.69
+    },
+    "spiral": {
+      "succ": 65,
+      "rate": 0.65
+    }
+  },
+  "rung1_minus": {
+    "adm15": {
+      "d": -0.03,
+      "ci": [
+        -0.07,
+        0.0
+      ]
+    },
+    "baseline": {
+      "d": -0.04,
+      "ci": [
+        -0.09,
+        0.0
+      ]
+    },
+    "spiral": {
+      "d": 0.04,
+      "ci": [
+        0.01,
+        0.08
+      ]
+    }
+  },
+  "easy_hard": {
+    "n_easy": 73,
+    "n_hard": 27
+  },
+  "easy_retention": {
+    "adm15": {
+      "rate": 0.9589,
+      "ci": [
+        0.886,
+        0.9859
+      ],
+      "gate_ci_lower_ge_092": "INDETERMINATE"
+    },
+    "rung1": {
+      "rate": 0.9315,
+      "ci": [
+        0.8495,
+        0.9704
+      ],
+      "gate_ci_lower_ge_092": "INDETERMINATE"
+    },
+    "spiral": {
+      "rate": 0.8904,
+      "ci": [
+        0.7984,
+        0.9434
+      ],
+      "gate_ci_lower_ge_092": "INDETERMINATE"
+    }
+  },
+  "hard_recovery": {
+    "baseline": 0.0,
+    "adm15": 0.0741,
+    "rung1": 0.037,
+    "spiral": 0.0
+  },
+  "hard_delta_rung1_vs_adm15": {
+    "d": -0.037,
+    "ci": [
+      -0.1111,
+      0.0
+    ]
+  },
+  "safety": {
+    "baseline": {
+      "oe_fti_median": 5.135,
+      "oe_fti_p90": 123.9,
+      "dp_intervened_median": 0.0,
+      "macro_intervened_median": 0.0
+    },
+    "adm15": {
+      "oe_fti_median": 5.792,
+      "oe_fti_p90": 108.47,
+      "dp_intervened_median": 12.0,
+      "macro_intervened_median": 0.0
+    },
+    "rung1": {
+      "oe_fti_median": 5.947,
+      "oe_fti_p90": 99.594,
+      "dp_intervened_median": 13.5,
+      "macro_intervened_median": 0.0
+    },
+    "spiral": {
+      "oe_fti_median": 5.947,
+      "oe_fti_p90": 68.67,
+      "dp_intervened_median": 10.5,
+      "macro_intervened_median": 0.0
+    }
+  },
+  "gating": {
+    "baseline": {
+      "n_latched": 29,
+      "tiers": {
+        "B_timeout_contact": 14,
+        "A_early": 7,
+        "C_catchall": 8
+      },
+      "success_despite_or_after_latch": 2,
+      "mode": "observational"
+    },
+    "adm15": {
+      "n_latched": 35,
+      "tiers": {
+        "B_timeout_contact": 19,
+        "C_catchall": 8,
+        "A_early": 8
+      },
+      "success_despite_or_after_latch": 7,
+      "mode": "observational"
+    },
+    "rung1": {
+      "n_latched": 35,
+      "tiers": {
+        "B_timeout_contact": 19,
+        "C_catchall": 8,
+        "A_early": 8
+      },
+      "success_despite_or_after_latch": 4,
+      "mode": "active",
+      "breaker_fired": 25,
+      "macro_used": 25
+    },
+    "spiral": {
+      "n_latched": 35,
+      "tiers": {
+        "B_timeout_contact": 19,
+        "C_catchall": 8,
+        "A_early": 8
+      },
+      "success_despite_or_after_latch": 0,
+      "mode": "active"
+    }
+  },
+  "worst_quadrant_easy_latched_fail": {
+    "rung1": 5,
+    "spiral": 8
+  }
+}

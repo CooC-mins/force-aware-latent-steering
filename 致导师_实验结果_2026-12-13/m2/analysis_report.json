@@ -1,0 +1,234 @@
+{
+  "created": "2026-12-10 17:21:49",
+  "eval_seeds": [
+    80100,
+    80199
+  ],
+  "n_per_arm": 100,
+  "offset": "+10mm",
+  "protocol": {
+    "policy_seed": 1,
+    "salt": "m1_phase0_v1",
+    "chunks": 100,
+    "act": 4,
+    "no_early_stop": true
+  },
+  "file_sha256": {
+    "baseline": "7f5634b32391d84b05486ab5627a2e78ca4922d41eb60f7e05bc8654968bcd47",
+    "stop21": "fc2516abbade98a2048457192c4be71bd1a9c08427486809e17caca88068c2c4",
+    "damp21": "502d4e5721be9ad66d4832c685f8e670dd92836a5d5cb8f9905492ad6e07ddd8",
+    "adm15": "6f6afdcffd6fb515ec4bbb055b175fc55897b017e1fc616c396bff2bd02f22aa",
+    "blind_steer": "71bb5401e96ec962b22adcfd0681f3074cd5e484e0a672b53e4a266676215db4",
+    "steer_comply": "64eb361d4143eb000854a326cdb6970b6b75cd6df52043358cd2c1bf41a039a6"
+  },
+  "ckpt_final_sha256": {
+    "steer_comply": [
+      "05e2fff9738c3e18d6ede33ea3daec32d47e528114d1fd86d36642e6d2c4e5e1"
+    ],
+    "blind_steer": [
+      "6bd264fde4deac5473516472319ca4420458743a2a890dcf1eced3617dc8d6fd"
+    ]
+  },
+  "dp_hash_frozen": {
+    "steer_comply": true,
+    "blind_steer": true
+  },
+  "integrity": [
+    {
+      "arm": "baseline",
+      "n": 100,
+      "unique": 100,
+      "coverage_exact": true
+    },
+    {
+      "arm": "stop21",
+      "n": 100,
+      "unique": 100,
+      "coverage_exact": true
+    },
+    {
+      "arm": "damp21",
+      "n": 100,
+      "unique": 100,
+      "coverage_exact": true
+    },
+    {
+      "arm": "adm15",
+      "n": 100,
+      "unique": 100,
+      "coverage_exact": true
+    },
+    {
+      "arm": "blind_steer",
+      "n": 100,
+      "unique": 100,
+      "coverage_exact": true
+    },
+    {
+      "arm": "steer_comply",
+      "n": 100,
+      "unique": 100,
+      "coverage_exact": true
+    }
+  ],
+  "raw": {
+    "baseline": {
+      "success": 0.7,
+      "success_ci": [
+        0.61,
+        0.79
+      ],
+      "oe_fti_mean": 72.865,
+      "oe_fti_median": 9.281,
+      "oe_ms_peak_mean": 8.0,
+      "oe_ms_peak_p95": 17.113,
+      "intervention_episode_rate": 0.0
+    },
+    "stop21": {
+      "success": 0.7,
+      "success_ci": [
+        0.61,
+        0.79
+      ],
+      "oe_fti_mean": 74.729,
+      "oe_fti_median": 9.612,
+      "oe_ms_peak_mean": 7.733,
+      "oe_ms_peak_p95": 15.048,
+      "intervention_episode_rate": 0.32
+    },
+    "damp21": {
+      "success": 0.69,
+      "success_ci": [
+        0.6,
+        0.78
+      ],
+      "oe_fti_mean": 73.457,
+      "oe_fti_median": 9.537,
+      "oe_ms_peak_mean": 7.794,
+      "oe_ms_peak_p95": 15.978,
+      "intervention_episode_rate": 0.32
+    },
+    "adm15": {
+      "success": 0.69,
+      "success_ci": [
+        0.6,
+        0.78
+      ],
+      "oe_fti_mean": 36.962,
+      "oe_fti_median": 9.826,
+      "oe_ms_peak_mean": 7.172,
+      "oe_ms_peak_p95": 15.23,
+      "intervention_episode_rate": 0.62
+    },
+    "blind_steer": {
+      "success": 0.02,
+      "success_ci": [
+        0.0,
+        0.05
+      ],
+      "oe_fti_mean": 75.992,
+      "oe_fti_median": 23.324,
+      "oe_ms_peak_mean": 7.153,
+      "oe_ms_peak_p95": 18.566,
+      "intervention_episode_rate": 0.0
+    },
+    "steer_comply": {
+      "success": 0.15,
+      "success_ci": [
+        0.08,
+        0.22
+      ],
+      "oe_fti_mean": 36.518,
+      "oe_fti_median": 17.899,
+      "oe_ms_peak_mean": 5.791,
+      "oe_ms_peak_p95": 13.329,
+      "intervention_episode_rate": 0.72
+    }
+  },
+  "paired": {
+    "steer_comply_minus_adm15": {
+      "d_success": -0.54,
+      "d_success_ci": [
+        -0.65,
+        -0.42
+      ],
+      "transition": {
+        "n11_win_win": 10,
+        "n10_win_lose": 5,
+        "n01_lose_win": 59,
+        "n00_lose_lose": 26
+      }
+    },
+    "steer_comply_minus_stop21": {
+      "d_success": -0.55,
+      "d_success_ci": [
+        -0.66,
+        -0.44
+      ],
+      "transition": {
+        "n11_win_win": 11,
+        "n10_win_lose": 4,
+        "n01_lose_win": 59,
+        "n00_lose_lose": 26
+      }
+    },
+    "steer_comply_minus_baseline": {
+      "d_success": -0.55,
+      "d_success_ci": [
+        -0.66,
+        -0.44
+      ],
+      "transition": {
+        "n11_win_win": 11,
+        "n10_win_lose": 4,
+        "n01_lose_win": 59,
+        "n00_lose_lose": 26
+      },
+      "d_oe_fti_mean": -36.3472,
+      "d_oe_fti_ci": [
+        -78.6879,
+        -0.2988
+      ],
+      "d_oe_ms_peak_mean": -2.2087,
+      "d_oe_ms_peak_ci": [
+        -3.4425,
+        -0.9454
+      ]
+    },
+    "steer_comply_minus_blind_steer": {
+      "d_success": 0.13,
+      "d_success_ci": [
+        0.06,
+        0.2
+      ],
+      "transition": {
+        "n11_win_win": 1,
+        "n10_win_lose": 14,
+        "n01_lose_win": 1,
+        "n00_lose_lose": 84
+      },
+      "d_oe_fti_mean": -39.4741,
+      "d_oe_fti_ci": [
+        -65.4659,
+        -16.4125
+      ],
+      "d_oe_ms_peak_mean": -1.3614,
+      "d_oe_ms_peak_ci": [
+        -2.8308,
+        0.0782
+      ]
+    }
+  },
+  "gates": {
+    "g1_succ_sc_minus_comply15_>=+0.05": false,
+    "g2_succ_sc_>_stop21": false,
+    "g3_succ_sc_minus_baseline_>=-0.05": false,
+    "g4_oe_vs_baseline_<=0": true,
+    "g5_oe_vs_blind_<=0": true,
+    "g6_integrity": true
+  },
+  "verdict": "fail",
+  "notes": [
+    "点估计判定，CI 全报不改判；100 eval seeds ≠ 100 次独立训练，pilot 结论限于当前训练 run；禁止跨种子集 Oracle—在线差距。"
+  ]
+}

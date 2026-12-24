@@ -1,0 +1,49 @@
+{
+  "test": "snapshot_restore_bit_equivalence",
+  "tol": 1e-06,
+  "n_replay_chunks": 5,
+  "n_episodes": 5,
+  "verdict": "PASS",
+  "results": [
+    {
+      "ep_seed": 760002,
+      "latch_chunk": 21,
+      "latch_tier": "A_early",
+      "err_eef": 0.0,
+      "err_f": 0.0,
+      "passed": true
+    },
+    {
+      "ep_seed": 760006,
+      "latch_chunk": 21,
+      "latch_tier": "A_early",
+      "err_eef": 0.0,
+      "err_f": 0.0,
+      "passed": true
+    },
+    {
+      "ep_seed": 760007,
+      "latch_chunk": 43,
+      "latch_tier": "A_early",
+      "err_eef": 0.0,
+      "err_f": 0.0,
+      "passed": true
+    },
+    {
+      "ep_seed": 760009,
+      "latch_chunk": 31,
+      "latch_tier": "A_early",
+      "err_eef": 0.0,
+      "err_f": 0.0,
+      "passed": true
+    },
+    {
+      "ep_seed": 760016,
+      "latch_chunk": 46,
+      "latch_tier": "A_early",
+      "err_eef": 0.0,
+      "err_f": 0.0,
+      "passed": true
+    }
+  ]
+}

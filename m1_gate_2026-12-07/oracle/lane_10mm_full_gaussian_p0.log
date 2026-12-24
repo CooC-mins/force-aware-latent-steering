@@ -1,0 +1,31 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /data/miniconda/envs/dsrl/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[pair-part] 0:2 -> 71 seeds
+[run] offset=10mm radius=full_gaussian hard_seeds=71 tries=32
+Created environment with name NutAssemblySquare
+Action size is 7
+[10mm/full_gaussian] 100/2272 elapsed=2602s eta=56516s
+[10mm/full_gaussian] 200/2272 elapsed=6374s eta=66039s
+[10mm/full_gaussian] 300/2272 elapsed=10136s eta=66626s
+[10mm/full_gaussian] 400/2272 elapsed=13935s eta=65217s
+[10mm/full_gaussian] 500/2272 elapsed=17692s eta=62701s
+[10mm/full_gaussian] 600/2272 elapsed=21466s eta=59819s
+[10mm/full_gaussian] 700/2272 elapsed=25193s eta=56576s
+[10mm/full_gaussian] 800/2272 elapsed=28903s eta=53181s
+[10mm/full_gaussian] 900/2272 elapsed=32683s eta=49823s
+[10mm/full_gaussian] 1000/2272 elapsed=36432s eta=46342s
+[10mm/full_gaussian] 1100/2272 elapsed=40162s eta=42791s
+[10mm/full_gaussian] 1200/2272 elapsed=43895s eta=39213s
+[10mm/full_gaussian] 1300/2272 elapsed=47603s eta=35592s
+[10mm/full_gaussian] 1400/2272 elapsed=51294s eta=31949s
+[10mm/full_gaussian] 1500/2272 elapsed=55011s eta=28312s
+[10mm/full_gaussian] 1600/2272 elapsed=58767s eta=24682s
+[10mm/full_gaussian] 1700/2272 elapsed=62487s eta=21025s
+[10mm/full_gaussian] 1800/2272 elapsed=66222s eta=17365s
+[10mm/full_gaussian] 1900/2272 elapsed=69929s eta=13691s
+[10mm/full_gaussian] 2000/2272 elapsed=73651s eta=10016s
+[10mm/full_gaussian] 2100/2272 elapsed=77410s eta=6340s
+[10mm/full_gaussian] 2200/2272 elapsed=81181s eta=2657s
+[10mm/full_gaussian] 2272/2272 elapsed=83692s eta=0s
+  lane 10mm/full_gaussian done

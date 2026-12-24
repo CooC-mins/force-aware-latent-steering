@@ -1,0 +1,11 @@
+{
+  "n_snapshots": 260,
+  "cross_table": {
+    "A_early|A_early": 29,
+    "A_early|no_latch_here": 162,
+    "B_timeout_contact|B_timeout_contact": 24,
+    "B_timeout_contact|C_catchall": 1,
+    "C_catchall|C_catchall": 44
+  },
+  "note": "disp_tier_at_latch=no_latch_here 表示 disp 口径下该局此 chunk 不锁存（会更晚落入 B/C）；快照物理状态不受影响，仅标签语义变更。"
+}

@@ -1,0 +1,338 @@
+{
+  "created": "2026-12-12",
+  "auditor": "Kimi Code (read-only)",
+  "scope": "7101 + W1 s7202/s7303/s7404 六臂; W2 四臂; manifest 全量哈希",
+  "A_jsonl": {
+    "7101": {
+      "baseline": {
+        "ok": true,
+        "lines": 100,
+        "unique_seeds": 100
+      },
+      "stop21": {
+        "ok": true,
+        "lines": 100,
+        "unique_seeds": 100
+      },
+      "damp21": {
+        "ok": true,
+        "lines": 100,
+        "unique_seeds": 100
+      },
+      "adm15": {
+        "ok": true,
+        "lines": 100,
+        "unique_seeds": 100
+      },
+      "blind_steer": {
+        "ok": true,
+        "lines": 100,
+        "unique_seeds": 100,
+        "ckpt_sha256_set": [
+          "6bd264fde4deac5473516472319ca4420458743a2a890dcf1eced3617dc8d6fd"
+        ]
+      },
+      "steer_comply": {
+        "ok": true,
+        "lines": 100,
+        "unique_seeds": 100,
+        "ckpt_sha256_set": [
+          "05e2fff9738c3e18d6ede33ea3daec32d47e528114d1fd86d36642e6d2c4e5e1"
+        ]
+      },
+      "_six_arm_alignment": true
+    },
+    "7202": {
+      "baseline": {
+        "ok": true,
+        "lines": 100,
+        "unique_seeds": 100
+      },
+      "stop21": {
+        "ok": true,
+        "lines": 100,
+        "unique_seeds": 100
+      },
+      "damp21": {
+        "ok": true,
+        "lines": 100,
+        "unique_seeds": 100
+      },
+      "adm15": {
+        "ok": true,
+        "lines": 100,
+        "unique_seeds": 100
+      },
+      "blind_steer": {
+        "ok": true,
+        "lines": 100,
+        "unique_seeds": 100,
+        "ckpt_sha256_set": [
+          "f4645327b59563c1184a7679b283bfc8bd1ee3b42b4c7669b57a327a354f3bec"
+        ]
+      },
+      "steer_comply": {
+        "ok": true,
+        "lines": 100,
+        "unique_seeds": 100,
+        "ckpt_sha256_set": [
+          "a61010427dd56830b6e037e0099dfa513f7e14ca294d48a4a5eedbd94dcb7af2"
+        ]
+      },
+      "_six_arm_alignment": true
+    },
+    "7303": {
+      "baseline": {
+        "ok": true,
+        "lines": 100,
+        "unique_seeds": 100
+      },
+      "stop21": {
+        "ok": true,
+        "lines": 100,
+        "unique_seeds": 100
+      },
+      "damp21": {
+        "ok": true,
+        "lines": 100,
+        "unique_seeds": 100
+      },
+      "adm15": {
+        "ok": true,
+        "lines": 100,
+        "unique_seeds": 100
+      },
+      "blind_steer": {
+        "ok": true,
+        "lines": 100,
+        "unique_seeds": 100,
+        "ckpt_sha256_set": [
+          "b4c388ca80e5ff5ec71ab95f2c7bca33f7ca7bec264644488ea54c9aa657ce75"
+        ]
+      },
+      "steer_comply": {
+        "ok": true,
+        "lines": 100,
+        "unique_seeds": 100,
+        "ckpt_sha256_set": [
+          "e3b7ef91b8e10bd457d27215428b882ff74b9ab1c6d4bc343c6d36b3e27fdb96"
+        ]
+      },
+      "_six_arm_alignment": true
+    },
+    "7404": {
+      "baseline": {
+        "ok": true,
+        "lines": 100,
+        "unique_seeds": 100
+      },
+      "stop21": {
+        "ok": true,
+        "lines": 100,
+        "unique_seeds": 100
+      },
+      "damp21": {
+        "ok": true,
+        "lines": 100,
+        "unique_seeds": 100
+      },
+      "adm15": {
+        "ok": true,
+        "lines": 100,
+        "unique_seeds": 100
+      },
+      "blind_steer": {
+        "ok": true,
+        "lines": 100,
+        "unique_seeds": 100,
+        "ckpt_sha256_set": [
+          "92cbd7a6bd307e94dfa7cbd550ce2821f9c2109e8526d4eda340774686bf060d"
+        ]
+      },
+      "steer_comply": {
+        "ok": true,
+        "lines": 100,
+        "unique_seeds": 100,
+        "ckpt_sha256_set": [
+          "8ab1cc23834824209854d09e81ab2b97fa151f012de1f52f2ca89fcd96a2d0ea"
+        ]
+      },
+      "_six_arm_alignment": true
+    },
+    "w2": {
+      "distilled_ps1": {
+        "ok": true,
+        "lines": 100,
+        "unique_seeds": 100
+      },
+      "distilled_all141": {
+        "ok": true,
+        "lines": 100,
+        "unique_seeds": 100
+      },
+      "steer_comply": {
+        "ok": true,
+        "lines": 100,
+        "unique_seeds": 100,
+        "ckpt_sha256_set": [
+          "05e2fff9738c3e18d6ede33ea3daec32d47e528114d1fd86d36642e6d2c4e5e1"
+        ]
+      },
+      "baseline": {
+        "ok": true,
+        "lines": 100,
+        "unique_seeds": 100
+      },
+      "_four_arm_alignment": true
+    }
+  },
+  "B_provenance": {
+    "7101": {
+      "steer_comply": {
+        "record_sha256": [
+          "05e2fff9738c3e18d6ede33ea3daec32d47e528114d1fd86d36642e6d2c4e5e1"
+        ],
+        "record_unique": true,
+        "disk_sha256": "05e2fff9738c3e18d6ede33ea3daec32d47e528114d1fd86d36642e6d2c4e5e1",
+        "match": true
+      },
+      "blind_steer": {
+        "record_sha256": [
+          "6bd264fde4deac5473516472319ca4420458743a2a890dcf1eced3617dc8d6fd"
+        ],
+        "record_unique": true,
+        "disk_sha256": "6bd264fde4deac5473516472319ca4420458743a2a890dcf1eced3617dc8d6fd",
+        "match": true
+      }
+    },
+    "7202": {
+      "steer_comply": {
+        "record_sha256": [
+          "a61010427dd56830b6e037e0099dfa513f7e14ca294d48a4a5eedbd94dcb7af2"
+        ],
+        "record_unique": true,
+        "disk_sha256": "a61010427dd56830b6e037e0099dfa513f7e14ca294d48a4a5eedbd94dcb7af2",
+        "match": true
+      },
+      "blind_steer": {
+        "record_sha256": [
+          "f4645327b59563c1184a7679b283bfc8bd1ee3b42b4c7669b57a327a354f3bec"
+        ],
+        "record_unique": true,
+        "disk_sha256": "f4645327b59563c1184a7679b283bfc8bd1ee3b42b4c7669b57a327a354f3bec",
+        "match": true
+      }
+    },
+    "7303": {
+      "steer_comply": {
+        "record_sha256": [
+          "e3b7ef91b8e10bd457d27215428b882ff74b9ab1c6d4bc343c6d36b3e27fdb96"
+        ],
+        "record_unique": true,
+        "disk_sha256": "e3b7ef91b8e10bd457d27215428b882ff74b9ab1c6d4bc343c6d36b3e27fdb96",
+        "match": true
+      },
+      "blind_steer": {
+        "record_sha256": [
+          "b4c388ca80e5ff5ec71ab95f2c7bca33f7ca7bec264644488ea54c9aa657ce75"
+        ],
+        "record_unique": true,
+        "disk_sha256": "b4c388ca80e5ff5ec71ab95f2c7bca33f7ca7bec264644488ea54c9aa657ce75",
+        "match": true
+      }
+    },
+    "7404": {
+      "steer_comply": {
+        "record_sha256": [
+          "8ab1cc23834824209854d09e81ab2b97fa151f012de1f52f2ca89fcd96a2d0ea"
+        ],
+        "record_unique": true,
+        "disk_sha256": "8ab1cc23834824209854d09e81ab2b97fa151f012de1f52f2ca89fcd96a2d0ea",
+        "match": true
+      },
+      "blind_steer": {
+        "record_sha256": [
+          "92cbd7a6bd307e94dfa7cbd550ce2821f9c2109e8526d4eda340774686bf060d"
+        ],
+        "record_unique": true,
+        "disk_sha256": "92cbd7a6bd307e94dfa7cbd550ce2821f9c2109e8526d4eda340774686bf060d",
+        "match": true
+      }
+    }
+  },
+  "C_manifest": {
+    "m3_gap_distill_2026-12-10/w1/eval_s7202/episodes_blind_steer.jsonl": {
+      "ok": true
+    },
+    "m3_gap_distill_2026-12-10/w1/eval_s7202/episodes_s1_adm15.jsonl": {
+      "ok": true
+    },
+    "m3_gap_distill_2026-12-10/w1/eval_s7202/episodes_s1_baseline.jsonl": {
+      "ok": true
+    },
+    "m3_gap_distill_2026-12-10/w1/eval_s7202/episodes_s1_damp21.jsonl": {
+      "ok": true
+    },
+    "m3_gap_distill_2026-12-10/w1/eval_s7202/episodes_s1_stop21.jsonl": {
+      "ok": true
+    },
+    "m3_gap_distill_2026-12-10/w1/eval_s7202/episodes_steer_comply.jsonl": {
+      "ok": true
+    },
+    "m3_gap_distill_2026-12-10/w1/s7202/ckpt_ep100_blind_steer.pt": {
+      "ok": true
+    },
+    "m3_gap_distill_2026-12-10/w1/s7202/ckpt_ep100_steer_comply.pt": {
+      "ok": true
+    },
+    "m3_gap_distill_2026-12-10/w1/s7202/ckpt_ep200_blind_steer.pt": {
+      "ok": true
+    },
+    "m3_gap_distill_2026-12-10/w1/s7202/ckpt_ep200_steer_comply.pt": {
+      "ok": true
+    },
+    "m3_gap_distill_2026-12-10/w1/s7202/ckpt_final_blind_steer.pt": {
+      "ok": true
+    },
+    "m3_gap_distill_2026-12-10/w1/s7202/ckpt_final_steer_comply.pt": {
+      "ok": true
+    },
+    "m3_gap_distill_2026-12-10/w1/s7202/ckpt_latest_blind_steer.pt": {
+      "ok": true
+    },
+    "m3_gap_distill_2026-12-10/w1/s7202/ckpt_latest_steer_comply.pt": {
+      "ok": true
+    },
+    "m3_gap_distill_2026-12-10/w1/s7202/train_log_blind_steer.jsonl": {
+      "ok": true
+    },
+    "m3_gap_distill_2026-12-10/w1/s7202/train_log_steer_comply.jsonl": {
+      "ok": true
+    },
+    "m3_gap_distill_2026-12-10/w2/distill_dataset.jsonl": {
+      "ok": true
+    },
+    "m3_gap_distill_2026-12-10/w2/distilled_all141.pt": {
+      "ok": true
+    },
+    "m3_gap_distill_2026-12-10/w2/distilled_ps1.pt": {
+      "ok": true
+    },
+    "m3_gap_distill_2026-12-10/w2/episodes_distilled_all141.jsonl": {
+      "ok": true
+    },
+    "m3_gap_distill_2026-12-10/w2/episodes_distilled_ps1.jsonl": {
+      "ok": true
+    },
+    "m3_gap_distill_2026-12-10/w2/episodes_s1_baseline.jsonl": {
+      "ok": true
+    },
+    "m3_gap_distill_2026-12-10/w2/episodes_steer_comply.jsonl": {
+      "ok": true
+    },
+    "m3_gap_distill_2026-12-10/w2/online_hard_ps1.jsonl": {
+      "ok": true
+    }
+  },
+  "all_ok": true
+}

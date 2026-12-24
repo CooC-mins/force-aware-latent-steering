@@ -1,0 +1,11 @@
+{
+  "arm": "steer_comply",
+  "train_seed": 7505,
+  "episodes_done": 228,
+  "stop_reason": "gpu_hour_cap_4.0h",
+  "wall_s": 14444.2,
+  "dp_hash_before": "8a40a0667ab553c2f675e122ad6aee084992f701568f065923c63b3c18ddc916",
+  "dp_hash_after": "8a40a0667ab553c2f675e122ad6aee084992f701568f065923c63b3c18ddc916",
+  "ckpt_final": "m3_gap_distill_2026-12-10/w1/s7505/ckpt_final_steer_comply.pt",
+  "finished": "2026-12-12 16:35:52"
+}

@@ -1,0 +1,15 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /data/miniconda/envs/dsrl/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Created environment with name NutAssemblySquare
+Action size is 7
+[stop] gpu_hour_cap_4.0h at episode 227
+[DONE] steer_comply: 228 episodes, gpu_hour_cap_4.0h, wall=14444.2s, dp_hash OK
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /data/miniconda/envs/dsrl/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Created environment with name NutAssemblySquare
+Action size is 7
+[stop] gpu_hour_cap_4.0h at episode 227
+[DONE] blind_steer: 228 episodes, gpu_hour_cap_4.0h, wall=14404.1s, dp_hash OK
+RUN7505_DONE

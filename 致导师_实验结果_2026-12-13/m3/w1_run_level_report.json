@@ -1,0 +1,583 @@
+{
+  "created": "2026-12-12 22:13:25",
+  "note": "外层单位=训练run(n=5)；无行为门，不改判M2 D3=fail；CI对run重采样。剂量声明：各run episodes_done由4h wall-clock cap决定且逐run不同（见dose字段），run级比较无法分离seed效应与训练量效应；剂量变异~±3%为二阶因素，主结论仅依赖跨run定性一致性。",
+  "per_run": [
+    {
+      "train_seed": 7101,
+      "seeds": [
+        80100,
+        80199
+      ],
+      "episodes_done_steer_comply": 229,
+      "stop_reason_steer_comply": "gpu_hour_cap_4.0h",
+      "episodes_done_blind_steer": 228,
+      "stop_reason_blind_steer": "gpu_hour_cap_4.0h",
+      "succ_baseline": 0.7,
+      "oe_fti_baseline": 72.8652,
+      "oe_peak_baseline": 8.0002,
+      "succ_stop21": 0.7,
+      "oe_fti_stop21": 74.7293,
+      "oe_peak_stop21": 7.7327,
+      "succ_damp21": 0.69,
+      "oe_fti_damp21": 73.457,
+      "oe_peak_damp21": 7.794,
+      "succ_adm15": 0.69,
+      "oe_fti_adm15": 36.9623,
+      "oe_peak_adm15": 7.1717,
+      "succ_blind_steer": 0.02,
+      "oe_fti_blind_steer": 75.9921,
+      "oe_peak_blind_steer": 7.1528,
+      "succ_steer_comply": 0.15,
+      "oe_fti_steer_comply": 36.518,
+      "oe_peak_steer_comply": 5.7915,
+      "d_succ_sc_minus_adm15": -0.54,
+      "d_succ_sc_minus_stop21": -0.55,
+      "d_succ_sc_minus_baseline": -0.55,
+      "d_succ_sc_minus_blind_steer": 0.13,
+      "d_fti_sc_minus_baseline": -36.3472,
+      "d_peak_sc_minus_baseline": -2.2087,
+      "d_fti_sc_minus_blind_steer": -39.4741,
+      "d_peak_sc_minus_blind_steer": -1.3614
+    },
+    {
+      "train_seed": 7202,
+      "seeds": [
+        80200,
+        80299
+      ],
+      "episodes_done_steer_comply": 229,
+      "stop_reason_steer_comply": "gpu_hour_cap_4.0h",
+      "episodes_done_blind_steer": 230,
+      "stop_reason_blind_steer": "gpu_hour_cap_4.0h",
+      "succ_baseline": 0.78,
+      "oe_fti_baseline": 39.8284,
+      "oe_peak_baseline": 7.899,
+      "succ_stop21": 0.74,
+      "oe_fti_stop21": 39.9394,
+      "oe_peak_stop21": 7.7215,
+      "succ_damp21": 0.77,
+      "oe_fti_damp21": 40.9317,
+      "oe_peak_damp21": 7.6757,
+      "succ_adm15": 0.76,
+      "oe_fti_adm15": 30.9452,
+      "oe_peak_adm15": 7.2901,
+      "succ_blind_steer": 0.12,
+      "oe_fti_blind_steer": 100.9078,
+      "oe_peak_blind_steer": 8.0936,
+      "succ_steer_comply": 0.07,
+      "oe_fti_steer_comply": 40.2707,
+      "oe_peak_steer_comply": 6.311,
+      "d_succ_sc_minus_adm15": -0.69,
+      "d_succ_sc_minus_stop21": -0.67,
+      "d_succ_sc_minus_baseline": -0.71,
+      "d_succ_sc_minus_blind_steer": -0.05,
+      "d_fti_sc_minus_baseline": 0.4423,
+      "d_peak_sc_minus_baseline": -1.588,
+      "d_fti_sc_minus_blind_steer": -60.6372,
+      "d_peak_sc_minus_blind_steer": -1.7826
+    },
+    {
+      "train_seed": 7303,
+      "seeds": [
+        80300,
+        80399
+      ],
+      "episodes_done_steer_comply": 219,
+      "stop_reason_steer_comply": "gpu_hour_cap_4.0h",
+      "episodes_done_blind_steer": 226,
+      "stop_reason_blind_steer": "gpu_hour_cap_4.0h",
+      "succ_baseline": 0.76,
+      "oe_fti_baseline": 47.5709,
+      "oe_peak_baseline": 8.4125,
+      "succ_stop21": 0.73,
+      "oe_fti_stop21": 45.7942,
+      "oe_peak_stop21": 8.1116,
+      "succ_damp21": 0.75,
+      "oe_fti_damp21": 44.3206,
+      "oe_peak_damp21": 8.0997,
+      "succ_adm15": 0.7,
+      "oe_fti_adm15": 34.8465,
+      "oe_peak_adm15": 7.5161,
+      "succ_blind_steer": 0.07,
+      "oe_fti_blind_steer": 85.7956,
+      "oe_peak_blind_steer": 8.9167,
+      "succ_steer_comply": 0.03,
+      "oe_fti_steer_comply": 24.7403,
+      "oe_peak_steer_comply": 4.4006,
+      "d_succ_sc_minus_adm15": -0.67,
+      "d_succ_sc_minus_stop21": -0.7,
+      "d_succ_sc_minus_baseline": -0.73,
+      "d_succ_sc_minus_blind_steer": -0.04,
+      "d_fti_sc_minus_baseline": -22.8307,
+      "d_peak_sc_minus_baseline": -4.0119,
+      "d_fti_sc_minus_blind_steer": -61.0554,
+      "d_peak_sc_minus_blind_steer": -4.516
+    },
+    {
+      "train_seed": 7404,
+      "seeds": [
+        80400,
+        80499
+      ],
+      "episodes_done_steer_comply": 228,
+      "stop_reason_steer_comply": "gpu_hour_cap_4.0h",
+      "episodes_done_blind_steer": 229,
+      "stop_reason_blind_steer": "gpu_hour_cap_4.0h",
+      "succ_baseline": 0.68,
+      "oe_fti_baseline": 63.7777,
+      "oe_peak_baseline": 8.2255,
+      "succ_stop21": 0.66,
+      "oe_fti_stop21": 66.1623,
+      "oe_peak_stop21": 7.9379,
+      "succ_damp21": 0.68,
+      "oe_fti_damp21": 63.1065,
+      "oe_peak_damp21": 7.9179,
+      "succ_adm15": 0.65,
+      "oe_fti_adm15": 36.2598,
+      "oe_peak_adm15": 7.3546,
+      "succ_blind_steer": 0.04,
+      "oe_fti_blind_steer": 94.3228,
+      "oe_peak_blind_steer": 7.6498,
+      "succ_steer_comply": 0.05,
+      "oe_fti_steer_comply": 27.1279,
+      "oe_peak_steer_comply": 5.1657,
+      "d_succ_sc_minus_adm15": -0.6,
+      "d_succ_sc_minus_stop21": -0.61,
+      "d_succ_sc_minus_baseline": -0.63,
+      "d_succ_sc_minus_blind_steer": 0.01,
+      "d_fti_sc_minus_baseline": -36.6498,
+      "d_peak_sc_minus_baseline": -3.0598,
+      "d_fti_sc_minus_blind_steer": -67.1949,
+      "d_peak_sc_minus_blind_steer": -2.4841
+    },
+    {
+      "train_seed": 7505,
+      "seeds": [
+        80500,
+        80599
+      ],
+      "episodes_done_steer_comply": 228,
+      "stop_reason_steer_comply": "gpu_hour_cap_4.0h",
+      "episodes_done_blind_steer": 228,
+      "stop_reason_blind_steer": "gpu_hour_cap_4.0h",
+      "succ_baseline": 0.75,
+      "oe_fti_baseline": 52.3594,
+      "oe_peak_baseline": 8.5241,
+      "succ_stop21": 0.73,
+      "oe_fti_stop21": 48.5377,
+      "oe_peak_stop21": 8.0045,
+      "succ_damp21": 0.73,
+      "oe_fti_damp21": 54.4756,
+      "oe_peak_damp21": 8.2236,
+      "succ_adm15": 0.71,
+      "oe_fti_adm15": 36.0669,
+      "oe_peak_adm15": 7.7615,
+      "succ_blind_steer": 0.12,
+      "oe_fti_blind_steer": 96.2107,
+      "oe_peak_blind_steer": 8.8393,
+      "succ_steer_comply": 0.02,
+      "oe_fti_steer_comply": 31.8697,
+      "oe_peak_steer_comply": 6.3554,
+      "d_succ_sc_minus_adm15": -0.69,
+      "d_succ_sc_minus_stop21": -0.71,
+      "d_succ_sc_minus_baseline": -0.73,
+      "d_succ_sc_minus_blind_steer": -0.1,
+      "d_fti_sc_minus_baseline": -20.4897,
+      "d_peak_sc_minus_baseline": -2.1686,
+      "d_fti_sc_minus_blind_steer": -64.341,
+      "d_peak_sc_minus_blind_steer": -2.4838
+    }
+  ],
+  "run_level": {
+    "succ_baseline": {
+      "runs": [
+        0.7,
+        0.78,
+        0.76,
+        0.68,
+        0.75
+      ],
+      "mean": 0.734,
+      "std": 0.0377,
+      "ci95_runs": [
+        0.7,
+        0.766
+      ]
+    },
+    "oe_fti_baseline": {
+      "runs": [
+        72.8652,
+        39.8284,
+        47.5709,
+        63.7777,
+        52.3594
+      ],
+      "mean": 55.2803,
+      "std": 11.7317,
+      "ci95_runs": [
+        45.4316,
+        65.9889
+      ]
+    },
+    "oe_peak_baseline": {
+      "runs": [
+        8.0002,
+        7.899,
+        8.4125,
+        8.2255,
+        8.5241
+      ],
+      "mean": 8.2123,
+      "std": 0.2369,
+      "ci95_runs": [
+        8.0048,
+        8.4197
+      ]
+    },
+    "succ_stop21": {
+      "runs": [
+        0.7,
+        0.74,
+        0.73,
+        0.66,
+        0.73
+      ],
+      "mean": 0.712,
+      "std": 0.0293,
+      "ci95_runs": [
+        0.684,
+        0.734
+      ]
+    },
+    "oe_fti_stop21": {
+      "runs": [
+        74.7293,
+        39.9394,
+        45.7942,
+        66.1623,
+        48.5377
+      ],
+      "mean": 55.0326,
+      "std": 13.1694,
+      "ci95_runs": [
+        44.001,
+        67.2289
+      ]
+    },
+    "oe_peak_stop21": {
+      "runs": [
+        7.7327,
+        7.7215,
+        8.1116,
+        7.9379,
+        8.0045
+      ],
+      "mean": 7.9016,
+      "std": 0.1529,
+      "ci95_runs": [
+        7.7693,
+        8.034
+      ]
+    },
+    "succ_damp21": {
+      "runs": [
+        0.69,
+        0.77,
+        0.75,
+        0.68,
+        0.73
+      ],
+      "mean": 0.724,
+      "std": 0.0344,
+      "ci95_runs": [
+        0.694,
+        0.754
+      ]
+    },
+    "oe_fti_damp21": {
+      "runs": [
+        73.457,
+        40.9317,
+        44.3206,
+        63.1065,
+        54.4756
+      ],
+      "mean": 55.2583,
+      "std": 11.9857,
+      "ci95_runs": [
+        44.9961,
+        65.5596
+      ]
+    },
+    "oe_peak_damp21": {
+      "runs": [
+        7.794,
+        7.6757,
+        8.0997,
+        7.9179,
+        8.2236
+      ],
+      "mean": 7.9422,
+      "std": 0.1988,
+      "ci95_runs": [
+        7.7715,
+        8.1129
+      ]
+    },
+    "succ_adm15": {
+      "runs": [
+        0.69,
+        0.76,
+        0.7,
+        0.65,
+        0.71
+      ],
+      "mean": 0.702,
+      "std": 0.0354,
+      "ci95_runs": [
+        0.67,
+        0.736
+      ]
+    },
+    "oe_fti_adm15": {
+      "runs": [
+        36.9623,
+        30.9452,
+        34.8465,
+        36.2598,
+        36.0669
+      ],
+      "mean": 35.0161,
+      "std": 2.1466,
+      "ci95_runs": [
+        32.9289,
+        36.5022
+      ]
+    },
+    "oe_peak_adm15": {
+      "runs": [
+        7.1717,
+        7.2901,
+        7.5161,
+        7.3546,
+        7.7615
+      ],
+      "mean": 7.4188,
+      "std": 0.2043,
+      "ci95_runs": [
+        7.2556,
+        7.6143
+      ]
+    },
+    "succ_blind_steer": {
+      "runs": [
+        0.02,
+        0.12,
+        0.07,
+        0.04,
+        0.12
+      ],
+      "mean": 0.074,
+      "std": 0.0408,
+      "ci95_runs": [
+        0.038,
+        0.11
+      ]
+    },
+    "oe_fti_blind_steer": {
+      "runs": [
+        75.9921,
+        100.9078,
+        85.7956,
+        94.3228,
+        96.2107
+      ],
+      "mean": 90.6458,
+      "std": 8.8097,
+      "ci95_runs": [
+        81.9965,
+        97.712
+      ]
+    },
+    "oe_peak_blind_steer": {
+      "runs": [
+        7.1528,
+        8.0936,
+        8.9167,
+        7.6498,
+        8.8393
+      ],
+      "mean": 8.1304,
+      "std": 0.6795,
+      "ci95_runs": [
+        7.5398,
+        8.7211
+      ]
+    },
+    "succ_steer_comply": {
+      "runs": [
+        0.15,
+        0.07,
+        0.03,
+        0.05,
+        0.02
+      ],
+      "mean": 0.064,
+      "std": 0.0463,
+      "ci95_runs": [
+        0.03,
+        0.11
+      ]
+    },
+    "oe_fti_steer_comply": {
+      "runs": [
+        36.518,
+        40.2707,
+        24.7403,
+        27.1279,
+        31.8697
+      ],
+      "mean": 32.1053,
+      "std": 5.7484,
+      "ci95_runs": [
+        27.1212,
+        37.0894
+      ]
+    },
+    "oe_peak_steer_comply": {
+      "runs": [
+        5.7915,
+        6.311,
+        4.4006,
+        5.1657,
+        6.3554
+      ],
+      "mean": 5.6048,
+      "std": 0.7403,
+      "ci95_runs": [
+        4.9357,
+        6.2249
+      ]
+    },
+    "d_succ_sc_minus_adm15": {
+      "runs": [
+        -0.54,
+        -0.69,
+        -0.67,
+        -0.6,
+        -0.69
+      ],
+      "mean": -0.638,
+      "std": 0.0591,
+      "ci95_runs": [
+        -0.686,
+        -0.582
+      ]
+    },
+    "d_succ_sc_minus_stop21": {
+      "runs": [
+        -0.55,
+        -0.67,
+        -0.7,
+        -0.61,
+        -0.71
+      ],
+      "mean": -0.648,
+      "std": 0.0601,
+      "ci95_runs": [
+        -0.698,
+        -0.592
+      ]
+    },
+    "d_succ_sc_minus_baseline": {
+      "runs": [
+        -0.55,
+        -0.71,
+        -0.73,
+        -0.63,
+        -0.73
+      ],
+      "mean": -0.67,
+      "std": 0.0704,
+      "ci95_runs": [
+        -0.726,
+        -0.602
+      ]
+    },
+    "d_succ_sc_minus_blind_steer": {
+      "runs": [
+        0.13,
+        -0.05,
+        -0.04,
+        0.01,
+        -0.1
+      ],
+      "mean": -0.01,
+      "std": 0.0782,
+      "ci95_runs": [
+        -0.068,
+        0.062
+      ]
+    },
+    "d_fti_sc_minus_baseline": {
+      "runs": [
+        -36.3472,
+        0.4423,
+        -22.8307,
+        -36.6498,
+        -20.4897
+      ],
+      "mean": -23.175,
+      "std": 13.566,
+      "ci95_runs": [
+        -33.7649,
+        -11.1625
+      ]
+    },
+    "d_peak_sc_minus_baseline": {
+      "runs": [
+        -2.2087,
+        -1.588,
+        -4.0119,
+        -3.0598,
+        -2.1686
+      ],
+      "mean": -2.6074,
+      "std": 0.8447,
+      "ci95_runs": [
+        -3.4406,
+        -1.9444
+      ]
+    },
+    "d_fti_sc_minus_blind_steer": {
+      "runs": [
+        -39.4741,
+        -60.6372,
+        -61.0554,
+        -67.1949,
+        -64.341
+      ],
+      "mean": -58.5405,
+      "std": 9.8264,
+      "ci95_runs": [
+        -64.8276,
+        -48.6801
+      ]
+    },
+    "d_peak_sc_minus_blind_steer": {
+      "runs": [
+        -1.3614,
+        -1.7826,
+        -4.516,
+        -2.4841,
+        -2.4838
+      ],
+      "mean": -2.5256,
+      "std": 1.0838,
+      "ci95_runs": [
+        -3.563,
+        -1.7543
+      ]
+    }
+  }
+}

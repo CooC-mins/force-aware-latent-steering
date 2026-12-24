@@ -1,0 +1,240 @@
+{
+  "n_episodes": 202,
+  "sanity_replay_eq_runtime": true,
+  "z": {
+    "n_succ": 150,
+    "n_fail": 52,
+    "FPR": {
+      "k": 27,
+      "p": 0.18,
+      "ci": [
+        0.1268,
+        0.2492
+      ]
+    },
+    "Recall": {
+      "k": 52,
+      "p": 1.0,
+      "ci": [
+        0.9312,
+        1.0
+      ]
+    },
+    "fpr_tiers": {
+      "A_early": 26,
+      "B_timeout_contact": 1
+    },
+    "latch_gap_median": 11.0
+  },
+  "disp": {
+    "n_succ": 150,
+    "n_fail": 52,
+    "FPR": {
+      "k": 11,
+      "p": 0.0733,
+      "ci": [
+        0.0414,
+        0.1265
+      ]
+    },
+    "Recall": {
+      "k": 52,
+      "p": 1.0,
+      "ci": [
+        0.9312,
+        1.0
+      ]
+    },
+    "fpr_tiers": {
+      "A_early": 8,
+      "B_timeout_contact": 3
+    },
+    "latch_gap_median": 18.0
+  },
+  "gate_FPR_le_10pct": {
+    "z": false,
+    "disp": true
+  },
+  "dz_grid": [
+    {
+      "dz_stall_max": 0.0003,
+      "f_contact_min": 8.0,
+      "FPR": 0.14,
+      "FPR_ci": [
+        0.0934,
+        0.2046
+      ],
+      "Recall": 1.0,
+      "latch_chunk_median": 42.5,
+      "fpr_tiers": {
+        "A_early": 20,
+        "B_timeout_contact": 1
+      }
+    },
+    {
+      "dz_stall_max": 0.0003,
+      "f_contact_min": 10.0,
+      "FPR": 0.1333,
+      "FPR_ci": [
+        0.088,
+        0.197
+      ],
+      "Recall": 1.0,
+      "latch_chunk_median": 51.5,
+      "fpr_tiers": {
+        "A_early": 18,
+        "B_timeout_contact": 2
+      }
+    },
+    {
+      "dz_stall_max": 0.0005,
+      "f_contact_min": 8.0,
+      "FPR": 0.14,
+      "FPR_ci": [
+        0.0934,
+        0.2046
+      ],
+      "Recall": 1.0,
+      "latch_chunk_median": 42.5,
+      "fpr_tiers": {
+        "A_early": 20,
+        "B_timeout_contact": 1
+      }
+    },
+    {
+      "dz_stall_max": 0.0005,
+      "f_contact_min": 10.0,
+      "FPR": 0.1333,
+      "FPR_ci": [
+        0.088,
+        0.197
+      ],
+      "Recall": 1.0,
+      "latch_chunk_median": 45.5,
+      "fpr_tiers": {
+        "A_early": 18,
+        "B_timeout_contact": 2
+      }
+    },
+    {
+      "dz_stall_max": 0.0008,
+      "f_contact_min": 8.0,
+      "FPR": 0.1467,
+      "FPR_ci": [
+        0.0989,
+        0.2121
+      ],
+      "Recall": 1.0,
+      "latch_chunk_median": 42.5,
+      "fpr_tiers": {
+        "A_early": 21,
+        "B_timeout_contact": 1
+      }
+    },
+    {
+      "dz_stall_max": 0.0008,
+      "f_contact_min": 10.0,
+      "FPR": 0.14,
+      "FPR_ci": [
+        0.0934,
+        0.2046
+      ],
+      "Recall": 1.0,
+      "latch_chunk_median": 44.5,
+      "fpr_tiers": {
+        "A_early": 19,
+        "B_timeout_contact": 2
+      }
+    },
+    {
+      "dz_stall_max": 0.001,
+      "f_contact_min": 8.0,
+      "FPR": 0.1533,
+      "FPR_ci": [
+        0.1044,
+        0.2196
+      ],
+      "Recall": 1.0,
+      "latch_chunk_median": 40.5,
+      "fpr_tiers": {
+        "A_early": 22,
+        "B_timeout_contact": 1
+      }
+    },
+    {
+      "dz_stall_max": 0.001,
+      "f_contact_min": 10.0,
+      "FPR": 0.14,
+      "FPR_ci": [
+        0.0934,
+        0.2046
+      ],
+      "Recall": 1.0,
+      "latch_chunk_median": 42.5,
+      "fpr_tiers": {
+        "A_early": 19,
+        "B_timeout_contact": 2
+      }
+    },
+    {
+      "dz_stall_max": 0.0015,
+      "f_contact_min": 8.0,
+      "FPR": 0.18,
+      "FPR_ci": [
+        0.1268,
+        0.2492
+      ],
+      "Recall": 1.0,
+      "latch_chunk_median": 38.5,
+      "fpr_tiers": {
+        "A_early": 26,
+        "B_timeout_contact": 1
+      }
+    },
+    {
+      "dz_stall_max": 0.0015,
+      "f_contact_min": 10.0,
+      "FPR": 0.16,
+      "FPR_ci": [
+        0.1099,
+        0.227
+      ],
+      "Recall": 1.0,
+      "latch_chunk_median": 42.5,
+      "fpr_tiers": {
+        "A_early": 22,
+        "B_timeout_contact": 2
+      }
+    },
+    {
+      "dz_stall_max": 0.002,
+      "f_contact_min": 8.0,
+      "FPR": 0.1933,
+      "FPR_ci": [
+        0.1381,
+        0.2639
+      ],
+      "Recall": 1.0,
+      "latch_chunk_median": 38.5,
+      "fpr_tiers": {
+        "A_early": 28,
+        "B_timeout_contact": 1
+      }
+    },
+    {
+      "dz_stall_max": 0.002,
+      "f_contact_min": 10.0,
+      "FPR": 0.1733,
+      "FPR_ci": [
+        0.1211,
+        0.2419
+      ],
+      "Recall": 1.0,
+      "latch_chunk_median": 42.0,
+      "fpr_tiers": {
+        "A_early": 24,
+        "B_timeout_contact": 2
+      }
+    }
+  ]
+}

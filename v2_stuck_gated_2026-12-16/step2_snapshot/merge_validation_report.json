@@ -1,0 +1,30 @@
+{
+  "n_total": 260,
+  "lane_counts": {
+    "0": 65,
+    "1": 65,
+    "2": 65,
+    "3": 65
+  },
+  "seed_range": [
+    760002,
+    760687
+  ],
+  "n_unique_seeds": 260,
+  "n_unique_sha256": 260,
+  "latch_tier_hist": {
+    "A_early": 191,
+    "C_catchall": 44,
+    "B_timeout_contact": 25
+  },
+  "policy_seed_hist": {
+    "2": 67,
+    "5": 39,
+    "3": 65,
+    "4": 49,
+    "1": 40
+  },
+  "errors": [],
+  "warns": [],
+  "verdict": "PASS"
+}

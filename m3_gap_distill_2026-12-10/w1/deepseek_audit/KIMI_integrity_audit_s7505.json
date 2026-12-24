@@ -1,0 +1,67 @@
+{
+  "created": "2026-12-12 (post-run supplemental)",
+  "auditor": "Kimi Code (read-only)",
+  "scope": "s7505 六臂补充审计",
+  "A_jsonl": {
+    "7505": {
+      "baseline": {
+        "ok": true,
+        "lines": 100,
+        "unique_seeds": 100
+      },
+      "stop21": {
+        "ok": true,
+        "lines": 100,
+        "unique_seeds": 100
+      },
+      "damp21": {
+        "ok": true,
+        "lines": 100,
+        "unique_seeds": 100
+      },
+      "adm15": {
+        "ok": true,
+        "lines": 100,
+        "unique_seeds": 100
+      },
+      "blind_steer": {
+        "ok": true,
+        "lines": 100,
+        "unique_seeds": 100,
+        "ckpt_sha256_set": [
+          "1aea4984ed6502eb349532093b21097fadaa4d2002ba1b718b4b449504773056"
+        ]
+      },
+      "steer_comply": {
+        "ok": true,
+        "lines": 100,
+        "unique_seeds": 100,
+        "ckpt_sha256_set": [
+          "f0c2f016407f01ae48d9c490d1e0d1b4bcd88184caad4126a40b904e8607680f"
+        ]
+      },
+      "_six_arm_alignment": true
+    }
+  },
+  "B_provenance": {
+    "7505": {
+      "steer_comply": {
+        "record_sha256": [
+          "f0c2f016407f01ae48d9c490d1e0d1b4bcd88184caad4126a40b904e8607680f"
+        ],
+        "record_unique": true,
+        "disk_sha256": "f0c2f016407f01ae48d9c490d1e0d1b4bcd88184caad4126a40b904e8607680f",
+        "match": true
+      },
+      "blind_steer": {
+        "record_sha256": [
+          "1aea4984ed6502eb349532093b21097fadaa4d2002ba1b718b4b449504773056"
+        ],
+        "record_unique": true,
+        "disk_sha256": "1aea4984ed6502eb349532093b21097fadaa4d2002ba1b718b4b449504773056",
+        "match": true
+      }
+    }
+  },
+  "all_ok": true
+}
