@@ -1,0 +1,200 @@
+[PIPELINE] step 1/4 start collect 2026-12-24 20:03:08
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /data/miniconda/envs/dsrl/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+collect start: target n=500 already done=0
+Created environment with name NutAssemblySquare
+Action size is 7
+[collect 1/500] seed=760000 success chunks=27 elapsed_total=3s
+[collect 10/500] seed=760009 fail chunks=100 elapsed_total=55s
+[collect 20/500] seed=760019 fail chunks=100 elapsed_total=101s
+[collect 30/500] seed=760029 success chunks=26 elapsed_total=157s
+[collect 40/500] seed=760039 fail chunks=100 elapsed_total=233s
+[collect 50/500] seed=760049 success chunks=28 elapsed_total=290s
+[collect 60/500] seed=760059 success chunks=30 elapsed_total=339s
+[collect 70/500] seed=760069 success chunks=35 elapsed_total=389s
+[collect 80/500] seed=760079 success chunks=31 elapsed_total=443s
+[collect 90/500] seed=760089 success chunks=28 elapsed_total=534s
+[collect 100/500] seed=760099 fail chunks=100 elapsed_total=599s
+[collect 110/500] seed=760109 success chunks=43 elapsed_total=647s
+[collect 120/500] seed=760119 success chunks=67 elapsed_total=728s
+[collect 130/500] seed=760129 success chunks=33 elapsed_total=761s
+[collect 140/500] seed=760139 success chunks=49 elapsed_total=797s
+[collect 150/500] seed=760149 success chunks=24 elapsed_total=831s
+[collect 160/500] seed=760159 fail chunks=100 elapsed_total=872s
+[collect 170/500] seed=760169 success chunks=24 elapsed_total=919s
+[collect 180/500] seed=760179 success chunks=46 elapsed_total=969s
+[collect 190/500] seed=760189 success chunks=39 elapsed_total=1017s
+[collect 200/500] seed=760199 fail chunks=100 elapsed_total=1067s
+[collect 210/500] seed=760209 success chunks=32 elapsed_total=1129s
+[collect 220/500] seed=760219 success chunks=25 elapsed_total=1196s
+[collect 230/500] seed=760229 success chunks=30 elapsed_total=1240s
+[collect 240/500] seed=760239 fail chunks=100 elapsed_total=1303s
+[collect 250/500] seed=760249 fail chunks=100 elapsed_total=1382s
+[collect 260/500] seed=760259 fail chunks=100 elapsed_total=1427s
+[collect 270/500] seed=760269 success chunks=30 elapsed_total=1462s
+[collect 280/500] seed=760279 success chunks=35 elapsed_total=1544s
+[collect 290/500] seed=760289 success chunks=34 elapsed_total=1583s
+[collect 300/500] seed=760299 success chunks=41 elapsed_total=1657s
+[collect 310/500] seed=760309 success chunks=26 elapsed_total=1715s
+[collect 320/500] seed=760319 success chunks=34 elapsed_total=1762s
+[collect 330/500] seed=760329 success chunks=27 elapsed_total=1796s
+[collect 340/500] seed=760339 success chunks=57 elapsed_total=1879s
+[collect 350/500] seed=760349 success chunks=28 elapsed_total=1932s
+[collect 360/500] seed=760359 success chunks=35 elapsed_total=1987s
+[collect 370/500] seed=760369 success chunks=23 elapsed_total=2021s
+[collect 380/500] seed=760379 success chunks=23 elapsed_total=2101s
+[collect 390/500] seed=760389 success chunks=26 elapsed_total=2133s
+[collect 400/500] seed=760399 fail chunks=100 elapsed_total=2193s
+[collect 410/500] seed=760409 success chunks=23 elapsed_total=2249s
+[collect 420/500] seed=760419 success chunks=32 elapsed_total=2307s
+[collect 430/500] seed=760429 fail chunks=100 elapsed_total=2391s
+[collect 440/500] seed=760439 success chunks=27 elapsed_total=2447s
+[collect 450/500] seed=760449 success chunks=30 elapsed_total=2513s
+[collect 460/500] seed=760459 success chunks=37 elapsed_total=2565s
+[collect 470/500] seed=760469 success chunks=25 elapsed_total=2604s
+[collect 480/500] seed=760479 success chunks=30 elapsed_total=2665s
+[collect 490/500] seed=760489 fail chunks=100 elapsed_total=2721s
+[collect 500/500] seed=760499 fail chunks=100 elapsed_total=2784s
+COLLECT_DONE
+[PIPELINE] step 1 done 2026-12-24 20:49:55
+[PIPELINE] step 2/4 start train_gate_clf (CPU only, training data only) 2026-12-24 20:49:55
+{
+  "K": 20,
+  "reg": 0.01,
+  "tau": 0.7,
+  "selection_tier": "tier1_easy_ge_0.95",
+  "n_train_population": 500,
+  "base_success_rate_train": 0.734,
+  "gate_clf_sha256_16": "01adb296e47f5134"
+}
+OOF selected metrics: {"K": 20, "reg": 0.01, "tau": 0.7, "easy_ret_est": 0.985, "hard_rec_est": 0.1241, "proxy": 0.756, "n_flag": 77, "n_easy_flag_after_k": 11, "n_hard_flag": 66, "fpr_easy_after_k": 0.03}
+TRAIN_CLF_DONE
+[PIPELINE] step 2 done 2026-12-24 20:49:59
+[PIPELINE] step 3/4 start frozen dev eval 79500-79599 n=100 2026-12-24 20:49:59
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /data/miniconda/envs/dsrl/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Created environment with name NutAssemblySquare
+Action size is 7
+[gate_search 79500] success p_fail=0.044793 flagged=False chunks=25 w_inj=0 (2.7s)
+[gate_search 79501] success p_fail=0.139799 flagged=False chunks=70 w_inj=0 (7.6s)
+[gate_search 79502] success p_fail=0.289844 flagged=False chunks=27 w_inj=0 (2.8s)
+[gate_search 79503] fail p_fail=0.886413 flagged=True chunks=100 w_inj=80 (11.9s)
+[gate_search 79504] success p_fail=0.375549 flagged=False chunks=37 w_inj=0 (4.2s)
+[gate_search 79505] fail p_fail=0.960369 flagged=True chunks=100 w_inj=80 (12.9s)
+[gate_search 79506] success p_fail=0.038 flagged=False chunks=30 w_inj=0 (3.2s)
+[gate_search 79507] success p_fail=0.031864 flagged=False chunks=31 w_inj=0 (3.3s)
+[gate_search 79508] success p_fail=0.034982 flagged=False chunks=35 w_inj=0 (3.6s)
+[gate_search 79509] success p_fail=0.092659 flagged=False chunks=24 w_inj=0 (2.4s)
+[gate_search 79510] success p_fail=0.064155 flagged=False chunks=30 w_inj=0 (3.2s)
+[gate_search 79511] fail p_fail=0.431685 flagged=False chunks=100 w_inj=0 (11.7s)
+[gate_search 79512] fail p_fail=0.955081 flagged=True chunks=100 w_inj=80 (11.3s)
+[gate_search 79513] success p_fail=0.018166 flagged=False chunks=29 w_inj=0 (3.1s)
+[gate_search 79514] fail p_fail=0.845049 flagged=True chunks=100 w_inj=80 (12.9s)
+[gate_search 79515] fail p_fail=0.76658 flagged=True chunks=100 w_inj=80 (12.0s)
+[gate_search 79516] success p_fail=0.006947 flagged=False chunks=27 w_inj=0 (2.8s)
+[gate_search 79517] success p_fail=0.019915 flagged=False chunks=29 w_inj=0 (3.1s)
+[gate_search 79518] fail p_fail=0.883318 flagged=True chunks=100 w_inj=80 (12.2s)
+[gate_search 79519] success p_fail=0.032649 flagged=False chunks=25 w_inj=0 (2.6s)
+[gate_search 79520] fail p_fail=0.126827 flagged=False chunks=100 w_inj=0 (11.0s)
+[gate_search 79521] success p_fail=0.022017 flagged=False chunks=27 w_inj=0 (2.8s)
+[gate_search 79522] success p_fail=0.040177 flagged=False chunks=29 w_inj=0 (2.9s)
+[gate_search 79523] success p_fail=0.042386 flagged=False chunks=34 w_inj=0 (3.7s)
+[gate_search 79524] success p_fail=0.052668 flagged=False chunks=25 w_inj=0 (2.7s)
+[gate_search 79525] success p_fail=0.220905 flagged=False chunks=35 w_inj=0 (3.9s)
+[gate_search 79526] fail p_fail=0.956255 flagged=True chunks=100 w_inj=80 (12.8s)
+[gate_search 79527] success p_fail=0.015981 flagged=False chunks=28 w_inj=0 (3.0s)
+[gate_search 79528] success p_fail=0.031627 flagged=False chunks=24 w_inj=0 (2.6s)
+[gate_search 79529] fail p_fail=0.962147 flagged=True chunks=100 w_inj=80 (12.2s)
+[gate_search 79530] success p_fail=0.133441 flagged=False chunks=27 w_inj=0 (2.8s)
+[gate_search 79531] success p_fail=0.674334 flagged=False chunks=55 w_inj=0 (6.0s)
+[gate_search 79532] fail p_fail=0.944804 flagged=True chunks=100 w_inj=80 (11.9s)
+[gate_search 79533] success p_fail=0.066838 flagged=False chunks=30 w_inj=0 (3.2s)
+[gate_search 79534] success p_fail=0.016461 flagged=False chunks=27 w_inj=0 (2.8s)
+[gate_search 79535] fail p_fail=0.060831 flagged=False chunks=100 w_inj=0 (11.6s)
+[gate_search 79536] fail p_fail=0.889506 flagged=True chunks=100 w_inj=80 (12.5s)
+[gate_search 79537] success p_fail=0.010717 flagged=False chunks=27 w_inj=0 (2.9s)
+[gate_search 79538] fail p_fail=0.663307 flagged=False chunks=100 w_inj=0 (11.7s)
+[gate_search 79539] success p_fail=0.507482 flagged=False chunks=40 w_inj=0 (4.3s)
+[gate_search 79540] success p_fail=0.164622 flagged=False chunks=25 w_inj=0 (2.6s)
+[gate_search 79541] fail p_fail=0.190597 flagged=False chunks=100 w_inj=0 (11.1s)
+[gate_search 79542] success p_fail=0.235542 flagged=False chunks=25 w_inj=0 (2.6s)
+[gate_search 79543] success p_fail=0.062911 flagged=False chunks=28 w_inj=0 (3.1s)
+[gate_search 79544] success p_fail=0.862217 flagged=True chunks=58 w_inj=38 (6.8s)
+[gate_search 79545] success p_fail=0.047769 flagged=False chunks=30 w_inj=0 (3.3s)
+[gate_search 79546] success p_fail=0.098091 flagged=False chunks=28 w_inj=0 (3.1s)
+[gate_search 79547] success p_fail=0.033416 flagged=False chunks=34 w_inj=0 (3.6s)
+[gate_search 79548] fail p_fail=0.072126 flagged=False chunks=100 w_inj=0 (11.6s)
+[gate_search 79549] success p_fail=0.036603 flagged=False chunks=25 w_inj=0 (2.6s)
+[gate_search 79550] success p_fail=0.011205 flagged=False chunks=29 w_inj=0 (3.1s)
+[gate_search 79551] fail p_fail=0.877816 flagged=True chunks=100 w_inj=80 (12.2s)
+[gate_search 79552] fail p_fail=0.879362 flagged=True chunks=100 w_inj=80 (12.4s)
+[gate_search 79553] success p_fail=0.047879 flagged=False chunks=36 w_inj=0 (4.0s)
+[gate_search 79554] success p_fail=0.653791 flagged=False chunks=37 w_inj=0 (4.0s)
+[gate_search 79555] success p_fail=0.038758 flagged=False chunks=37 w_inj=0 (3.9s)
+[gate_search 79556] success p_fail=0.188688 flagged=False chunks=38 w_inj=0 (3.8s)
+[gate_search 79557] success p_fail=0.012589 flagged=False chunks=27 w_inj=0 (2.7s)
+[gate_search 79558] success p_fail=0.044617 flagged=False chunks=31 w_inj=0 (3.1s)
+[gate_search 79559] success p_fail=0.209213 flagged=False chunks=36 w_inj=0 (3.7s)
+[gate_search 79560] success p_fail=0.509245 flagged=False chunks=46 w_inj=0 (4.7s)
+[gate_search 79561] success p_fail=0.083986 flagged=False chunks=34 w_inj=0 (3.6s)
+[gate_search 79562] success p_fail=0.431209 flagged=False chunks=22 w_inj=0 (2.2s)
+[gate_search 79563] fail p_fail=0.106756 flagged=False chunks=100 w_inj=0 (10.8s)
+[gate_search 79564] success p_fail=0.158551 flagged=False chunks=29 w_inj=0 (3.1s)
+[gate_search 79565] success p_fail=0.056539 flagged=False chunks=32 w_inj=0 (3.4s)
+[gate_search 79566] success p_fail=0.019401 flagged=False chunks=27 w_inj=0 (2.8s)
+[gate_search 79567] success p_fail=0.023947 flagged=False chunks=26 w_inj=0 (2.7s)
+[gate_search 79568] success p_fail=0.462321 flagged=False chunks=45 w_inj=0 (4.8s)
+[gate_search 79569] fail p_fail=0.074003 flagged=False chunks=100 w_inj=0 (10.7s)
+[gate_search 79570] success p_fail=0.108756 flagged=False chunks=32 w_inj=0 (3.4s)
+[gate_search 79571] fail p_fail=0.932071 flagged=True chunks=100 w_inj=80 (11.7s)
+[gate_search 79572] success p_fail=0.022719 flagged=False chunks=27 w_inj=0 (2.8s)
+[gate_search 79573] success p_fail=0.126517 flagged=False chunks=33 w_inj=0 (3.5s)
+[gate_search 79574] success p_fail=0.119872 flagged=False chunks=33 w_inj=0 (3.5s)
+[gate_search 79575] success p_fail=0.024718 flagged=False chunks=26 w_inj=0 (2.7s)
+[gate_search 79576] success p_fail=0.113471 flagged=False chunks=27 w_inj=0 (2.8s)
+[gate_search 79577] success p_fail=0.036887 flagged=False chunks=26 w_inj=0 (2.7s)
+[gate_search 79578] success p_fail=0.549618 flagged=False chunks=35 w_inj=0 (3.7s)
+[gate_search 79579] success p_fail=0.027377 flagged=False chunks=25 w_inj=0 (2.6s)
+[gate_search 79580] success p_fail=0.044498 flagged=False chunks=32 w_inj=0 (3.3s)
+[gate_search 79581] fail p_fail=0.810365 flagged=True chunks=100 w_inj=80 (12.1s)
+[gate_search 79582] success p_fail=0.029559 flagged=False chunks=32 w_inj=0 (3.4s)
+[gate_search 79583] fail p_fail=0.632456 flagged=False chunks=100 w_inj=0 (11.2s)
+[gate_search 79584] success p_fail=0.029297 flagged=False chunks=29 w_inj=0 (3.1s)
+[gate_search 79585] success p_fail=0.163196 flagged=False chunks=32 w_inj=0 (3.4s)
+[gate_search 79586] success p_fail=0.026029 flagged=False chunks=30 w_inj=0 (3.2s)
+[gate_search 79587] fail p_fail=0.989695 flagged=True chunks=100 w_inj=80 (12.0s)
+[gate_search 79588] success p_fail=0.136204 flagged=False chunks=32 w_inj=0 (3.3s)
+[gate_search 79589] success p_fail=0.097066 flagged=False chunks=29 w_inj=0 (3.1s)
+[gate_search 79590] success p_fail=0.025998 flagged=False chunks=31 w_inj=0 (3.3s)
+[gate_search 79591] fail p_fail=0.936651 flagged=True chunks=100 w_inj=80 (12.6s)
+[gate_search 79592] success p_fail=0.028785 flagged=False chunks=27 w_inj=0 (2.9s)
+[gate_search 79593] success p_fail=0.011303 flagged=False chunks=27 w_inj=0 (2.9s)
+[gate_search 79594] fail p_fail=0.791743 flagged=True chunks=100 w_inj=80 (12.3s)
+[gate_search 79595] fail p_fail=0.775175 flagged=True chunks=100 w_inj=80 (12.1s)
+[gate_search 79596] success p_fail=0.017262 flagged=False chunks=29 w_inj=0 (3.0s)
+[gate_search 79597] success p_fail=0.259133 flagged=False chunks=25 w_inj=0 (2.5s)
+[gate_search 79598] success p_fail=0.044595 flagged=False chunks=22 w_inj=0 (2.2s)
+[gate_search 79599] success p_fail=0.054809 flagged=False chunks=26 w_inj=0 (2.6s)
+DEV_EVAL_DONE
+[PIPELINE] step 3 done 2026-12-24 20:59:44
+[PIPELINE] step 4/4 analyze 2026-12-24 20:59:44
+n_paired=100
+  baseline        : 73/100 = 0.730
+  adm15           : 72/100 = 0.720
+  rung1           : 69/100 = 0.690
+  spiral          : 65/100 = 0.650
+  gate_search_v1  : 73/100 = 0.730
+配对 Δ（gate_search − 对照）:
+  vs adm15   : +0.010 [-0.040, +0.060]
+  vs baseline: +0.000 [-0.030, +0.030]
+  vs rung1   : +0.040 [+0.000, +0.090]
+  vs spiral  : +0.080 [+0.030, +0.140]
+easy: gate=0.986 [np.float64(0.9264), np.float64(0.9976)] CI状态=PASS 点估计>=0.92=True
+hard: gate=0.037 (1/27) vs adm15=0.0741 rung1=0.037
+门预演: {"G1_succ": {"value": 0.73, "thresh": 0.77, "pass_point_est": false}, "G1_easy_point_ge_092": true, "G1_easy_ci_status": "PASS", "G2_hard_ge_025": {"value": 0.037, "pass_point_est": false}}
+G3 Δoe_fti: [-8.266, -16.3724, -1.3154] (要求CI上界<0)
+机制: {"n_flagged": 19, "easy_flagged_of_73": 1, "hard_flagged_of_27": 18, "hard_recall_flagged": 0.6667, "easy_fpr_flagged": 0.0137, "nonflagged_count": 81, "nonflagged_outcome_diff_vs_frozen_baseline": 0, "successes_on_flagged": 1, "p_fail_mean": 0.2802}
+ANALYZE_DONE
+[PIPELINE] ALL DONE 2026-12-24 20:59:44

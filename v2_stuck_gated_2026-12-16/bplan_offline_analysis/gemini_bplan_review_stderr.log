@@ -1,0 +1,4 @@
+Warning: 256-color support not detected. Using a terminal with at least 256-color support is recommended for a better visual experience.
+Ripgrep is not available. Falling back to GrepTool.
+Error executing tool read_file: File path '/data/coding/dsrl/v2_stuck_gated_2026-12-16/step3_rung1/step3_baseline.jsonl' is ignored by configured ignore patterns.
+Error executing tool read_file: File path '/data/coding/dsrl/v2_stuck_gated_2026-12-16/gate_search_v1/dev_gate_search_v1.jsonl' is ignored by configured ignore patterns.

@@ -1,0 +1,6 @@
+Warning: 256-color support not detected. Using a terminal with at least 256-color support is recommended for a better visual experience.
+Ripgrep is not available. Falling back to GrepTool.
+Error executing tool read_file: File not found.
+Error executing tool list_directory: Error: Failed to list directory.
+Error executing tool list_directory: Error: Failed to list directory.
+Error executing tool read_file: File path '/data/coding/dsrl/formal_reeval_96w_2026-12-02/formal_summary.md' is ignored by configured ignore patterns.

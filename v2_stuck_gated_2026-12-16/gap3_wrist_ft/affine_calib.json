@@ -1,0 +1,8 @@
+{
+  "a_mean": 0.4065045031390945,
+  "b_mean": -0.1872803315655989,
+  "a_max": 0.29804475898081123,
+  "b_max": 0.21356378158304223,
+  "n_chunk_pairs": 10000,
+  "formula": "exact_approx_a_times_wrist_plus_b_by_polyfit_deg1_on_preK20"
+}

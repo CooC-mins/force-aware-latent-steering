@@ -1,0 +1,60 @@
+{
+  "unlocked_5seeds": {
+    "n_common": 5,
+    "preK_exact_equal": 5,
+    "unflagged_count": 4,
+    "unflagged_full_exact_equal": 4,
+    "first_diff_seeds_and_chunk": [
+      [
+        760002,
+        20
+      ]
+    ],
+    "unflagged_max_abs_d_fti": 0.0
+  },
+  "unlocked_20seeds": {
+    "n_common": 20,
+    "preK_exact_equal": 20,
+    "unflagged_count": 17,
+    "unflagged_full_exact_equal": 17,
+    "first_diff_seeds_and_chunk": [
+      [
+        760002,
+        20
+      ],
+      [
+        760007,
+        20
+      ],
+      [
+        760016,
+        20
+      ]
+    ],
+    "unflagged_max_abs_d_fti": 0.0
+  },
+  "cublas_locked_20seeds": {
+    "n_common": 20,
+    "preK_exact_equal": 20,
+    "unflagged_count": 17,
+    "unflagged_full_exact_equal": 17,
+    "first_diff_seeds_and_chunk": [
+      [
+        760002,
+        20
+      ],
+      [
+        760007,
+        20
+      ],
+      [
+        760016,
+        20
+      ]
+    ],
+    "unflagged_max_abs_d_fti": 0.0
+  },
+  "mg_unlocked_vs_locked_p_fail_exact_match": 20,
+  "mg_unlocked_vs_locked_n": 20,
+  "script_sha16": "f803940234bed831"
+}

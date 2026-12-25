@@ -1,0 +1,7 @@
+{
+  "K": 20,
+  "reg": 0.01,
+  "study_clf_sha256_16": "01adb296e47f5134",
+  "feature_sha256_16": "904b17d1d4596a40",
+  "max_preK_replay_z_diff": 0.0
+}

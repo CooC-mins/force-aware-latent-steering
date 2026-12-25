@@ -1,0 +1,25 @@
+{
+  "created": "2026-12-25 00:35:00",
+  "script_sha256_16": "1da7b937c2a06e6b",
+  "fdm_core_sha256_16": "1810be94e77097e6",
+  "variants": {
+    "FDM_A": {
+      "rho": 0.8,
+      "k_stale": 6,
+      "force_guard": null
+    },
+    "FDM_B": {
+      "rho": 0.95,
+      "k_stale": 10,
+      "force_guard": null
+    },
+    "FDM_C": {
+      "rho": 0.8,
+      "k_stale": 4,
+      "force_guard": 30.0
+    }
+  },
+  "K": 20,
+  "max_branch_chunks": 80,
+  "training_segment_only": "760000-760499"
+}

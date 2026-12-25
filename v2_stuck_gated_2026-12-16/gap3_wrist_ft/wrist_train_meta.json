@@ -1,0 +1,18 @@
+{
+  "created": "2026-12-25 20:07:43",
+  "created_ts": 1798200463.8549058,
+  "prereg_mtime_epoch": 1798195371.0649452,
+  "script_sha256_16": "2ca3fac24c5b23f0",
+  "sensor_params": {
+    "f_noise_std": 0.5,
+    "t_noise_std": 0.03,
+    "bias_f_std": 0.8,
+    "bias_t_std": 0.03,
+    "delay_steps": 1,
+    "tare_settle_samples": 1
+  },
+  "offset_dx": 0.01,
+  "seed0": 760000,
+  "n": 500,
+  "cublas_workspace_config": ":4096:8"
+}

@@ -1,0 +1,27 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /data/miniconda/envs/dsrl/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Created environment with name NutAssemblySquare
+Action size is 7
+[W3 eval 1/200] seed=761200 base=0 Exact-GS:f=0,s=0 R1c:f=0,s=0 R2:f=0,s=0 elapsed=54s
+[W3 eval 10/200] seed=761209 base=1 Exact-GS:f=1,s=0 R1c:f=1,s=0 R2:f=0,s=1 elapsed=335s
+[W3 eval 20/200] seed=761219 base=1 Exact-GS:f=0,s=1 R1c:f=0,s=1 R2:f=0,s=1 elapsed=527s
+[W3 eval 30/200] seed=761229 base=1 Exact-GS:f=0,s=1 R1c:f=0,s=1 R2:f=0,s=1 elapsed=702s
+[W3 eval 40/200] seed=761239 base=1 Exact-GS:f=0,s=1 R1c:f=0,s=1 R2:f=0,s=1 elapsed=898s
+[W3 eval 50/200] seed=761249 base=1 Exact-GS:f=0,s=1 R1c:f=0,s=1 R2:f=0,s=1 elapsed=1160s
+[W3 eval 60/200] seed=761259 base=0 Exact-GS:f=0,s=0 R1c:f=0,s=0 R2:f=0,s=0 elapsed=1436s
+[W3 eval 70/200] seed=761269 base=1 Exact-GS:f=0,s=1 R1c:f=0,s=1 R2:f=0,s=1 elapsed=1677s
+[W3 eval 80/200] seed=761279 base=1 Exact-GS:f=0,s=1 R1c:f=0,s=1 R2:f=0,s=1 elapsed=1951s
+[W3 eval 90/200] seed=761289 base=1 Exact-GS:f=0,s=1 R1c:f=0,s=1 R2:f=0,s=1 elapsed=2197s
+[W3 eval 100/200] seed=761299 base=1 Exact-GS:f=0,s=1 R1c:f=0,s=1 R2:f=0,s=1 elapsed=2409s
+[W3 eval 110/200] seed=761309 base=1 Exact-GS:f=0,s=1 R1c:f=0,s=1 R2:f=0,s=1 elapsed=2669s
+[W3 eval 120/200] seed=761319 base=1 Exact-GS:f=0,s=1 R1c:f=1,s=0 R2:f=1,s=0 elapsed=2951s
+[W3 eval 130/200] seed=761329 base=1 Exact-GS:f=0,s=1 R1c:f=0,s=1 R2:f=0,s=1 elapsed=3222s
+[W3 eval 140/200] seed=761339 base=0 Exact-GS:f=1,s=0 R1c:f=1,s=0 R2:f=1,s=0 elapsed=3583s
+[W3 eval 150/200] seed=761349 base=0 Exact-GS:f=1,s=0 R1c:f=1,s=0 R2:f=0,s=0 elapsed=3914s
+[W3 eval 160/200] seed=761359 base=1 Exact-GS:f=0,s=1 R1c:f=0,s=1 R2:f=0,s=1 elapsed=4173s
+[W3 eval 170/200] seed=761369 base=1 Exact-GS:f=0,s=1 R1c:f=0,s=1 R2:f=0,s=1 elapsed=4413s
+[W3 eval 180/200] seed=761379 base=0 Exact-GS:f=1,s=0 R1c:f=0,s=0 R2:f=0,s=0 elapsed=4714s
+[W3 eval 190/200] seed=761389 base=0 Exact-GS:f=0,s=0 R1c:f=0,s=0 R2:f=0,s=0 elapsed=4977s
+[W3 eval 200/200] seed=761399 base=0 Exact-GS:f=0,s=0 R1c:f=0,s=0 R2:f=0,s=0 elapsed=5264s
+W3_EVAL_RUN_DONE

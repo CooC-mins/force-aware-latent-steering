@@ -1,0 +1,163 @@
+{
+  "n_paired": 100,
+  "B": 10000,
+  "boot_seed": 20261223,
+  "arms": {
+    "baseline": {
+      "succ": 73,
+      "rate": 0.73
+    },
+    "adm15": {
+      "succ": 72,
+      "rate": 0.72
+    },
+    "rung1": {
+      "succ": 69,
+      "rate": 0.69
+    },
+    "spiral": {
+      "succ": 65,
+      "rate": 0.65
+    },
+    "rung2": {
+      "succ": 69,
+      "rate": 0.69
+    }
+  },
+  "rung2_minus": {
+    "adm15": {
+      "d": -0.03,
+      "ci": [
+        -0.07,
+        0.0
+      ]
+    },
+    "baseline": {
+      "d": -0.04,
+      "ci": [
+        -0.09,
+        0.0
+      ]
+    },
+    "rung1": {
+      "d": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "spiral": {
+      "d": 0.04,
+      "ci": [
+        0.01,
+        0.08
+      ]
+    }
+  },
+  "easy_hard": {
+    "n_easy": 73,
+    "n_hard": 27
+  },
+  "easy_retention": {
+    "adm15": {
+      "rate": 0.9589,
+      "ci": [
+        0.886,
+        0.9859
+      ],
+      "gate_ci_lower_ge_092": "INDETERMINATE"
+    },
+    "rung1": {
+      "rate": 0.9315,
+      "ci": [
+        0.8495,
+        0.9704
+      ],
+      "gate_ci_lower_ge_092": "INDETERMINATE"
+    },
+    "spiral": {
+      "rate": 0.8904,
+      "ci": [
+        0.7984,
+        0.9434
+      ],
+      "gate_ci_lower_ge_092": "INDETERMINATE"
+    },
+    "rung2": {
+      "rate": 0.9315,
+      "ci": [
+        0.8495,
+        0.9704
+      ],
+      "gate_ci_lower_ge_092": "INDETERMINATE"
+    }
+  },
+  "hard_recovery": {
+    "baseline": 0.0,
+    "adm15": 0.0741,
+    "rung1": 0.037,
+    "spiral": 0.0,
+    "rung2": 0.037
+  },
+  "hard_delta_rung2_vs_adm15": {
+    "d": -0.037,
+    "ci": [
+      -0.1111,
+      0.0
+    ]
+  },
+  "gates_preview": {
+    "G1_succ": {
+      "value": 0.69,
+      "thresh": 0.77,
+      "pass_point_est": false
+    },
+    "G1_easy": "INDETERMINATE",
+    "G2_hard_ge_025": {
+      "value": 0.037,
+      "pass_point_est": false
+    }
+  },
+  "safety": {
+    "d_oe_fti_vs_baseline": {
+      "d": -3.1237,
+      "ci": [
+        -19.8404,
+        12.4786
+      ]
+    },
+    "d_oe_ms_peak_vs_baseline": "unavailable_step3_missing_field",
+    "baseline": {
+      "oe_fti_median": 5.135,
+      "oe_fti_p90": 123.9
+    },
+    "adm15": {
+      "oe_fti_median": 5.792,
+      "oe_fti_p90": 108.47
+    },
+    "rung1": {
+      "oe_fti_median": 5.947,
+      "oe_fti_p90": 99.594
+    },
+    "spiral": {
+      "oe_fti_median": 5.947,
+      "oe_fti_p90": 68.67
+    },
+    "rung2": {
+      "oe_fti_median": 5.981,
+      "oe_fti_p90": 111.11
+    }
+  },
+  "rung2_mech": {
+    "n_latched": 36,
+    "tiers": {
+      "B_timeout_contact": 20,
+      "C_catchall": 7,
+      "A_early": 9
+    },
+    "success_after_latch": 5,
+    "recovery_speed_chunks_median": 13.0,
+    "w_norm_mean_overall": 0.9994
+  },
+  "worst_quadrant_easy_latched_fail": 5
+}

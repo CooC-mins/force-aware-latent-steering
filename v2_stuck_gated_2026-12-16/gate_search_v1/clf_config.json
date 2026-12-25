@@ -1,0 +1,32 @@
+{
+  "created": "2026-12-24 20:49:59",
+  "K": 20,
+  "reg": 0.01,
+  "tau": 0.7,
+  "feature_dim": 82,
+  "p_keep_easy": 0.5,
+  "p_rec_hard": 0.25,
+  "adam_steps": 600,
+  "adam_lr": 0.05,
+  "selection_tier": "tier1_easy_ge_0.95",
+  "selected_oof": {
+    "K": 20,
+    "reg": 0.01,
+    "tau": 0.7,
+    "easy_ret_est": 0.985,
+    "hard_rec_est": 0.1241,
+    "proxy": 0.756,
+    "n_flag": 77,
+    "n_easy_flag_after_k": 11,
+    "n_hard_flag": 66,
+    "fpr_easy_after_k": 0.03
+  },
+  "n_train_episodes": 500,
+  "n_train_population": 500,
+  "base_success_rate_train": 0.734,
+  "gate_clf_sha256_16": "01adb296e47f5134",
+  "gate_features_sha256_16": "904b17d1d4596a40",
+  "train_clf_sha256_16": "35a878737f69322b",
+  "sealed_segment": "81000-81199 UNTOUCHED",
+  "dev_evaluation_status": "NOT RUN YET (classifier frozen on training data only)"
+}

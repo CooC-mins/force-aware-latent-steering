@@ -1,0 +1,137 @@
+{
+  "updated": "2026-12-25 23:10:54",
+  "seed_blocks": [
+    {
+      "name": "formal_reeval_0mm",
+      "range": "50000-50199",
+      "status": "used_frozen",
+      "note": "12-02 正式重评（0mm 无偏移），eval_seeds.json"
+    },
+    {
+      "name": "early_W1_M2",
+      "range": "80100-80599 / 80600-80699",
+      "status": "used_frozen",
+      "note": "M3 W1 五 run / W2b 与 M2 pilot 相关"
+    },
+    {
+      "name": "v2_dev",
+      "range": "79500-79599",
+      "status": "used_dev_no_new_default",
+      "note": "v2 开发验证段，已多次暴露，禁止后续实验默认再进"
+    },
+    {
+      "name": "v2_sealed",
+      "range": "81000-81199",
+      "status": "SEALED_FORBIDDEN",
+      "note": "封箱专用，全库 0 个 ep_seed 命中（本次脚本扫描复核）"
+    },
+    {
+      "name": "v2_train_snapshots",
+      "range": "760000-760999",
+      "status": "used_train",
+      "note": "卡阻快照采集与训练段；GateSearch 训练用 760000-760499；冒烟惯例 760900-760902"
+    },
+    {
+      "name": "gap2_off_p5",
+      "range": "761000-761199",
+      "status": "used_confirmed_prereg_exp1_pass",
+      "note": "Exp① +5mm 已完成并 IUT 主门 PASS（18:28）"
+    },
+    {
+      "name": "gap3_wrist_eval",
+      "range": "761200-761399",
+      "status": "used_confirmed_prereg_wrist_both_pass",
+      "note": "Gap 3 腕力消融已完成（22:32），both_R1c_and_R2_pass，PREREG mtime 全程未变，未标记 I=0 违例 0"
+    },
+    {
+      "name": "gap2_off_p15",
+      "range": "761400-761599",
+      "status": "used_confirmed_prereg_exp1_pass",
+      "note": "Exp① +15mm 已完成并 IUT 主门 PASS（18:28）"
+    },
+    {
+      "name": "cbf_cbfcompare",
+      "range": "761600-761849",
+      "status": "used_prereg_cbf_done_mixed",
+      "note": "CBF 三系统对照已完成（20:06），PREREG mtime 全程未变，落入预注册混合分支"
+    }
+  ],
+  "dev_exposure_log": {
+    "segment": "79500-79599",
+    "n_dev_sim_result_files": 9,
+    "total_dev_episode_rows_in_files": 900,
+    "note": "每文件为同 100 个 ep_seed 的不同臂/配置仿真结果（共 9 臂级结果文件：Step3 四臂、Step4 CL-002 首训、fix1 det、fix1 sampled、fix2 fresh_from0、GateSearch v1）；此外还有基于这些冻结文件的多次纯离线重分析（不产生新仿真）。自 B 计划 Gap2/Gap3/CBF 起一律在扩展新段评测，不增加 dev 新仿真暴露。",
+    "files": [
+      {
+        "file": "v2_stuck_gated_2026-12-16/step3_rung1/step3_baseline.jsonl",
+        "dev_rows": 100,
+        "mtime": "2026-12-18 23:07:12",
+        "sha16": "774e8637e65ab462"
+      },
+      {
+        "file": "v2_stuck_gated_2026-12-16/step3_rung1/step3_rung1.jsonl",
+        "dev_rows": 100,
+        "mtime": "2026-12-18 23:08:23",
+        "sha16": "51fe73f68e6c9622"
+      },
+      {
+        "file": "v2_stuck_gated_2026-12-16/step3_rung1/step3_spiral.jsonl",
+        "dev_rows": 100,
+        "mtime": "2026-12-18 23:08:32",
+        "sha16": "c578e19548e4a889"
+      },
+      {
+        "file": "v2_stuck_gated_2026-12-16/step3_rung1/step3_adm15.jsonl",
+        "dev_rows": 100,
+        "mtime": "2026-12-18 23:08:40",
+        "sha16": "9ff0c19d15041613"
+      },
+      {
+        "file": "v2_stuck_gated_2026-12-16/step4_rung2/step4_rung2.jsonl",
+        "dev_rows": 100,
+        "mtime": "2026-12-24 04:41:36",
+        "sha16": "231df3c0cf087a01"
+      },
+      {
+        "file": "v2_stuck_gated_2026-12-16/step4_rung2_fix1/step4_rung2.jsonl",
+        "dev_rows": 100,
+        "mtime": "2026-12-24 19:25:21",
+        "sha16": "36e714ffbe065a68"
+      },
+      {
+        "file": "v2_stuck_gated_2026-12-16/step4_rung2_fix1/step4_rung2_sampled.jsonl",
+        "dev_rows": 100,
+        "mtime": "2026-12-24 19:38:01",
+        "sha16": "8afa0dface88744b"
+      },
+      {
+        "file": "v2_stuck_gated_2026-12-16/fix2_explore/fresh_from0.jsonl",
+        "dev_rows": 100,
+        "mtime": "2026-12-24 19:56:47",
+        "sha16": "6e19313ec8573583"
+      },
+      {
+        "file": "v2_stuck_gated_2026-12-16/gate_search_v1/dev_gate_search_v1.jsonl",
+        "dev_rows": 100,
+        "mtime": "2026-12-24 20:59:42",
+        "sha16": "68d6bc6f9b4bff09"
+      }
+    ]
+  },
+  "sealed_audit": {
+    "segment": "81000-81199",
+    "ep_seed_regex_hits_in_repo": 0,
+    "status": "UNTOUCHED (verified by full-tree ripgrep of \"ep_seed\": 810xx-811xx on 2026-12-25)"
+  },
+  "classifier_and_feature_sha256_16": {
+    "gate_search_v1/gate_clf.npz": "01adb296e47f5134",
+    "gate_search_v1/clf_config.json": "68c188fa03c2e1f7",
+    "gate_search_v1/gate_features.py": "904b17d1d4596a40",
+    "gate_search_v1/train_gate_clf.py": "35a878737f69322b",
+    "search_study_v1/study_clf.npz": "01adb296e47f5134"
+  },
+  "cbf_and_baseline_ckpt_audit": {
+    "all_10_sha256_match_manifest": true,
+    "file": "v2_stuck_gated_2026-12-16/bplan_offline_analysis/cbf_baseline_ckpt_hash_audit.json"
+  }
+}

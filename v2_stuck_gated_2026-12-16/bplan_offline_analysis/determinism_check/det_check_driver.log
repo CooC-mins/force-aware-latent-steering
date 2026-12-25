@@ -1,0 +1,29 @@
+=== [1/4] unlocked m3 (5 seeds) ===
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /data/miniconda/envs/dsrl/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Created environment with name NutAssemblySquare
+Action size is 7
+DONE unlocked_m3 lock={'env_CUBLAS_WORKSPACE_CONFIG': None, 'requested_lock': False}
+=== [2/4] unlocked mg (5 seeds) ===
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /data/miniconda/envs/dsrl/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Created environment with name NutAssemblySquare
+Action size is 7
+DONE unlocked_mg lock={'env_CUBLAS_WORKSPACE_CONFIG': None, 'requested_lock': False}
+=== [3/4] CUBLAS-locked m3 (20 seeds) ===
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /data/miniconda/envs/dsrl/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Created environment with name NutAssemblySquare
+Action size is 7
+DONE locked_m3 lock={'env_CUBLAS_WORKSPACE_CONFIG': ':4096:8', 'requested_lock': True, 'deterministic_algorithms': True}
+=== [4/4] CUBLAS-locked mg (20 seeds) ===
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /data/miniconda/envs/dsrl/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Created environment with name NutAssemblySquare
+Action size is 7
+DONE locked_mg lock={'env_CUBLAS_WORKSPACE_CONFIG': ':4096:8', 'requested_lock': True, 'deterministic_algorithms': True}
+driver_exit=0

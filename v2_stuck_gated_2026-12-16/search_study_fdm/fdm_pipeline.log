@@ -1,0 +1,61 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /data/miniconda/envs/dsrl/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Created environment with name NutAssemblySquare
+Action size is 7
+[fdm states 1/193] elapsed=3s max_pre_z_diff=0.00e+00
+[fdm states 2/193] elapsed=37s max_pre_z_diff=0.00e+00
+[fdm states 5/193] elapsed=97s max_pre_z_diff=0.00e+00
+[fdm states 10/193] elapsed=231s max_pre_z_diff=0.00e+00
+[fdm states 15/193] elapsed=343s max_pre_z_diff=0.00e+00
+[fdm states 20/193] elapsed=484s max_pre_z_diff=0.00e+00
+[fdm states 25/193] elapsed=598s max_pre_z_diff=0.00e+00
+[fdm states 30/193] elapsed=740s max_pre_z_diff=0.00e+00
+[fdm states 35/193] elapsed=858s max_pre_z_diff=0.00e+00
+[fdm states 40/193] elapsed=1020s max_pre_z_diff=0.00e+00
+[fdm states 45/193] elapsed=1182s max_pre_z_diff=0.00e+00
+[fdm states 50/193] elapsed=1336s max_pre_z_diff=0.00e+00
+[fdm states 55/193] elapsed=1458s max_pre_z_diff=0.00e+00
+[fdm states 60/193] elapsed=1542s max_pre_z_diff=0.00e+00
+[fdm states 65/193] elapsed=1654s max_pre_z_diff=0.00e+00
+[fdm states 70/193] elapsed=1781s max_pre_z_diff=0.00e+00
+[fdm states 75/193] elapsed=1888s max_pre_z_diff=0.00e+00
+[fdm states 80/193] elapsed=2009s max_pre_z_diff=0.00e+00
+[fdm states 85/193] elapsed=2173s max_pre_z_diff=0.00e+00
+[fdm states 90/193] elapsed=2299s max_pre_z_diff=0.00e+00
+[fdm states 95/193] elapsed=2467s max_pre_z_diff=0.00e+00
+[fdm states 100/193] elapsed=2616s max_pre_z_diff=0.00e+00
+[fdm states 105/193] elapsed=2774s max_pre_z_diff=0.00e+00
+[fdm states 110/193] elapsed=2905s max_pre_z_diff=0.00e+00
+[fdm states 115/193] elapsed=3058s max_pre_z_diff=0.00e+00
+[fdm states 120/193] elapsed=3212s max_pre_z_diff=0.00e+00
+[fdm states 125/193] elapsed=3322s max_pre_z_diff=0.00e+00
+[fdm states 130/193] elapsed=3459s max_pre_z_diff=0.00e+00
+[fdm states 135/193] elapsed=3600s max_pre_z_diff=0.00e+00
+[fdm states 140/193] elapsed=3707s max_pre_z_diff=0.00e+00
+[fdm states 145/193] elapsed=3880s max_pre_z_diff=0.00e+00
+[fdm states 150/193] elapsed=4003s max_pre_z_diff=0.00e+00
+[fdm states 155/193] elapsed=4141s max_pre_z_diff=0.00e+00
+[fdm states 160/193] elapsed=4279s max_pre_z_diff=0.00e+00
+[fdm states 165/193] elapsed=4450s max_pre_z_diff=0.00e+00
+[fdm states 170/193] elapsed=4610s max_pre_z_diff=0.00e+00
+[fdm states 175/193] elapsed=4760s max_pre_z_diff=0.00e+00
+[fdm states 180/193] elapsed=4887s max_pre_z_diff=0.00e+00
+[fdm states 185/193] elapsed=5047s max_pre_z_diff=0.00e+00
+[fdm states 190/193] elapsed=5207s max_pre_z_diff=0.00e+00
+FDM_RUN_DONE
+{
+  "primary_tau": 0.3,
+  "bonf_two_sided_ci_pct": [
+    0.833,
+    99.167
+  ],
+  "selected_for_stage2": null,
+  "passing_full": [],
+  "passing_if_ms_not_required": [],
+  "stop_loss_triggered": true
+}
+FDM_A {"tau": 0.3, "n_flag": 112, "n_flag_hard": 103, "n_flag_easy": 9, "marked_hard_conv": 0.1748, "marked_hard_ci": [0.1135, 0.2594], "hard_rec_e2e": 0.1353, "hard_e2e_succ": 18, "n_hard": 133, "easy_ret": 0.9167, "easy_wilson": [0.8193, 0.9639], "ipw_d_fti_pt_and_bonf_ci": [-18.523, -30.269, -9.448], "ipw_d_ms_pt_and_bonf_ci": [-0.201, -0.969, 0.498], "pass_full": false, "pass_without_ms_gate": false}
+FDM_B {"tau": 0.3, "n_flag": 112, "n_flag_hard": 103, "n_flag_easy": 9, "marked_hard_conv": 0.1165, "marked_hard_ci": [0.0679, 0.1927], "hard_rec_e2e": 0.0902, "hard_e2e_succ": 12, "n_hard": 133, "easy_ret": 0.9333, "easy_wilson": [0.8407, 0.9738], "ipw_d_fti_pt_and_bonf_ci": [-14.696, -27.931, -4.154], "ipw_d_ms_pt_and_bonf_ci": [-0.14, -0.852, 0.533], "pass_full": false, "pass_without_ms_gate": false}
+FDM_C {"tau": 0.3, "n_flag": 112, "n_flag_hard": 103, "n_flag_easy": 9, "marked_hard_conv": 0.1068, "marked_hard_ci": [0.0607, 0.1812], "hard_rec_e2e": 0.0827, "hard_e2e_succ": 11, "n_hard": 133, "easy_ret": 0.9667, "easy_wilson": [0.8864, 0.9908], "ipw_d_fti_pt_and_bonf_ci": [-17.787, -29.595, -8.788], "ipw_d_ms_pt_and_bonf_ci": [-0.127, -0.786, 0.494], "pass_full": false, "pass_without_ms_gate": false}
+FDM_ANALYZE_DONE

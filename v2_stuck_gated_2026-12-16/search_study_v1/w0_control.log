@@ -1,0 +1,15 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /data/miniconda/envs/dsrl/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Created environment with name NutAssemblySquare
+Action size is 7
+[w0 control 20/193] elapsed_total=188s
+[w0 control 40/193] elapsed_total=396s
+[w0 control 60/193] elapsed_total=620s
+[w0 control 80/193] elapsed_total=826s
+[w0 control 100/193] elapsed_total=1031s
+[w0 control 120/193] elapsed_total=1239s
+[w0 control 140/193] elapsed_total=1408s
+[w0 control 160/193] elapsed_total=1613s
+[w0 control 180/193] elapsed_total=1824s
+W0_CONTROL_DONE

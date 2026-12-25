@@ -1,0 +1,14 @@
+{
+  "created": "2026-12-24 21:26:31",
+  "script_sha256_16": "5dbc2a99869ef483",
+  "K": 20,
+  "reg": 0.01,
+  "hold_grid": [
+    1,
+    2,
+    4
+  ],
+  "n_easy_sample": 60,
+  "easy_sample_seed": 20261224,
+  "seed_segment": "760000-760499 training ONLY"
+}

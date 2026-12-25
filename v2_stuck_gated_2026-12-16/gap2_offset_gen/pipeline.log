@@ -1,0 +1,55 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /data/miniconda/envs/dsrl/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Created environment with name NutAssemblySquare
+Action size is 7
+[OFF_P5 1/200] ep_seed=761000 ps=1 base=success gs_flag=False gs=success preK_max_diff=0.00e+00 elapsed=7s
+[OFF_P5 10/200] ep_seed=761009 ps=5 base=success gs_flag=False gs=success preK_max_diff=0.00e+00 elapsed=134s
+[OFF_P5 20/200] ep_seed=761019 ps=5 base=fail gs_flag=True gs=fail preK_max_diff=0.00e+00 elapsed=271s
+[OFF_P5 30/200] ep_seed=761029 ps=5 base=success gs_flag=False gs=success preK_max_diff=0.00e+00 elapsed=396s
+[OFF_P5 40/200] ep_seed=761039 ps=5 base=success gs_flag=False gs=success preK_max_diff=0.00e+00 elapsed=506s
+[OFF_P5 50/200] ep_seed=761049 ps=5 base=fail gs_flag=False gs=fail preK_max_diff=0.00e+00 elapsed=644s
+[OFF_P5 60/200] ep_seed=761059 ps=5 base=success gs_flag=False gs=success preK_max_diff=0.00e+00 elapsed=753s
+[OFF_P5 70/200] ep_seed=761069 ps=5 base=success gs_flag=False gs=success preK_max_diff=0.00e+00 elapsed=894s
+[OFF_P5 80/200] ep_seed=761079 ps=5 base=success gs_flag=False gs=success preK_max_diff=0.00e+00 elapsed=965s
+[OFF_P5 90/200] ep_seed=761089 ps=5 base=fail gs_flag=True gs=fail preK_max_diff=0.00e+00 elapsed=1107s
+[OFF_P5 100/200] ep_seed=761099 ps=5 base=success gs_flag=False gs=success preK_max_diff=0.00e+00 elapsed=1216s
+[OFF_P5 110/200] ep_seed=761109 ps=5 base=success gs_flag=False gs=success preK_max_diff=0.00e+00 elapsed=1354s
+[OFF_P5 120/200] ep_seed=761119 ps=5 base=success gs_flag=False gs=success preK_max_diff=0.00e+00 elapsed=1474s
+[OFF_P5 130/200] ep_seed=761129 ps=5 base=success gs_flag=True gs=success preK_max_diff=0.00e+00 elapsed=1579s
+[OFF_P5 140/200] ep_seed=761139 ps=5 base=success gs_flag=False gs=success preK_max_diff=0.00e+00 elapsed=1683s
+[OFF_P5 150/200] ep_seed=761149 ps=5 base=success gs_flag=False gs=success preK_max_diff=0.00e+00 elapsed=1790s
+[OFF_P5 160/200] ep_seed=761159 ps=5 base=success gs_flag=False gs=success preK_max_diff=0.00e+00 elapsed=1855s
+[OFF_P5 170/200] ep_seed=761169 ps=5 base=fail gs_flag=True gs=fail preK_max_diff=0.00e+00 elapsed=1951s
+[OFF_P5 180/200] ep_seed=761179 ps=5 base=success gs_flag=False gs=success preK_max_diff=0.00e+00 elapsed=2050s
+[OFF_P5 190/200] ep_seed=761189 ps=5 base=success gs_flag=False gs=success preK_max_diff=0.00e+00 elapsed=2165s
+[OFF_P5 200/200] ep_seed=761199 ps=5 base=success gs_flag=False gs=success preK_max_diff=0.00e+00 elapsed=2271s
+[OFF_P15 1/200] ep_seed=761400 ps=1 base=success gs_flag=False gs=success preK_max_diff=0.00e+00 elapsed=2280s
+[OFF_P15 10/200] ep_seed=761409 ps=5 base=success gs_flag=False gs=success preK_max_diff=0.00e+00 elapsed=2340s
+[OFF_P15 20/200] ep_seed=761419 ps=5 base=success gs_flag=False gs=success preK_max_diff=0.00e+00 elapsed=2462s
+[OFF_P15 30/200] ep_seed=761429 ps=5 base=success gs_flag=False gs=success preK_max_diff=0.00e+00 elapsed=2559s
+[OFF_P15 40/200] ep_seed=761439 ps=5 base=fail gs_flag=False gs=fail preK_max_diff=0.00e+00 elapsed=2697s
+[OFF_P15 50/200] ep_seed=761449 ps=5 base=success gs_flag=False gs=success preK_max_diff=0.00e+00 elapsed=2852s
+[OFF_P15 60/200] ep_seed=761459 ps=5 base=success gs_flag=False gs=success preK_max_diff=0.00e+00 elapsed=3011s
+[OFF_P15 70/200] ep_seed=761469 ps=5 base=fail gs_flag=True gs=fail preK_max_diff=0.00e+00 elapsed=3188s
+[OFF_P15 80/200] ep_seed=761479 ps=5 base=success gs_flag=False gs=success preK_max_diff=0.00e+00 elapsed=3285s
+[OFF_P15 90/200] ep_seed=761489 ps=5 base=success gs_flag=False gs=success preK_max_diff=0.00e+00 elapsed=3446s
+[OFF_P15 100/200] ep_seed=761499 ps=5 base=success gs_flag=False gs=success preK_max_diff=0.00e+00 elapsed=3542s
+[OFF_P15 110/200] ep_seed=761509 ps=5 base=success gs_flag=False gs=success preK_max_diff=0.00e+00 elapsed=3635s
+[OFF_P15 120/200] ep_seed=761519 ps=5 base=fail gs_flag=False gs=fail preK_max_diff=0.00e+00 elapsed=3803s
+[OFF_P15 130/200] ep_seed=761529 ps=5 base=success gs_flag=False gs=success preK_max_diff=0.00e+00 elapsed=3921s
+[OFF_P15 140/200] ep_seed=761539 ps=5 base=fail gs_flag=True gs=fail preK_max_diff=0.00e+00 elapsed=4048s
+[OFF_P15 150/200] ep_seed=761549 ps=5 base=fail gs_flag=True gs=fail preK_max_diff=0.00e+00 elapsed=4193s
+[OFF_P15 160/200] ep_seed=761559 ps=5 base=fail gs_flag=False gs=fail preK_max_diff=0.00e+00 elapsed=4296s
+[OFF_P15 170/200] ep_seed=761569 ps=5 base=success gs_flag=False gs=success preK_max_diff=0.00e+00 elapsed=4410s
+[OFF_P15 180/200] ep_seed=761579 ps=5 base=success gs_flag=False gs=success preK_max_diff=0.00e+00 elapsed=4543s
+[OFF_P15 190/200] ep_seed=761589 ps=5 base=success gs_flag=False gs=success preK_max_diff=0.00e+00 elapsed=4659s
+[OFF_P15 200/200] ep_seed=761599 ps=5 base=fail gs_flag=True gs=fail preK_max_diff=0.00e+00 elapsed=4790s
+OFFSET_GEN_RUN_DONE
+{
+  "iut_pass_triage_safety": true,
+  "iut_secondary_pass_with_postK_ms": false
+}
+OFF_P5 easy_ret= 1.0 hard_rec_call= 0.5333 gates= True d_fti= [-7.9751, -15.3105, -1.6889] unflag_mismatch= 0
+OFF_P15 easy_ret= 0.964 hard_rec_call= 0.541 gates= True d_fti= [-10.5955, -21.6696, -1.4318] unflag_mismatch= 0
+OFFSET_GEN_ANALYZE_DONE

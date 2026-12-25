@@ -1,0 +1,9 @@
+{
+  "outcome": "both_R1c_and_R2_pass",
+  "pass_arms": {
+    "Exact-GS": true,
+    "R1c": true,
+    "R2": true
+  }
+}
+WRIST_ANALYZE_DONE

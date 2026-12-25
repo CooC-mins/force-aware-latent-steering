@@ -1,0 +1,9 @@
+{
+  "artifact": "v2_stuck_gated_2026-12-16/gap2_offset_gen/PREREG_OFFSET_GEN.md",
+  "original_freeze_mtime_utc8": "2026-12-25 17:08:03.957404792 +0800",
+  "formal_meta_created_field": "2026-12-25 17:08:12",
+  "formal_meta_mtime_utc8": "2026-12-25 17:08:12.876203586 +0800",
+  "verified_original_prereg_before_formal_data": true,
+  "editorial_mtime_refresh_disclosure": "原始冻结后（17:08:03.957）9 秒正式 meta 生成；随后主代理将 PREREG 正文首行手写时间 '17:12' 更正为精确 mtime '17:08:03'，该文本编辑刷新了 PREREG 文件系统 mtime（约 17:09）。参数、门、seed 段、代码 sha256 均零改动（verify_and_tabulate.py 每次复核四个脚本 sha256 仍在 PREREG 表中）。未对任何文件执行 touch 回改时间戳。",
+  "lesson_rule": "今后 PREREG 一旦冻结，正文一个字也不再改；任何文字或数值勘误一律另写独立 AMENDMENT 文件。"
+}

@@ -1,0 +1,148 @@
+{
+  "n_paired": 100,
+  "B": 10000,
+  "boot_seed": 20261223,
+  "arms": {
+    "baseline": {
+      "succ": 73,
+      "rate": 0.73
+    },
+    "adm15": {
+      "succ": 72,
+      "rate": 0.72
+    },
+    "rung1": {
+      "succ": 69,
+      "rate": 0.69
+    },
+    "spiral": {
+      "succ": 65,
+      "rate": 0.65
+    },
+    "gate_search_v1": {
+      "succ": 73,
+      "rate": 0.73
+    }
+  },
+  "gate_minus": {
+    "adm15": [
+      0.01,
+      -0.04,
+      0.06
+    ],
+    "baseline": [
+      0.0,
+      -0.03,
+      0.03
+    ],
+    "rung1": [
+      0.04,
+      0.0,
+      0.09
+    ],
+    "spiral": [
+      0.08,
+      0.03,
+      0.14
+    ]
+  },
+  "easy_retention": {
+    "adm15": {
+      "succ": 70,
+      "n": 73,
+      "rate": 0.9589,
+      "ci": [
+        0.886,
+        0.9859
+      ],
+      "point_ge_092": true,
+      "gate_ci_lower_ge_092": "INDETERMINATE"
+    },
+    "rung1": {
+      "succ": 68,
+      "n": 73,
+      "rate": 0.9315,
+      "ci": [
+        0.8495,
+        0.9704
+      ],
+      "point_ge_092": true,
+      "gate_ci_lower_ge_092": "INDETERMINATE"
+    },
+    "gate_search_v1": {
+      "succ": 72,
+      "n": 73,
+      "rate": 0.9863,
+      "ci": [
+        0.9264,
+        0.9976
+      ],
+      "point_ge_092": true,
+      "gate_ci_lower_ge_092": "PASS"
+    }
+  },
+  "hard_recovery": {
+    "baseline": 0.0,
+    "adm15": 0.0741,
+    "rung1": 0.037,
+    "spiral": 0.0,
+    "gate_search_v1": 0.037
+  },
+  "hard_succ_counts": {
+    "adm15": 2,
+    "rung1": 1,
+    "gate_search_v1": 1
+  },
+  "gates_preview": {
+    "G1_succ": {
+      "value": 0.73,
+      "thresh": 0.77,
+      "pass_point_est": false
+    },
+    "G1_easy_point_ge_092": true,
+    "G1_easy_ci_status": "PASS",
+    "G2_hard_ge_025": {
+      "value": 0.037,
+      "pass_point_est": false
+    }
+  },
+  "safety": {
+    "d_fti_gate_minus_baseline": [
+      -8.266,
+      -16.3724,
+      -1.3154
+    ],
+    "d_fti_gate_minus_adm15": [
+      -6.1719,
+      -20.9133,
+      11.2111
+    ],
+    "fti_median": {
+      "baseline": 5.135,
+      "adm15": 5.792,
+      "gate_search_v1": 5.481
+    },
+    "fti_p90": {
+      "baseline": 123.9,
+      "adm15": 108.47,
+      "gate_search_v1": 112.278
+    },
+    "d_ms_peak_gate_minus_baseline": "baseline_missing_step3",
+    "d_ms_peak_gate_minus_adm15": "adm15_missing_check",
+    "ms_peak_median": {
+      "baseline": null,
+      "gate_search_v1": 7.049
+    }
+  },
+  "mechanism": {
+    "n_flagged": 19,
+    "easy_flagged_of_73": 1,
+    "hard_flagged_of_27": 18,
+    "hard_recall_flagged": 0.6667,
+    "easy_fpr_flagged": 0.0137,
+    "nonflagged_count": 81,
+    "nonflagged_outcome_diff_vs_frozen_baseline": 0,
+    "successes_on_flagged": 1,
+    "p_fail_mean": 0.2802
+  }
+}

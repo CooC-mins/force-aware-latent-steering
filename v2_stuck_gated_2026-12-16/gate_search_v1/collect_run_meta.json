@@ -1,0 +1,9 @@
+{
+  "created": "2026-12-24 20:03:12",
+  "script": "/data/coding/dsrl/v2_stuck_gated_2026-12-16/gate_search_v1/collect_gate_data.py",
+  "script_sha256_16": "e8381b8a44e228ad",
+  "seed0": 760000,
+  "n": 500,
+  "protocol": "exact Step3 baseline (no flt), salt=v2_dev_eval_v1",
+  "feature_chunks_logged": 35
+}

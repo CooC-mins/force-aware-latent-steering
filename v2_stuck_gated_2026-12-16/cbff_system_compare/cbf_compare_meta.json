@@ -1,0 +1,30 @@
+{
+  "created": "2026-12-25 18:41:53",
+  "created_ts": 1798195313.5082355,
+  "prereg_mtime_epoch": 1798190798.0103152,
+  "cublas_workspace_config": ":4096:8",
+  "script_sha256_16": "a0575700dd0e9652",
+  "core_sha256_16": "4a52439a1dadbb34",
+  "analyze_sha256_16": "ff8a58be30885669",
+  "gate_clf_sha256_16": "01adb296e47f5134",
+  "K": 20,
+  "tau": 0.7,
+  "offset_dx": 0.01,
+  "seed0": 761600,
+  "n": 250,
+  "block": "CBF_P10_250",
+  "ckpt_sha256_full": {
+    "base_seed1": "1c069f9ce7213ffb08a8e01d75a434ed21b143d625e251cdd34127015ed727bc",
+    "cbf_seed1": "9b5e209afdbb98e9630fd502ee3ac963b5c7e88d87885170ed33673978169218",
+    "base_seed2": "ac1cc6f3a176453470c35deb3d8f38c67e51e608fc7e8769495aff6706146b29",
+    "cbf_seed2": "490e121940ec29b3a962eb04a5a4fb3e2b4cfe5291c2e5c8741bfa42d9491362",
+    "base_seed3": "1d0f1b580ea0ab9108dfd42bd4e5f0006cc781e4feb3dbcb00706134dde7ea9e",
+    "cbf_seed3": "2e861c1137ac261d8297ec47a8d8e4be36277c02df1f19599c6f4fd534ace1d9",
+    "base_seed4": "c3e2c8252357632e447ea94d34ed43b89c326244cad8c5332e5e33573fa9bded",
+    "cbf_seed4": "f3c764b61de2b6fe067dec363c40b1e3b8f5302420bd8f956910e736460a817a",
+    "base_seed5": "bd189bdce28e89529b7682f80b2491cfb3eb2e201fc3f9924540b4a4fb8e9424",
+    "cbf_seed5": "dff708e26a57a0c1dc08aeb04217e20892da7d5f3ee9388b8d2d43b618bc0c16"
+  },
+  "cbf_training_penalty": "cfrc_ext on 3 gripper bodies >400N -> -0.001*(F-400)^2 reward penalty (fixed_force_penalty)",
+  "sealed_segment": "81000-81199 UNTOUCHED"
+}

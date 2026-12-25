@@ -1,0 +1,23 @@
+{
+  "created": "2026-12-25 17:08:12",
+  "script_sha256_16": "f77b8f7db3aee59a",
+  "core_sha256_16": "ab0ce24b43c15566",
+  "gate_features_sha256_16": "904b17d1d4596a40",
+  "gate_clf_sha256_16": "01adb296e47f5134",
+  "K": 20,
+  "tau": 0.7,
+  "offset_blocks": {
+    "OFF_P5": {
+      "offset_dx": 0.005,
+      "seed0": 761000,
+      "n": 200
+    },
+    "OFF_P15": {
+      "offset_dx": 0.015,
+      "seed0": 761400,
+      "n": 200
+    }
+  },
+  "cublas_workspace_config": ":4096:8",
+  "sealed_segment": "81000-81199 UNTOUCHED"
+}

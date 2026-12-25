@@ -1,0 +1,159 @@
+{
+  "created": "2026-12-25 18:28:38",
+  "nature": "pre-registered B-plan safety triage + FTI reduction cross-offset generalization (NOT a G1/G2 recovery prototype gate)",
+  "primary_criterion": "IUT: both OFF_P5 and OFF_P15 satisfy easy_ret>=0.92 & paired d_fti Bonf97.5 CI upper<0 & paired d_rate Bonf97.5 CI upper<0",
+  "bonf_alpha": 0.05,
+  "m_offsets": 2,
+  "bonf_two_sided_ci_pct": [
+    1.25,
+    98.75
+  ],
+  "B": 10000,
+  "boot_seed": 20261223,
+  "iut_pass_triage_safety": true,
+  "iut_secondary_pass_with_postK_ms": false,
+  "blocks": {
+    "OFF_P5": {
+      "block": "OFF_P5",
+      "n": 200,
+      "n_easy_base": 155,
+      "n_hard_base": 45,
+      "base_succ_rate": 0.775,
+      "gs_succ_rate": 0.785,
+      "n_flagged": 28,
+      "n_flag_hard": 24,
+      "n_flag_easy": 4,
+      "hard_recall_flagged": 0.5333,
+      "easy_fpr_flagged": 0.0258,
+      "easy_ret": 1.0,
+      "easy_ret_bonf975_wilson": [
+        0.9686,
+        1.0
+      ],
+      "hard_rec_e2e_descriptive": 0.0444,
+      "hard_rec_gs_only_descriptive": 0.0833,
+      "deltas_ci_order": "[点估, Bonf97.5下界, Bonf97.5上界, 普通95下界, 普通95上界]",
+      "d_fti": [
+        -7.9751,
+        -15.3105,
+        -1.6889,
+        -14.3918,
+        -2.4399
+      ],
+      "d_rate": [
+        -0.38,
+        -0.7469,
+        -0.0636,
+        -0.7022,
+        -0.1023
+      ],
+      "d_common_postK_fti": [
+        -7.8682,
+        -15.2073,
+        -1.5811,
+        -14.329,
+        -2.3197
+      ],
+      "d_ms_total": [
+        0.0396,
+        -0.2551,
+        0.342,
+        -0.2159,
+        0.3033
+      ],
+      "d_ms_postK": [
+        0.0352,
+        -0.3317,
+        0.4161,
+        -0.2823,
+        0.3626
+      ],
+      "unflagged_count": 172,
+      "unflagged_bitwise_mismatch_count": 0,
+      "unflagged_max_abs_dfti": 0.0,
+      "max_preK_z_diff": 0.0,
+      "gates": {
+        "easy_ge_092": true,
+        "d_fti_ci_upper_lt0": true,
+        "d_rate_ci_upper_lt0": true,
+        "pass_triage_safety": true,
+        "secondary_d_ms_postK_ci_upper_lt0": false,
+        "secondary_pass_with_postK_ms": false,
+        "info_d_ms_total_ci_upper_lt0": false
+      }
+    },
+    "OFF_P15": {
+      "block": "OFF_P15",
+      "n": 200,
+      "n_easy_base": 139,
+      "n_hard_base": 61,
+      "base_succ_rate": 0.695,
+      "gs_succ_rate": 0.685,
+      "n_flagged": 39,
+      "n_flag_hard": 33,
+      "n_flag_easy": 6,
+      "hard_recall_flagged": 0.541,
+      "easy_fpr_flagged": 0.0432,
+      "easy_ret": 0.964,
+      "easy_ret_bonf975_wilson": [
+        0.9095,
+        0.9862
+      ],
+      "hard_rec_e2e_descriptive": 0.0492,
+      "hard_rec_gs_only_descriptive": 0.0909,
+      "deltas_ci_order": "[点估, Bonf97.5下界, Bonf97.5上界, 普通95下界, 普通95上界]",
+      "d_fti": [
+        -10.5955,
+        -21.6696,
+        -1.4318,
+        -20.2483,
+        -2.3496
+      ],
+      "d_rate": [
+        -0.5475,
+        -1.0734,
+        -0.1052,
+        -1.0079,
+        -0.1462
+      ],
+      "d_common_postK_fti": [
+        -9.9335,
+        -19.646,
+        -1.6514,
+        -18.3761,
+        -2.4669
+      ],
+      "d_ms_total": [
+        0.165,
+        -0.4669,
+        0.7282,
+        -0.3878,
+        0.6585
+      ],
+      "d_ms_postK": [
+        0.0042,
+        -0.754,
+        0.6357,
+        -0.652,
+        0.565
+      ],
+      "unflagged_count": 161,
+      "unflagged_bitwise_mismatch_count": 0,
+      "unflagged_max_abs_dfti": 0.0,
+      "max_preK_z_diff": 0.0,
+      "gates": {
+        "easy_ge_092": true,
+        "d_fti_ci_upper_lt0": true,
+        "d_rate_ci_upper_lt0": true,
+        "pass_triage_safety": true,
+        "secondary_d_ms_postK_ci_upper_lt0": false,
+        "secondary_pass_with_postK_ms": false,
+        "info_d_ms_total_ci_upper_lt0": false
+      }
+    }
+  },
+  "script_sha256_16": "6f3903859274714e",
+  "run_script_sha256_16": "f77b8f7db3aee59a",
+  "gate_clf_sha256_16": "01adb296e47f5134",
+  "sealed_segment": "81000-81199 UNTOUCHED"
+}

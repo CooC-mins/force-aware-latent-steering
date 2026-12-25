@@ -1,0 +1,141 @@
+{
+  "created": "2026-12-25 16:42:37",
+  "note": "post-hoc offline decomposition from frozen per-chunk f_mean (ACT*DT*f_mean); duration = n_chunks*ACT*DT",
+  "results": {
+    "gate_search_v1": {
+      "max_recon_err": 0.00114,
+      "groups": {
+        "all": {
+          "n": 100,
+          "mean_dur_diff_s": -0.1,
+          "total_d_fti_ci": [
+            -8.266,
+            -16.5722,
+            -1.3707
+          ],
+          "force_rate_N_ci": [
+            -0.3945,
+            -0.7935,
+            -0.049
+          ],
+          "postK_common_window_d_fti_ci": [
+            -8.0564,
+            -16.2731,
+            -1.0336
+          ]
+        },
+        "flagged_only": {
+          "n": 19,
+          "mean_dur_diff_s": -0.3158,
+          "total_d_fti_ci": [
+            -45.454,
+            -81.9869,
+            -11.6454
+          ],
+          "force_rate_N_ci": [
+            -2.2572,
+            -4.0965,
+            -0.5467
+          ],
+          "postK_common_window_d_fti_ci": [
+            -45.1839,
+            -80.9451,
+            -11.6158
+          ]
+        },
+        "unflagged_only": {
+          "n": 81,
+          "mean_dur_diff_s": -0.0494,
+          "total_d_fti_ci": [
+            0.4572,
+            -0.5196,
+            1.7676
+          ],
+          "force_rate_N_ci": [
+            0.0425,
+            0.001,
+            0.1065
+          ],
+          "postK_common_window_d_fti_ci": [
+            0.6525,
+            -0.078,
+            1.8536
+          ]
+        }
+      }
+    },
+    "adm15": {
+      "max_recon_err": 0.00114,
+      "groups": {
+        "all": {
+          "n": 100,
+          "mean_dur_diff_s": 0.632,
+          "total_d_fti_ci": [
+            -2.094,
+            -18.5397,
+            12.5243
+          ],
+          "force_rate_N_ci": [
+            -0.037,
+            -0.843,
+            0.6732
+          ],
+          "postK_common_window_d_fti_ci": [
+            -6.8787,
+            -22.0778,
+            4.3412
+          ]
+        }
+      }
+    },
+    "rung1": {
+      "max_recon_err": 0.00114,
+      "groups": {
+        "all": {
+          "n": 100,
+          "mean_dur_diff_s": 0.714,
+          "total_d_fti_ci": [
+            -7.4107,
+            -24.6452,
+            6.7185
+          ],
+          "force_rate_N_ci": [
+            -0.33,
+            -1.1578,
+            0.3504
+          ],
+          "postK_common_window_d_fti_ci": [
+            -11.5494,
+            -27.1693,
+            0.097
+          ]
+        }
+      }
+    },
+    "rung2_fix1": {
+      "max_recon_err": 0.00114,
+      "groups": {
+        "all": {
+          "n": 100,
+          "mean_dur_diff_s": 0.692,
+          "total_d_fti_ci": [
+            -3.1237,
+            -20.5373,
+            12.5917
+          ],
+          "force_rate_N_ci": [
+            -0.1083,
+            -0.9643,
+            0.6354
+          ],
+          "postK_common_window_d_fti_ci": [
+            -8.1639,
+            -23.7014,
+            3.7745
+          ]
+        }
+      }
+    }
+  },
+  "sealed_segment": "81000-81199 UNTOUCHED"
+}

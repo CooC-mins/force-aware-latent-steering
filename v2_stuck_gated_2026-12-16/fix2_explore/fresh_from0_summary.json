@@ -1,0 +1,74 @@
+{
+  "probe": "fresh_from0",
+  "n_paired": 100,
+  "exploratory_dev_diagnostic_not_preregistered_gate": true,
+  "succ": {
+    "baseline": 73,
+    "adm15": 72,
+    "rung1": 69,
+    "probe": 37,
+    "fix1_rung2_sampled": 69
+  },
+  "probe_minus": {
+    "baseline": [
+      -0.36,
+      -0.48,
+      -0.23
+    ],
+    "adm15": [
+      -0.35,
+      -0.47,
+      -0.23
+    ],
+    "rung1": [
+      -0.32,
+      -0.44,
+      -0.2
+    ],
+    "fix1_rung2_sampled": [
+      -0.32,
+      -0.44,
+      -0.19
+    ]
+  },
+  "easy": {
+    "n": 73,
+    "probe_succ": 29,
+    "retention_ci": [
+      0.3973,
+      0.2929,
+      0.5119
+    ],
+    "gate_ci_lower_ge_092": "INDETERMINATE/FAIL"
+  },
+  "hard": {
+    "n": 27,
+    "probe_succ": 8,
+    "rate": 0.2963,
+    "ge_025_point_est": true
+  },
+  "g1_succ_thresh_point_est": 0.77,
+  "g1_point_est_pass": false,
+  "fti": {
+    "baseline_med": 5.13,
+    "adm15_med": 5.79,
+    "probe_med": 33.57,
+    "probe_p90": 115.13,
+    "baseline_p90": 123.9,
+    "probe_minus_baseline_ci": [
+      5.3911,
+      -18.1187,
+      25.4269
+    ],
+    "probe_minus_adm15_ci": [
+      7.4851,
+      -8.0167,
+      22.4248
+    ]
+  },
+  "ms_peak": {
+    "probe_med": 7.12,
+    "probe_p90": 15.23,
+    "adm15_med": null
+  }
+}

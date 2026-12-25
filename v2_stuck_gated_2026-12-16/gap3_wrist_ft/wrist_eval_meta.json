@@ -1,0 +1,27 @@
+{
+  "created": "2026-12-25 21:03:29",
+  "created_ts": 1798203809.362409,
+  "prereg_mtime_epoch": 1798195371.0649452,
+  "script_sha256_16": "5390cb4bd730d555",
+  "sensor_params": {
+    "f_noise_std": 0.5,
+    "t_noise_std": 0.03,
+    "bias_f_std": 0.8,
+    "bias_t_std": 0.03,
+    "delay_steps": 1,
+    "tare_settle_samples": 1
+  },
+  "offset_dx": 0.01,
+  "seed0": 761200,
+  "n": 200,
+  "frozen_models": {
+    "exact_clf_sha": "01adb296e47f5134",
+    "wrist_clf_sha": "9a4bfdb2b5a466ee",
+    "calib_sha": "1b05f81c8135b1dc",
+    "r2_cfg_sha": "2364cb6b046e45a8",
+    "r2_K": 20,
+    "r2_tau": 0.8
+  },
+  "cublas_workspace_config": ":4096:8",
+  "w2_config_mtime_epoch": 1798203632.6601686
+}

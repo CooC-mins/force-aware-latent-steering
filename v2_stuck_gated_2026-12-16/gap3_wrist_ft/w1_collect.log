@@ -1,0 +1,27 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /data/miniconda/envs/dsrl/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Created environment with name NutAssemblySquare
+Action size is 7
+[W1 train 1/500] succ=True n=27 elapsed=3s
+[W1 train 25/500] succ=True n=34 elapsed=143s
+[W1 train 50/500] succ=True n=28 elapsed=327s
+[W1 train 75/500] succ=True n=25 elapsed=477s
+[W1 train 100/500] succ=False n=100 elapsed=668s
+[W1 train 125/500] succ=True n=40 elapsed=829s
+[W1 train 150/500] succ=True n=24 elapsed=922s
+[W1 train 175/500] succ=True n=29 elapsed=1047s
+[W1 train 200/500] succ=False n=100 elapsed=1187s
+[W1 train 225/500] succ=True n=25 elapsed=1365s
+[W1 train 250/500] succ=False n=100 elapsed=1552s
+[W1 train 275/500] succ=True n=32 elapsed=1697s
+[W1 train 300/500] succ=True n=41 elapsed=1863s
+[W1 train 325/500] succ=True n=55 elapsed=2005s
+[W1 train 350/500] succ=True n=28 elapsed=2176s
+[W1 train 375/500] succ=False n=100 elapsed=2334s
+[W1 train 400/500] succ=False n=100 elapsed=2472s
+[W1 train 425/500] succ=False n=100 elapsed=2644s
+[W1 train 450/500] succ=True n=30 elapsed=2828s
+[W1 train 475/500] succ=True n=30 elapsed=2969s
+[W1 train 500/500] succ=False n=100 elapsed=3129s
+W1_TRAIN_COLLECT_DONE

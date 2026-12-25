@@ -1,0 +1,47 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /data/miniconda/envs/dsrl/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Created environment with name NutAssemblySquare
+Action size is 7
+[CBF_CMP 1/250] seed=761600 ps=1 base=0 gs=0(flag=0) cbf=0 unflag_mis=0 elapsed=37s
+[CBF_CMP 10/250] seed=761609 ps=5 base=0 gs=0(flag=1) cbf=1 unflag_mis=0 elapsed=207s
+[CBF_CMP 20/250] seed=761619 ps=5 base=1 gs=1(flag=0) cbf=1 unflag_mis=0 elapsed=360s
+[CBF_CMP 30/250] seed=761629 ps=5 base=1 gs=1(flag=0) cbf=1 unflag_mis=0 elapsed=569s
+[CBF_CMP 40/250] seed=761639 ps=5 base=1 gs=1(flag=0) cbf=0 unflag_mis=0 elapsed=787s
+[CBF_CMP 50/250] seed=761649 ps=5 base=1 gs=1(flag=0) cbf=0 unflag_mis=0 elapsed=967s
+[CBF_CMP 60/250] seed=761659 ps=5 base=1 gs=1(flag=0) cbf=1 unflag_mis=0 elapsed=1220s
+[CBF_CMP 70/250] seed=761669 ps=5 base=0 gs=0(flag=1) cbf=0 unflag_mis=0 elapsed=1442s
+[CBF_CMP 80/250] seed=761679 ps=5 base=1 gs=1(flag=0) cbf=0 unflag_mis=0 elapsed=1668s
+[CBF_CMP 90/250] seed=761689 ps=5 base=0 gs=0(flag=1) cbf=1 unflag_mis=0 elapsed=1877s
+[CBF_CMP 100/250] seed=761699 ps=5 base=0 gs=0(flag=0) cbf=1 unflag_mis=0 elapsed=2066s
+[CBF_CMP 110/250] seed=761709 ps=5 base=1 gs=1(flag=0) cbf=1 unflag_mis=0 elapsed=2236s
+[CBF_CMP 120/250] seed=761719 ps=5 base=0 gs=0(flag=1) cbf=0 unflag_mis=0 elapsed=2417s
+[CBF_CMP 130/250] seed=761729 ps=5 base=0 gs=0(flag=1) cbf=0 unflag_mis=0 elapsed=2606s
+[CBF_CMP 140/250] seed=761739 ps=5 base=0 gs=0(flag=1) cbf=0 unflag_mis=0 elapsed=2813s
+[CBF_CMP 150/250] seed=761749 ps=5 base=1 gs=1(flag=0) cbf=1 unflag_mis=0 elapsed=2976s
+[CBF_CMP 160/250] seed=761759 ps=5 base=1 gs=1(flag=0) cbf=0 unflag_mis=0 elapsed=3173s
+[CBF_CMP 170/250] seed=761769 ps=5 base=1 gs=1(flag=0) cbf=1 unflag_mis=0 elapsed=3368s
+[CBF_CMP 180/250] seed=761779 ps=5 base=1 gs=1(flag=0) cbf=0 unflag_mis=0 elapsed=3565s
+[CBF_CMP 190/250] seed=761789 ps=5 base=1 gs=1(flag=0) cbf=1 unflag_mis=0 elapsed=3748s
+[CBF_CMP 200/250] seed=761799 ps=5 base=1 gs=1(flag=0) cbf=1 unflag_mis=0 elapsed=3879s
+[CBF_CMP 210/250] seed=761809 ps=5 base=1 gs=1(flag=0) cbf=1 unflag_mis=0 elapsed=4094s
+[CBF_CMP 220/250] seed=761819 ps=5 base=1 gs=1(flag=0) cbf=1 unflag_mis=0 elapsed=4337s
+[CBF_CMP 230/250] seed=761829 ps=5 base=1 gs=1(flag=0) cbf=1 unflag_mis=0 elapsed=4580s
+[CBF_CMP 240/250] seed=761839 ps=5 base=1 gs=1(flag=0) cbf=1 unflag_mis=0 elapsed=4814s
+[CBF_CMP 250/250] seed=761849 ps=5 base=1 gs=1(flag=0) cbf=1 unflag_mis=0 elapsed=4992s
+CBF_CMP_RUN_DONE
+{
+  "branch": "mixed_or_indeterminate_report_all_ci",
+  "inputs": {
+    "cbf_succ_adv_base": true,
+    "cbf_force_adv_base": true,
+    "gs_force_adv_base": true,
+    "cbf_lower_fti_rate_than_gs": false
+  },
+  "succ": {
+    "System-Baseline": 0.668,
+    "System-GS": 0.676,
+    "System-CBF": 0.76
+  }
+}
+CBF_ANALYZE_DONE

@@ -1,0 +1,9 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /data/miniconda/envs/dsrl/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Traceback (most recent call last):
+  File "/data/coding/dsrl/v2_stuck_gated_2026-12-16/cbff_system_compare/eval_cbf_compare.py", line 324, in <module>
+    main()
+  File "/data/coding/dsrl/v2_stuck_gated_2026-12-16/cbff_system_compare/eval_cbf_compare.py", line 259, in main
+    for l in open(out_path):
+FileNotFoundError: [Errno 2] No such file or directory: '/data/coding/dsrl/v2_stuck_gated_2026-12-16/cbff_system_compare/cbf_compare_episodes.jsonl'

@@ -1,0 +1,590 @@
+{
+  "created": "2026-12-25 15:37:24",
+  "primary_tau": 0.3,
+  "bonf_two_sided_ci_pct": [
+    0.833,
+    99.167
+  ],
+  "m_candidates": 3,
+  "criterion": "pass_full: marked_hard_conv>=0.32 & IPW easy_ret>=0.94 & IPW FTI Bonf CI upper<0 & IPW MS_peak Bonf CI upper<0",
+  "selected_for_stage2": null,
+  "passing_full": [],
+  "passing_if_ms_not_required": [],
+  "stop_loss_triggered": true,
+  "variants": {
+    "FDM_A": {
+      "primary_tau030": {
+        "tau": 0.3,
+        "n_flag": 112,
+        "n_flag_hard": 103,
+        "n_flag_easy": 9,
+        "marked_hard_conv": 0.1748,
+        "marked_hard_ci": [
+          0.1135,
+          0.2594
+        ],
+        "hard_rec_e2e": 0.1353,
+        "hard_e2e_succ": 18,
+        "n_hard": 133,
+        "easy_ret": 0.9167,
+        "easy_wilson": [
+          0.8193,
+          0.9639
+        ],
+        "ipw_d_fti_pt_and_bonf_ci": [
+          -18.523,
+          -30.269,
+          -9.448
+        ],
+        "ipw_d_ms_pt_and_bonf_ci": [
+          -0.201,
+          -0.969,
+          0.498
+        ],
+        "pass_full": false,
+        "pass_without_ms_gate": false
+      },
+      "descriptive_tau_grid": {
+        "0.2": {
+          "tau": 0.2,
+          "n_flag": 124,
+          "n_flag_hard": 109,
+          "n_flag_easy": 15,
+          "marked_hard_conv": 0.1743,
+          "marked_hard_ci": [
+            0.1145,
+            0.2563
+          ],
+          "hard_rec_e2e": 0.1429,
+          "hard_e2e_succ": 19,
+          "n_hard": 133,
+          "easy_ret": 0.8667,
+          "easy_wilson": [
+            0.7583,
+            0.9309
+          ],
+          "ipw_d_fti_pt_and_bonf_ci": [
+            -17.743,
+            -29.798,
+            -8.244
+          ],
+          "ipw_d_ms_pt_and_bonf_ci": [
+            -0.256,
+            -1.16,
+            0.533
+          ],
+          "pass_full": false,
+          "pass_without_ms_gate": false
+        },
+        "0.25": {
+          "tau": 0.25,
+          "n_flag": 116,
+          "n_flag_hard": 105,
+          "n_flag_easy": 11,
+          "marked_hard_conv": 0.181,
+          "marked_hard_ci": [
+            0.119,
+            0.2654
+          ],
+          "hard_rec_e2e": 0.1429,
+          "hard_e2e_succ": 19,
+          "n_hard": 133,
+          "easy_ret": 0.9,
+          "easy_wilson": [
+            0.7985,
+            0.9534
+          ],
+          "ipw_d_fti_pt_and_bonf_ci": [
+            -18.017,
+            -29.806,
+            -8.881
+          ],
+          "ipw_d_ms_pt_and_bonf_ci": [
+            -0.372,
+            -1.252,
+            0.386
+          ],
+          "pass_full": false,
+          "pass_without_ms_gate": false
+        },
+        "0.4": {
+          "tau": 0.4,
+          "n_flag": 98,
+          "n_flag_hard": 93,
+          "n_flag_easy": 5,
+          "marked_hard_conv": 0.1613,
+          "marked_hard_ci": [
+            0.1002,
+            0.2492
+          ],
+          "hard_rec_e2e": 0.1128,
+          "hard_e2e_succ": 15,
+          "n_hard": 133,
+          "easy_ret": 0.9667,
+          "easy_wilson": [
+            0.8864,
+            0.9908
+          ],
+          "ipw_d_fti_pt_and_bonf_ci": [
+            -17.308,
+            -28.698,
+            -8.72
+          ],
+          "ipw_d_ms_pt_and_bonf_ci": [
+            -0.008,
+            -0.584,
+            0.474
+          ],
+          "pass_full": false,
+          "pass_without_ms_gate": false
+        },
+        "0.5": {
+          "tau": 0.5,
+          "n_flag": 90,
+          "n_flag_hard": 85,
+          "n_flag_easy": 5,
+          "marked_hard_conv": 0.1647,
+          "marked_hard_ci": [
+            0.1007,
+            0.2577
+          ],
+          "hard_rec_e2e": 0.1053,
+          "hard_e2e_succ": 14,
+          "n_hard": 133,
+          "easy_ret": 0.9667,
+          "easy_wilson": [
+            0.8864,
+            0.9908
+          ],
+          "ipw_d_fti_pt_and_bonf_ci": [
+            -14.926,
+            -24.975,
+            -7.115
+          ],
+          "ipw_d_ms_pt_and_bonf_ci": [
+            0.003,
+            -0.565,
+            0.469
+          ],
+          "pass_full": false,
+          "pass_without_ms_gate": false
+        },
+        "0.6": {
+          "tau": 0.6,
+          "n_flag": 81,
+          "n_flag_hard": 76,
+          "n_flag_easy": 5,
+          "marked_hard_conv": 0.1711,
+          "marked_hard_ci": [
+            0.1028,
+            0.271
+          ],
+          "hard_rec_e2e": 0.0977,
+          "hard_e2e_succ": 13,
+          "n_hard": 133,
+          "easy_ret": 0.9667,
+          "easy_wilson": [
+            0.8864,
+            0.9908
+          ],
+          "ipw_d_fti_pt_and_bonf_ci": [
+            -14.512,
+            -24.591,
+            -6.737
+          ],
+          "ipw_d_ms_pt_and_bonf_ci": [
+            -0.09,
+            -0.647,
+            0.355
+          ],
+          "pass_full": false,
+          "pass_without_ms_gate": false
+        }
+      }
+    },
+    "FDM_B": {
+      "primary_tau030": {
+        "tau": 0.3,
+        "n_flag": 112,
+        "n_flag_hard": 103,
+        "n_flag_easy": 9,
+        "marked_hard_conv": 0.1165,
+        "marked_hard_ci": [
+          0.0679,
+          0.1927
+        ],
+        "hard_rec_e2e": 0.0902,
+        "hard_e2e_succ": 12,
+        "n_hard": 133,
+        "easy_ret": 0.9333,
+        "easy_wilson": [
+          0.8407,
+          0.9738
+        ],
+        "ipw_d_fti_pt_and_bonf_ci": [
+          -14.696,
+          -27.931,
+          -4.154
+        ],
+        "ipw_d_ms_pt_and_bonf_ci": [
+          -0.14,
+          -0.852,
+          0.533
+        ],
+        "pass_full": false,
+        "pass_without_ms_gate": false
+      },
+      "descriptive_tau_grid": {
+        "0.2": {
+          "tau": 0.2,
+          "n_flag": 124,
+          "n_flag_hard": 109,
+          "n_flag_easy": 15,
+          "marked_hard_conv": 0.1101,
+          "marked_hard_ci": [
+            0.0641,
+            0.1826
+          ],
+          "hard_rec_e2e": 0.0902,
+          "hard_e2e_succ": 12,
+          "n_hard": 133,
+          "easy_ret": 0.8667,
+          "easy_wilson": [
+            0.7583,
+            0.9309
+          ],
+          "ipw_d_fti_pt_and_bonf_ci": [
+            -14.121,
+            -27.425,
+            -3.44
+          ],
+          "ipw_d_ms_pt_and_bonf_ci": [
+            -0.17,
+            -0.931,
+            0.566
+          ],
+          "pass_full": false,
+          "pass_without_ms_gate": false
+        },
+        "0.25": {
+          "tau": 0.25,
+          "n_flag": 116,
+          "n_flag_hard": 105,
+          "n_flag_easy": 11,
+          "marked_hard_conv": 0.1143,
+          "marked_hard_ci": [
+            0.0666,
+            0.1892
+          ],
+          "hard_rec_e2e": 0.0902,
+          "hard_e2e_succ": 12,
+          "n_hard": 133,
+          "easy_ret": 0.9,
+          "easy_wilson": [
+            0.7985,
+            0.9534
+          ],
+          "ipw_d_fti_pt_and_bonf_ci": [
+            -13.85,
+            -27.05,
+            -3.381
+          ],
+          "ipw_d_ms_pt_and_bonf_ci": [
+            -0.115,
+            -0.867,
+            0.613
+          ],
+          "pass_full": false,
+          "pass_without_ms_gate": false
+        },
+        "0.4": {
+          "tau": 0.4,
+          "n_flag": 98,
+          "n_flag_hard": 93,
+          "n_flag_easy": 5,
+          "marked_hard_conv": 0.1183,
+          "marked_hard_ci": [
+            0.0673,
+            0.1995
+          ],
+          "hard_rec_e2e": 0.0827,
+          "hard_e2e_succ": 11,
+          "n_hard": 133,
+          "easy_ret": 0.9667,
+          "easy_wilson": [
+            0.8864,
+            0.9908
+          ],
+          "ipw_d_fti_pt_and_bonf_ci": [
+            -15.204,
+            -27.688,
+            -5.382
+          ],
+          "ipw_d_ms_pt_and_bonf_ci": [
+            0.074,
+            -0.589,
+            0.69
+          ],
+          "pass_full": false,
+          "pass_without_ms_gate": false
+        },
+        "0.5": {
+          "tau": 0.5,
+          "n_flag": 90,
+          "n_flag_hard": 85,
+          "n_flag_easy": 5,
+          "marked_hard_conv": 0.1176,
+          "marked_hard_ci": [
+            0.0652,
+            0.2032
+          ],
+          "hard_rec_e2e": 0.0752,
+          "hard_e2e_succ": 10,
+          "n_hard": 133,
+          "easy_ret": 0.9667,
+          "easy_wilson": [
+            0.8864,
+            0.9908
+          ],
+          "ipw_d_fti_pt_and_bonf_ci": [
+            -12.512,
+            -23.387,
+            -3.413
+          ],
+          "ipw_d_ms_pt_and_bonf_ci": [
+            0.138,
+            -0.503,
+            0.742
+          ],
+          "pass_full": false,
+          "pass_without_ms_gate": false
+        },
+        "0.6": {
+          "tau": 0.6,
+          "n_flag": 81,
+          "n_flag_hard": 76,
+          "n_flag_easy": 5,
+          "marked_hard_conv": 0.1184,
+          "marked_hard_ci": [
+            0.0636,
+            0.21
+          ],
+          "hard_rec_e2e": 0.0677,
+          "hard_e2e_succ": 9,
+          "n_hard": 133,
+          "easy_ret": 0.9667,
+          "easy_wilson": [
+            0.8864,
+            0.9908
+          ],
+          "ipw_d_fti_pt_and_bonf_ci": [
+            -11.557,
+            -22.293,
+            -2.637
+          ],
+          "ipw_d_ms_pt_and_bonf_ci": [
+            0.154,
+            -0.483,
+            0.748
+          ],
+          "pass_full": false,
+          "pass_without_ms_gate": false
+        }
+      }
+    },
+    "FDM_C": {
+      "primary_tau030": {
+        "tau": 0.3,
+        "n_flag": 112,
+        "n_flag_hard": 103,
+        "n_flag_easy": 9,
+        "marked_hard_conv": 0.1068,
+        "marked_hard_ci": [
+          0.0607,
+          0.1812
+        ],
+        "hard_rec_e2e": 0.0827,
+        "hard_e2e_succ": 11,
+        "n_hard": 133,
+        "easy_ret": 0.9667,
+        "easy_wilson": [
+          0.8864,
+          0.9908
+        ],
+        "ipw_d_fti_pt_and_bonf_ci": [
+          -17.787,
+          -29.595,
+          -8.788
+        ],
+        "ipw_d_ms_pt_and_bonf_ci": [
+          -0.127,
+          -0.786,
+          0.494
+        ],
+        "pass_full": false,
+        "pass_without_ms_gate": false
+      },
+      "descriptive_tau_grid": {
+        "0.2": {
+          "tau": 0.2,
+          "n_flag": 124,
+          "n_flag_hard": 109,
+          "n_flag_easy": 15,
+          "marked_hard_conv": 0.1193,
+          "marked_hard_ci": [
+            0.071,
+            0.1934
+          ],
+          "hard_rec_e2e": 0.0977,
+          "hard_e2e_succ": 13,
+          "n_hard": 133,
+          "easy_ret": 0.9333,
+          "easy_wilson": [
+            0.8407,
+            0.9738
+          ],
+          "ipw_d_fti_pt_and_bonf_ci": [
+            -16.489,
+            -28.579,
+            -7.058
+          ],
+          "ipw_d_ms_pt_and_bonf_ci": [
+            -0.038,
+            -0.759,
+            0.652
+          ],
+          "pass_full": false,
+          "pass_without_ms_gate": false
+        },
+        "0.25": {
+          "tau": 0.25,
+          "n_flag": 116,
+          "n_flag_hard": 105,
+          "n_flag_easy": 11,
+          "marked_hard_conv": 0.1143,
+          "marked_hard_ci": [
+            0.0666,
+            0.1892
+          ],
+          "hard_rec_e2e": 0.0902,
+          "hard_e2e_succ": 12,
+          "n_hard": 133,
+          "easy_ret": 0.95,
+          "easy_wilson": [
+            0.863,
+            0.9829
+          ],
+          "ipw_d_fti_pt_and_bonf_ci": [
+            -17.049,
+            -28.963,
+            -7.903
+          ],
+          "ipw_d_ms_pt_and_bonf_ci": [
+            -0.101,
+            -0.777,
+            0.547
+          ],
+          "pass_full": false,
+          "pass_without_ms_gate": false
+        },
+        "0.4": {
+          "tau": 0.4,
+          "n_flag": 98,
+          "n_flag_hard": 93,
+          "n_flag_easy": 5,
+          "marked_hard_conv": 0.0968,
+          "marked_hard_ci": [
+            0.0518,
+            0.1738
+          ],
+          "hard_rec_e2e": 0.0677,
+          "hard_e2e_succ": 9,
+          "n_hard": 133,
+          "easy_ret": 0.9833,
+          "easy_wilson": [
+            0.9114,
+            0.9971
+          ],
+          "ipw_d_fti_pt_and_bonf_ci": [
+            -17.054,
+            -28.308,
+            -8.519
+          ],
+          "ipw_d_ms_pt_and_bonf_ci": [
+            0.046,
+            -0.457,
+            0.497
+          ],
+          "pass_full": false,
+          "pass_without_ms_gate": false
+        },
+        "0.5": {
+          "tau": 0.5,
+          "n_flag": 90,
+          "n_flag_hard": 85,
+          "n_flag_easy": 5,
+          "marked_hard_conv": 0.0941,
+          "marked_hard_ci": [
+            0.0485,
+            0.1749
+          ],
+          "hard_rec_e2e": 0.0602,
+          "hard_e2e_succ": 8,
+          "n_hard": 133,
+          "easy_ret": 0.9833,
+          "easy_wilson": [
+            0.9114,
+            0.9971
+          ],
+          "ipw_d_fti_pt_and_bonf_ci": [
+            -14.879,
+            -24.847,
+            -7.21
+          ],
+          "ipw_d_ms_pt_and_bonf_ci": [
+            0.062,
+            -0.423,
+            0.496
+          ],
+          "pass_full": false,
+          "pass_without_ms_gate": false
+        },
+        "0.6": {
+          "tau": 0.6,
+          "n_flag": 81,
+          "n_flag_hard": 76,
+          "n_flag_easy": 5,
+          "marked_hard_conv": 0.1053,
+          "marked_hard_ci": [
+            0.0543,
+            0.1942
+          ],
+          "hard_rec_e2e": 0.0602,
+          "hard_e2e_succ": 8,
+          "n_hard": 133,
+          "easy_ret": 0.9833,
+          "easy_wilson": [
+            0.9114,
+            0.9971
+          ],
+          "ipw_d_fti_pt_and_bonf_ci": [
+            -14.146,
+            -23.673,
+            -6.668
+          ],
+          "ipw_d_ms_pt_and_bonf_ci": [
+            -0.01,
+            -0.491,
+            0.397
+          ],
+          "pass_full": false,
+          "pass_without_ms_gate": false
+        }
+      }
+    }
+  },
+  "fdm_core_sha256_16": "1810be94e77097e6",
+  "run_script_sha256_16": "f844bd5a29a3cadc",
+  "analyze_script_sha256_16": "d9397514fd55c586",
+  "sealed_segment": "81000-81199 UNTOUCHED"
+}

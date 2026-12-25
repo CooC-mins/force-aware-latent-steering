@@ -1,0 +1,191 @@
+{
+  "created": "2026-12-25 22:31:16",
+  "study_type": "confirmatory_pre_registered_wrist_sensor_triage_robustness",
+  "seed_segment": "761200-761399 (offset_dx=+0.01, n=200, 40/ps), W1 train 760000-760499",
+  "dev_exposure_count": "0 new dev simulations (79500-79599 untouched)",
+  "determinism_mode": "same_proc_cublas_locked",
+  "code_and_ckpt_sha256_16": {
+    "run": "5390cb4bd730d555",
+    "analyze": "ae41d6011838ec8e",
+    "frozen_exact_clf": "01adb296e47f5134",
+    "wrist_r2_clf": "9a4bfdb2b5a466ee",
+    "affine_calib": "1b05f81c8135b1dc",
+    "r2_config": "2364cb6b046e45a8"
+  },
+  "metric_scope": {
+    "primary": "per wrist arm pass_wrist_safety: easy_ret>=0.92 & paired d_fti & d_rate Bonferroni(M=2) 97.5% CI upper<0 vs Baseline",
+    "windows": "oe_ms_postK_peak fixed ci>=20; force_rate=oe_fti/(n_chunks*ACT*DT)",
+    "scope_note": "所有门控臂导纳滤波输入统一用 exact fx.read() 以隔离门控特征单变量；全部物理力真值 oe_* 由 corrected EnvForceExtractor 采集；离线 R1 裸喂表为训练人口非 OOF 压力描述"
+  },
+  "falsification_rule": {
+    "outcome_labels_pre_specified": {
+      "both_R1c_and_R2_pass": "两种适配路线（R1c 仅训练段仿射校准+冻结分类器权重、R2 腕力特征重训）均在 realistic 腕力噪声/残余零偏/50ms 延迟下达到 easy 保留与 FTI/力率双降载门：支撑 GateSearch 门控机制对非理想腕力传感具有可部署鲁棒性。",
+      "only_R1c_pass": "仅 R1c（不重训分类器权重、仅仿射尺度校准）过门而 R2 未过：支持用极低成本尺度校准将冻结门控迁移到非理想腕力传感，但重训路线在本样本量下未同时达标；结论限定于 R1c 适配路径。",
+      "only_R2_pass": "仅 R2（训练段腕力特征重训）过门而 R1c 未过：说明腕力传感下门控需要基于腕力数据重新学习决策边界（仅尺度校准不足），结论限定于 R2 适配路径。",
+      "neither_pass": "R1c 与 R2 均未同时达到 easy 保留与 FTI/力率双降载主门：如实报告为传感非理想下门控鲁棒性的负结果边界，论文须收缩 GateSearch 安全哨兵在非理想腕力传感下的宣称（即使保留 exact-force 降载结论）。"
+    },
+    "outcome_assigned": "both_R1c_and_R2_pass",
+    "wording_assigned": "两种适配路线（R1c 仅训练段仿射校准+冻结分类器权重、R2 腕力特征重训）均在 realistic 腕力噪声/残余零偏/50ms 延迟下达到 easy 保留与 FTI/力率双降载门：支撑 GateSearch 门控机制对非理想腕力传感具有可部署鲁棒性。"
+  },
+  "prereg_mtime_epoch": 1798195371.0649452,
+  "prereg_unmodified_since_start": true,
+  "frozen_models_before_closed_loop": true,
+  "primary_bonf_ci_pct": [
+    1.25,
+    98.75
+  ],
+  "B": 10000,
+  "boot_seed": 20261223,
+  "baseline_summary": {
+    "succ_total": 0.71,
+    "n_easy_base": 142,
+    "n_hard_base": 58,
+    "fti_mean": 53.432
+  },
+  "arms": {
+    "Exact-GS": {
+      "gate_K": 20,
+      "gate_tau": 0.7,
+      "succ_total": 0.695,
+      "easy_ret": 0.9648,
+      "n_flagged": 29,
+      "n_flag_hard": 23,
+      "n_flag_easy": 6,
+      "hard_recall_flagged": 0.3966,
+      "easy_fpr_flagged": 0.0423,
+      "d_fti_bonf975": [
+        -12.9494,
+        -25.5018,
+        -3.3668
+      ],
+      "d_rate_bonf975": [
+        -0.6612,
+        -1.2875,
+        -0.1841
+      ],
+      "d_ms_postK_bonf975": [
+        -0.1718,
+        -0.6575,
+        0.2685
+      ],
+      "d_fti_vs_ExactGS_ci95": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "d_rate_vs_ExactGS_ci95": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "unflagged_mismatch_count": 0,
+      "max_preK_z_diff": 0.0,
+      "pass_wrist_safety": true
+    },
+    "R1c": {
+      "gate_K": 20,
+      "gate_tau": 0.7,
+      "succ_total": 0.7,
+      "easy_ret": 0.9648,
+      "n_flagged": 28,
+      "n_flag_hard": 22,
+      "n_flag_easy": 6,
+      "hard_recall_flagged": 0.3793,
+      "easy_fpr_flagged": 0.0423,
+      "d_fti_bonf975": [
+        -11.8772,
+        -24.3155,
+        -2.491
+      ],
+      "d_rate_bonf975": [
+        -0.603,
+        -1.2212,
+        -0.135
+      ],
+      "d_ms_postK_bonf975": [
+        -0.2078,
+        -0.6716,
+        0.1795
+      ],
+      "d_fti_vs_ExactGS_ci95": [
+        1.0722,
+        -0.3506,
+        3.2594
+      ],
+      "d_rate_vs_ExactGS_ci95": [
+        0.0582,
+        -0.013,
+        0.1677
+      ],
+      "unflagged_mismatch_count": 0,
+      "max_preK_z_diff": 0.0,
+      "pass_wrist_safety": true
+    },
+    "R2": {
+      "gate_K": 20,
+      "gate_tau": 0.8,
+      "succ_total": 0.72,
+      "easy_ret": 0.9789,
+      "n_flagged": 30,
+      "n_flag_hard": 24,
+      "n_flag_easy": 6,
+      "hard_recall_flagged": 0.4138,
+      "easy_fpr_flagged": 0.0423,
+      "d_fti_bonf975": [
+        -14.6522,
+        -27.4609,
+        -4.6155
+      ],
+      "d_rate_bonf975": [
+        -0.7589,
+        -1.4025,
+        -0.2512
+      ],
+      "d_ms_postK_bonf975": [
+        -0.1064,
+        -0.6441,
+        0.4106
+      ],
+      "d_fti_vs_ExactGS_ci95": [
+        -1.7028,
+        -5.5562,
+        1.5526
+      ],
+      "d_rate_vs_ExactGS_ci95": [
+        -0.0977,
+        -0.3177,
+        0.0837
+      ],
+      "unflagged_mismatch_count": 0,
+      "max_preK_z_diff": 0.0,
+      "pass_wrist_safety": true
+    }
+  },
+  "offline_stress_R1": {
+    "note": "训练决策人口(n_chunks>K=20)上的描述性域偏移压力表（冻结分类器非 OOF，不能当泛化估计）；对照闭环正式门见 wrist_analysis.json",
+    "tau": 0.7,
+    "n_population": 500,
+    "exact_in_train_pop": {
+      "n": 500,
+      "flag_n": 82,
+      "hard_recall": 0.5714,
+      "easy_fpr": 0.0163
+    },
+    "R1_raw_wrist_in_train_pop": {
+      "n": 500,
+      "flag_n": 119,
+      "hard_recall": 0.6992,
+      "easy_fpr": 0.0708
+    },
+    "R1c_affine_calibrated_wrist_in_train_pop": {
+      "n": 500,
+      "flag_n": 75,
+      "hard_recall": 0.5263,
+      "easy_fpr": 0.0136
+    },
+    "mean_p_fail_exact": 0.266,
+    "mean_p_fail_raw_wrist": 0.3469,
+    "mean_p_fail_r1c": 0.2624
+  },
+  "sealed_segment": "81000-81199 UNTOUCHED"
+}

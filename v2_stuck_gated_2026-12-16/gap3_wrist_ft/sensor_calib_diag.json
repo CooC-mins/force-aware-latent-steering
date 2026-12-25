@@ -1,0 +1,22 @@
+[
+  {
+    "ep_seed": 760900,
+    "rest_mag_mean_after_tare": 0.0306,
+    "bias_f_norm_N": 0.257,
+    "wrist_fmag_mean": 27.289,
+    "wrist_fmag_p90": 69.469,
+    "exact_oe_sum_mean": 0.155,
+    "exact_oe_sum_p90": 0.155,
+    "corr_wrist_fmag_vs_exact_oe": 0.0
+  },
+  {
+    "ep_seed": 760901,
+    "rest_mag_mean_after_tare": 0.03097,
+    "bias_f_norm_N": 0.803,
+    "wrist_fmag_mean": 24.155,
+    "wrist_fmag_p90": 67.31,
+    "exact_oe_sum_mean": 0.155,
+    "exact_oe_sum_p90": 0.155,
+    "corr_wrist_fmag_vs_exact_oe": 0.0
+  }
+]

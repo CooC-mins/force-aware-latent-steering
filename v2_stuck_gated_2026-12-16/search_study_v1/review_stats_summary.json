@@ -1,0 +1,176 @@
+{
+  "n_hard": 133,
+  "n_easy": 60,
+  "seed_segment": "training 760000-760499 only",
+  "policies": {
+    "fresh0_chunk0": {
+      "hard_succ": 31,
+      "hard_rate": 0.2331,
+      "hard_wilson_ci": [
+        0.1693,
+        0.3118
+      ],
+      "easy_surv": 24,
+      "easy_surv_rate": 0.4,
+      "easy_wilson_ci": [
+        0.2857,
+        0.5263
+      ]
+    },
+    "postK_hold1": {
+      "hard_succ": 24,
+      "hard_rate": 0.1805,
+      "hard_wilson_ci": [
+        0.1244,
+        0.2545
+      ],
+      "easy_surv": 48,
+      "easy_surv_rate": 0.8,
+      "easy_wilson_ci": [
+        0.6822,
+        0.8817
+      ]
+    },
+    "postK_hold2": {
+      "hard_succ": 23,
+      "hard_rate": 0.1729,
+      "hard_wilson_ci": [
+        0.1181,
+        0.2461
+      ],
+      "easy_surv": 49,
+      "easy_surv_rate": 0.8167,
+      "easy_wilson_ci": [
+        0.7008,
+        0.8944
+      ]
+    },
+    "postK_hold4": {
+      "hard_succ": 29,
+      "hard_rate": 0.218,
+      "hard_wilson_ci": [
+        0.1563,
+        0.2956
+      ],
+      "easy_surv": 42,
+      "easy_surv_rate": 0.7,
+      "easy_wilson_ci": [
+        0.5749,
+        0.801
+      ]
+    }
+  },
+  "pairwise_on_hard_and_easy": {
+    "fresh0_chunk0 vs postK_hold1": {
+      "hard_n11_both": 8,
+      "hard_exp_n11_indep": 5.59,
+      "hard_overlap_perm_p": 0.2843,
+      "hard_a_only_n10": 23,
+      "hard_b_only_n01": 16,
+      "mcnemar_exact_p": 0.336784,
+      "hard_union_rate": 0.3534,
+      "hard_indep_union_expected": 0.3715,
+      "easy_a_only_loss": 4,
+      "easy_both_succ": 20,
+      "easy_union_surv": 52
+    },
+    "fresh0_chunk0 vs postK_hold2": {
+      "hard_n11_both": 4,
+      "hard_exp_n11_indep": 5.36,
+      "hard_overlap_perm_p": 0.5937,
+      "hard_a_only_n10": 27,
+      "hard_b_only_n01": 19,
+      "mcnemar_exact_p": 0.301996,
+      "hard_union_rate": 0.3759,
+      "hard_indep_union_expected": 0.3657,
+      "easy_a_only_loss": 4,
+      "easy_both_succ": 20,
+      "easy_union_surv": 53
+    },
+    "fresh0_chunk0 vs postK_hold4": {
+      "hard_n11_both": 9,
+      "hard_exp_n11_indep": 6.76,
+      "hard_overlap_perm_p": 0.3199,
+      "hard_a_only_n10": 22,
+      "hard_b_only_n01": 20,
+      "mcnemar_exact_p": 0.877614,
+      "hard_union_rate": 0.3835,
+      "hard_indep_union_expected": 0.4003,
+      "easy_a_only_loss": 6,
+      "easy_both_succ": 18,
+      "easy_union_surv": 48
+    },
+    "postK_hold1 vs postK_hold2": {
+      "hard_n11_both": 12,
+      "hard_exp_n11_indep": 4.15,
+      "hard_overlap_perm_p": 5e-05,
+      "hard_a_only_n10": 12,
+      "hard_b_only_n01": 11,
+      "mcnemar_exact_p": 1.0,
+      "hard_union_rate": 0.2632,
+      "hard_indep_union_expected": 0.3222,
+      "easy_a_only_loss": 8,
+      "easy_both_succ": 40,
+      "easy_union_surv": 57
+    },
+    "postK_hold1 vs postK_hold4": {
+      "hard_n11_both": 12,
+      "hard_exp_n11_indep": 5.23,
+      "hard_overlap_perm_p": 0.0008,
+      "hard_a_only_n10": 12,
+      "hard_b_only_n01": 17,
+      "mcnemar_exact_p": 0.458258,
+      "hard_union_rate": 0.3083,
+      "hard_indep_union_expected": 0.3591,
+      "easy_a_only_loss": 12,
+      "easy_both_succ": 36,
+      "easy_union_surv": 54
+    },
+    "postK_hold2 vs postK_hold4": {
+      "hard_n11_both": 12,
+      "hard_exp_n11_indep": 5.02,
+      "hard_overlap_perm_p": 0.00015,
+      "hard_a_only_n10": 11,
+      "hard_b_only_n01": 17,
+      "mcnemar_exact_p": 0.344928,
+      "hard_union_rate": 0.3008,
+      "hard_indep_union_expected": 0.3533,
+      "easy_a_only_loss": 14,
+      "easy_both_succ": 35,
+      "easy_union_surv": 56
+    }
+  },
+  "m1c_full_gaussian_141seeds_x_32tries": {
+    "note": "unit = (policy_seed, ep_seed) pair per M1c run header (141 pairs, each exactly 32 tries)",
+    "n_pairs": 141,
+    "mean_per_try_rate": 0.2919,
+    "pass_at_k_frac_pairs_1plus_of_K": {
+      "1": 0.2979,
+      "2": 0.4823,
+      "4": 0.6312,
+      "8": 0.7589,
+      "16": 0.8794,
+      "32": 0.9433
+    },
+    "independent_bernoulli_approx_pass16_using_mean_p": 0.996,
+    "per_seed_try_rate_var_observed": 0.04397,
+    "within_binomial_var_estimate": 0.00526,
+    "overdispersion_ratio_obs_var_over_binom_var": 8.361,
+    "per_seed_32try_success_hist": {
+      "0/32": 8,
+      "1-4/32": 35,
+      "5-8/32": 32,
+      "9-16/32": 40,
+      ">16/32": 26
+    },
+    "corr(try0_success, mean_success_of_next31_tries)": 0.3652,
+    "pass16_if_try0_succeeds": 1.0,
+    "pass16_if_try0_fails": 0.8283
+  },
+  "train_ep_seed_uniqueness_verified": true,
+  "easy_mcnemar_fresh0_vs_hold4": {
+    "fresh0_only_succ": 6,
+    "hold4_only_succ": 24,
+    "exact_p": 0.001431
+  }
+}

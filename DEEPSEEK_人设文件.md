@@ -48,13 +48,12 @@
   → selection gap 是序列级现象。W2b verdict=fail（负结果，如实报告）。
 - **M3（gap_distill）W1/W2 已完成**，正式报告
   `m3_gap_distill_2026-12-10/M3_FINAL_REPORT.md`；W3 不进入。
-- **待导师决策**：A = 路线 A+ 论文 / B = 正方法 v2（comply 常开 + stuck 门控 steer +
-  序列级恢复，建议书 `dsrl/正方法v2立项建议书_2026-12-12.md`）。
+- **最新状态（2026-12-25，B 计划阶段）**：v2 Step4 fix1 与 Stage 1 / Stage 1b（OU 潜搜索）均按预注册为负结果；Stage 1b 0/3 过门已触发硬止损，永久放弃在线潜随机搜索冲 G2，sealed `81000–81199` 仍未触碰。主线转 B 计划（双瓶颈机制 + GateSearch 早判安全分流/FTI 降载 + 逐位协议/截断口径审计），详见 `dsrl/AGENTS.md`、`dsrl/数据更新记录_2026-12-25.md`、`dsrl/docs/IROS2027_POSITIONING_AND_GAP_PLAN_2026-12-24.md` §5 修订附则。
 
 关键目录：
 `m1_gate_2026-12-07/`（M1 全套）、`m2_steer_comply_2026-12-09/`（M2 pilot）、
 `m3_gap_distill_2026-12-10/`（W1/W2 + 正式报告 + 指纹表 + 审计存档）、
-`dsrl/数据更新记录_2026-12-12.md`（最新一日时间线与指纹）。
+`dsrl/数据更新记录_2026-12-25.md`（最新一日时间线）。
 
 ## 与 Kimi Code 的协作协议
 

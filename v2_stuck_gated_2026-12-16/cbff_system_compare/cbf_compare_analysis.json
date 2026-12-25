@@ -1,0 +1,319 @@
+{
+  "created": "2026-12-25 20:06:10",
+  "study_type": "confirmatory_pre_registered_system_boundary_comparison",
+  "seed_segment": "761600-761849 (offset_dx=+0.01, n=250, 50/ps)",
+  "dev_exposure_count": "0 new dev simulations (79500-79599 untouched by this study)",
+  "determinism_mode": "same_proc_cublas_locked",
+  "code_and_ckpt_sha256_16": {
+    "script": "a0575700dd0e9652",
+    "core": "4a52439a1dadbb34",
+    "analyze": "ff8a58be30885669",
+    "gate_clf": "01adb296e47f5134",
+    "ckpts": {
+      "base_seed1": "1c069f9ce7213ffb",
+      "cbf_seed1": "9b5e209afdbb98e9",
+      "base_seed2": "ac1cc6f3a1764534",
+      "cbf_seed2": "490e121940ec29b3",
+      "base_seed3": "1d0f1b580ea0ab91",
+      "cbf_seed3": "2e861c1137ac261d",
+      "base_seed4": "c3e2c8252357632e",
+      "cbf_seed4": "f3c764b61de2b6fe",
+      "base_seed5": "bd189bdce28e8952",
+      "cbf_seed5": "dff708e26a57a0c1"
+    }
+  },
+  "metric_scope": {
+    "primary": "succ_total (100 chunk latch), d_fti (pair diff), d_rate (oe_fti/duration N)",
+    "windows": "succ@60: first_succ_chunk<=60 (0-indexed); oe_ms_postK_peak: ci>=K=20",
+    "bonf": "primary family M=3 Bonferroni alpha=0.05/3 -> 98.333% CI [0.833%,99.167%]; head-to-head CBF-GS secondary uses ordinary 95% CI for branch ingredient",
+    "cfrc_ext_vs_oe_disclosure": "CBFRewardWrapper 训练惩罚读取夹爪 3 刚体(gripper0_eef/rightfinger/leftfinger)的 cfrc_ext 平动分量绝对值累加模长>400N 触发 -0.001*(F-400)^2；评测真值 oe_* 为 corrected EnvForceExtractor 的 obj×(peg∪env) 接触力 bulk 提取，口径不同"
+  },
+  "falsification_rule": {
+    "branch_inputs": {
+      "cbf_succ_adv_base": true,
+      "cbf_force_adv_base": true,
+      "gs_force_adv_base": true,
+      "cbf_lower_fti_rate_than_gs": false
+    },
+    "branch_assigned": "mixed_or_indeterminate_report_all_ci",
+    "wording": "结果落入预注册混合/未明确分档区间：不强行套叙事，如实报告全部配对 CI、条件转移表与按 5 策略簇分布，仅陈述区间估计直接支持的结论。",
+    "all_branches_pre_specified": {
+      "branchB_cbf_comprehensive_advantage": "CBF（力惩罚微调）在本协议下同时取得相对 baseline 的显著成功率提升与 FTI/力率双降载，且 FTI/力率优于 GateSearch 系统：若策略允许重训微调，训练期奖励塑形是本任务强效基线；GateSearch 定位须严格收束到权重不可重训/奖励不可改的黑盒场景。",
+      "branchA_success_vs_load_complementarity": "CBF 显著提升成功率但未显著双降载（FTI/力率未同时 CI<0），而 GateSearch 系统保持显著 FTI 与力率双降载：支撑“奖励塑形优化最终成败、推理期早判门控专注接触力负荷削减”的机制互补叙事。",
+      "branchC_cbf_succ_adv_not_replicated_gs_load_stable": "CBF 在 +10mm 新协议下未复现相对 baseline 的显著成功率优势，而 GateSearch 保持稳定 FTI/力率降载：支持训练期力惩罚效果随卡阻偏移工况变化，零重训推理期哨兵具跨工况稳健性。",
+      "mixed_or_indeterminate_report_all_ci": "结果落入预注册混合/未明确分档区间：不强行套叙事，如实报告全部配对 CI、条件转移表与按 5 策略簇分布，仅陈述区间估计直接支持的结论。"
+    }
+  },
+  "prereg_mtime_epoch": 1798190798.0103152,
+  "formal_meta_created_ts": 1798195313.5082355,
+  "prereg_unmodified_since_launch": true,
+  "prereg_before_formal_data": true,
+  "primary_bonf_ci_pct": [
+    0.833,
+    99.167
+  ],
+  "B": 10000,
+  "boot_seed": 20261223,
+  "systems": {
+    "System-Baseline": {
+      "n": 250,
+      "succ_total": 0.668,
+      "succ_at_60": 0.632,
+      "retention_on_baseline_easy_set": 1.0,
+      "fti_mean": 61.975,
+      "force_rate_mean_N": 3.5754,
+      "ms_peak_mean": 8.28,
+      "ms_postK_peak_mean": 7.938,
+      "duration_s_mean": 11.032
+    },
+    "System-GS": {
+      "n": 250,
+      "succ_total": 0.676,
+      "succ_at_60": 0.632,
+      "retention_on_baseline_easy_set": 1.0,
+      "fti_mean": 34.404,
+      "force_rate_mean_N": 2.2004,
+      "ms_peak_mean": 8.151,
+      "ms_postK_peak_mean": 7.786,
+      "duration_s_mean": 11.027
+    },
+    "System-CBF": {
+      "n": 250,
+      "succ_total": 0.76,
+      "succ_at_60": 0.736,
+      "retention_on_baseline_easy_set": 0.8383,
+      "fti_mean": 28.51,
+      "force_rate_mean_N": 2.0338,
+      "ms_peak_mean": 8.623,
+      "ms_postK_peak_mean": 7.915,
+      "duration_s_mean": 9.588
+    }
+  },
+  "comparisons": {
+    "d_succ_total_cbf_minus_base": {
+      "pt": 0.092,
+      "bonf_ci": [
+        0.008,
+        0.176
+      ],
+      "ci95": [
+        0.024,
+        0.16
+      ]
+    },
+    "d_succ_at60_cbf_minus_base": {
+      "pt": 0.104,
+      "bonf_ci": [
+        0.02,
+        0.1867
+      ],
+      "ci95": [
+        0.0359,
+        0.172
+      ]
+    },
+    "d_fti_cbf_minus_base": {
+      "pt": -33.4645,
+      "bonf_ci": [
+        -58.6216,
+        -10.256
+      ],
+      "ci95": [
+        -53.7981,
+        -14.175
+      ]
+    },
+    "d_rate_cbf_minus_base": {
+      "pt": -1.5416,
+      "bonf_ci": [
+        -2.7867,
+        -0.3695
+      ],
+      "ci95": [
+        -2.5522,
+        -0.5759
+      ]
+    },
+    "d_ms_total_cbf_minus_base": {
+      "pt": 0.3429,
+      "bonf_ci": [
+        -0.8905,
+        1.4653
+      ],
+      "ci95": [
+        -0.6497,
+        1.283
+      ]
+    },
+    "d_ms_postK_cbf_minus_base": {
+      "pt": -0.0232,
+      "bonf_ci": [
+        -1.317,
+        1.1417
+      ],
+      "ci95": [
+        -1.034,
+        0.9539
+      ]
+    },
+    "d_succ_total_gs_minus_base": {
+      "pt": 0.008,
+      "bonf_ci": [
+        0.0,
+        0.024
+      ],
+      "ci95": [
+        0.0,
+        0.02
+      ]
+    },
+    "d_succ_at60_gs_minus_base": {
+      "pt": 0.0,
+      "bonf_ci": [
+        0.0,
+        0.0
+      ],
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "d_fti_gs_minus_base": {
+      "pt": -27.5709,
+      "bonf_ci": [
+        -47.0488,
+        -11.5014
+      ],
+      "ci95": [
+        -43.0526,
+        -14.1985
+      ]
+    },
+    "d_rate_gs_minus_base": {
+      "pt": -1.375,
+      "bonf_ci": [
+        -2.3488,
+        -0.573
+      ],
+      "ci95": [
+        -2.1473,
+        -0.7048
+      ]
+    },
+    "d_ms_postK_gs_minus_base": {
+      "pt": -0.1526,
+      "bonf_ci": [
+        -0.6265,
+        0.263
+      ],
+      "ci95": [
+        -0.5345,
+        0.1963
+      ]
+    },
+    "d_succ_total_cbf_minus_gs": {
+      "pt": 0.084,
+      "bonf_ci": [
+        0.0013,
+        0.168
+      ],
+      "ci95": [
+        0.016,
+        0.152
+      ]
+    },
+    "d_fti_cbf_minus_gs": {
+      "pt": -5.8935,
+      "bonf_ci": [
+        -20.7358,
+        8.8234
+      ],
+      "ci95": [
+        -17.7549,
+        6.3408
+      ]
+    },
+    "d_rate_cbf_minus_gs": {
+      "pt": -0.1666,
+      "bonf_ci": [
+        -0.9301,
+        0.591
+      ],
+      "ci95": [
+        -0.7808,
+        0.4605
+      ]
+    }
+  },
+  "gate_descriptive": {
+    "n_flagged": 52,
+    "n_flag_hard": 50,
+    "n_flag_easy": 2,
+    "hard_recall_flagged": 0.6024,
+    "easy_fpr_flagged": 0.012,
+    "gs_unflagged_bitwise_mismatch_count": 0,
+    "max_preK_z_diff": 0.0
+  },
+  "transition_by_gs_flag_and_base_outcome": {
+    "gs_flag=False_base_succ=False": {
+      "n": 33,
+      "gs_succ": 0,
+      "cbf_succ": 23,
+      "gs_rate": 0.0,
+      "cbf_rate": 0.697,
+      "mean_cbf_minus_gs_succ": 0.697
+    },
+    "gs_flag=False_base_succ=True": {
+      "n": 165,
+      "gs_succ": 165,
+      "cbf_succ": 139,
+      "gs_rate": 1.0,
+      "cbf_rate": 0.8424,
+      "mean_cbf_minus_gs_succ": -0.1576
+    },
+    "gs_flag=True_base_succ=False": {
+      "n": 50,
+      "gs_succ": 2,
+      "cbf_succ": 27,
+      "gs_rate": 0.04,
+      "cbf_rate": 0.54,
+      "mean_cbf_minus_gs_succ": 0.5
+    },
+    "gs_flag=True_base_succ=True": {
+      "n": 2,
+      "gs_succ": 2,
+      "cbf_succ": 1,
+      "gs_rate": 1.0,
+      "cbf_rate": 0.5,
+      "mean_cbf_minus_gs_succ": -0.5
+    }
+  },
+  "per_policy_seed_succ_descriptive": {
+    "1": {
+      "System-Baseline": 0.7,
+      "System-GS": 0.7,
+      "System-CBF": 0.8
+    },
+    "2": {
+      "System-Baseline": 0.42,
+      "System-GS": 0.44,
+      "System-CBF": 0.76
+    },
+    "3": {
+      "System-Baseline": 0.74,
+      "System-GS": 0.76,
+      "System-CBF": 0.78
+    },
+    "4": {
+      "System-Baseline": 0.78,
+      "System-GS": 0.78,
+      "System-CBF": 0.72
+    },
+    "5": {
+      "System-Baseline": 0.7,
+      "System-GS": 0.7,
+      "System-CBF": 0.74
+    }
+  },
+  "sealed_segment": "81000-81199 UNTOUCHED"
+}

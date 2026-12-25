@@ -1,0 +1,64 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /data/miniconda/envs/dsrl/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Created environment with name NutAssemblySquare
+Action size is 7
+[study states 1/193] seed=760001 label_hard=True p_oof=0.261 elapsed=29s max_replay_zdiff=0.00e+00
+[study states 2/193] seed=760002 label_hard=True p_oof=0.989 elapsed=60s max_replay_zdiff=0.00e+00
+[study states 5/193] seed=760019 label_hard=True p_oof=0.022 elapsed=139s max_replay_zdiff=0.00e+00
+[study states 10/193] seed=760036 label_hard=True p_oof=0.953 elapsed=277s max_replay_zdiff=0.00e+00
+[study states 15/193] seed=760048 label_hard=True p_oof=0.774 elapsed=393s max_replay_zdiff=0.00e+00
+[study states 20/193] seed=760070 label_hard=True p_oof=0.974 elapsed=534s max_replay_zdiff=0.00e+00
+[study states 25/193] seed=760082 label_hard=True p_oof=0.551 elapsed=674s max_replay_zdiff=0.00e+00
+[study states 30/193] seed=760093 label_hard=True p_oof=0.986 elapsed=824s max_replay_zdiff=0.00e+00
+[study states 35/193] seed=760110 label_hard=True p_oof=0.997 elapsed=977s max_replay_zdiff=0.00e+00
+[study states 40/193] seed=760159 label_hard=True p_oof=0.602 elapsed=1129s max_replay_zdiff=0.00e+00
+[study states 45/193] seed=760186 label_hard=True p_oof=0.322 elapsed=1278s max_replay_zdiff=0.00e+00
+[study states 50/193] seed=760207 label_hard=True p_oof=0.641 elapsed=1430s max_replay_zdiff=0.00e+00
+[study states 55/193] seed=760220 label_hard=True p_oof=0.978 elapsed=1586s max_replay_zdiff=0.00e+00
+[study states 60/193] seed=760240 label_hard=True p_oof=0.868 elapsed=1742s max_replay_zdiff=0.00e+00
+[study states 65/193] seed=760249 label_hard=True p_oof=0.991 elapsed=1897s max_replay_zdiff=0.00e+00
+[study states 70/193] seed=760273 label_hard=True p_oof=0.058 elapsed=2023s max_replay_zdiff=0.00e+00
+[study states 75/193] seed=760292 label_hard=True p_oof=0.860 elapsed=2183s max_replay_zdiff=0.00e+00
+[study states 80/193] seed=760306 label_hard=True p_oof=0.863 elapsed=2339s max_replay_zdiff=0.00e+00
+[study states 85/193] seed=760332 label_hard=True p_oof=0.031 elapsed=2483s max_replay_zdiff=0.00e+00
+[study states 90/193] seed=760341 label_hard=True p_oof=0.985 elapsed=2632s max_replay_zdiff=0.00e+00
+[study states 95/193] seed=760370 label_hard=True p_oof=0.243 elapsed=2788s max_replay_zdiff=0.00e+00
+[study states 100/193] seed=760378 label_hard=True p_oof=0.216 elapsed=2925s max_replay_zdiff=0.00e+00
+[study states 105/193] seed=760404 label_hard=True p_oof=0.984 elapsed=3031s max_replay_zdiff=0.00e+00
+[study states 110/193] seed=760421 label_hard=True p_oof=0.997 elapsed=3178s max_replay_zdiff=0.00e+00
+[study states 115/193] seed=760429 label_hard=True p_oof=0.833 elapsed=3330s max_replay_zdiff=0.00e+00
+[study states 120/193] seed=760445 label_hard=True p_oof=0.959 elapsed=3457s max_replay_zdiff=0.00e+00
+[study states 125/193] seed=760472 label_hard=True p_oof=0.025 elapsed=3582s max_replay_zdiff=0.00e+00
+[study states 130/193] seed=760491 label_hard=True p_oof=0.671 elapsed=3715s max_replay_zdiff=0.00e+00
+[study states 135/193] seed=760005 label_hard=False p_oof=0.012 elapsed=3824s max_replay_zdiff=0.00e+00
+[study states 140/193] seed=760040 label_hard=False p_oof=0.003 elapsed=3896s max_replay_zdiff=0.00e+00
+[study states 145/193] seed=760073 label_hard=False p_oof=0.059 elapsed=3996s max_replay_zdiff=0.00e+00
+[study states 150/193] seed=760131 label_hard=False p_oof=0.024 elapsed=4092s max_replay_zdiff=0.00e+00
+[study states 155/193] seed=760168 label_hard=False p_oof=0.047 elapsed=4160s max_replay_zdiff=0.00e+00
+[study states 160/193] seed=760195 label_hard=False p_oof=0.009 elapsed=4216s max_replay_zdiff=0.00e+00
+[study states 165/193] seed=760224 label_hard=False p_oof=0.068 elapsed=4290s max_replay_zdiff=0.00e+00
+[study states 170/193] seed=760293 label_hard=False p_oof=0.033 elapsed=4367s max_replay_zdiff=0.00e+00
+[study states 175/193] seed=760351 label_hard=False p_oof=0.013 elapsed=4407s max_replay_zdiff=0.00e+00
+[study states 180/193] seed=760361 label_hard=False p_oof=0.018 elapsed=4493s max_replay_zdiff=0.00e+00
+[study states 185/193] seed=760407 label_hard=False p_oof=0.106 elapsed=4559s max_replay_zdiff=0.00e+00
+[study states 190/193] seed=760454 label_hard=False p_oof=0.979 elapsed=4636s max_replay_zdiff=0.00e+00
+SEARCH_STUDY_DONE
+{
+  "selection_tier": "tierA_easy>=0.94",
+  "safety_subpool_used": true,
+  "selected": {
+    "hold": 4,
+    "K": 20,
+    "tau": 0.95,
+    "reg": 0.01
+  },
+  "n_states_used": 193,
+  "n_easy_states": 60,
+  "n_hard_states": 133,
+  "n_points_hard_ge_025": 0,
+  "n_points_hard25_and_easy92": 0
+}
+selected_metrics: {"hold": 4, "tau": 0.95, "K": 20, "easy_ret": 0.9833, "easy_ret_wilson_ci": [0.9114, 0.9971], "hard_rec": 0.0226, "hard_succ": 3, "n_hard": 133, "n_flag": 29, "n_flag_hard": 27, "n_flag_easy": 2, "d_fti_mean": -21.041, "d_fti_ci": [-36.264, -8.673], "d_ms_mean": -0.321, "d_ms_ci": [-0.698, -0.009]}
+per_hold_best_at_easy92: {"1": {"hold": 1, "tau": 0.3, "K": 20, "easy_ret": 0.9333, "easy_ret_wilson_ci": [0.8407, 0.9738], "hard_rec": 0.1128, "hard_succ": 15, "n_hard": 133, "n_flag": 112, "n_flag_hard": 103, "n_flag_easy": 9, "d_fti_mean": -48.731, "d_fti_ci": [-69.379, -30.093], "d_ms_mean": -0.365, "d_ms_ci": [-1.153, 0.4]}, "2": {"hold": 2, "tau": 0.25, "K": 20, "easy_ret": 0.95, "easy_ret_wilson_ci": [0.863, 0.9829], "hard_rec": 0.1053, "hard_succ": 14, "n_hard": 133, "n_flag": 116, "n_flag_hard": 105, "n_flag_easy": 11, "d_fti_mean": -50.031, "d_fti_ci": [-70.479, -31.629], "d_ms_mean": -0.422, "d_ms_ci": [-1.26, 0.375]}, "4": {"hold": 4, "tau": 0.3, "K": 20, "easy_ret": 0.95, "easy_ret_wilson_ci": [0.863, 0.9829], "hard_rec": 0.1203, "hard_succ": 16, "n_hard": 133, "n_flag": 112, "n_flag_hard": 103, "n_flag_easy": 9, "d_fti_mean": -46.746, "d_fti_ci": [-67.054, -28.785], "d_ms_mean": -0.221, "d_ms_ci": [-0.992, 0.525]}}
+STUDY_ANALYZE_DONE

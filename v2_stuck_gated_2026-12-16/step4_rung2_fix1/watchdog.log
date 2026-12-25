@@ -1,0 +1,11 @@
+[12-24 16:31:08] 看门狗启动 pid=5140 sid=5140 outdir=/data/coding/dsrl/v2_stuck_gated_2026-12-16/step4_rung2_fix1 train_pid_arg=4872 early_stop=-1.0 global_hours=0.0
+[12-24 17:01:09] 心跳: train_pid=4872 done=False iter=9 succ200=0.205
+[12-24 17:31:10] 心跳: train_pid=4872 done=False iter=18 succ200=0.2
+[12-24 18:01:12] 心跳: train_pid=4872 done=False iter=28 succ200=0.235
+[12-24 18:31:13] 心跳: train_pid=4872 done=False iter=37 succ200=0.2
+[12-24 19:01:15] 心跳: train_pid=4872 done=False iter=46 succ200=0.265
+[12-24 19:12:15] 检测到 TRAIN_DONE，进入完成接力（60s 宽限等待人工接管）
+[12-24 19:13:15] 启动自动评估：eval_step4.py --ckpt /data/coding/dsrl/v2_stuck_gated_2026-12-16/step4_rung2_fix1/ckpt_latest.pt (79500-79599, tag='')
+[12-24 19:25:22] 评估结束，jsonl 行数=100
+[12-24 19:25:22] 启动分析：analyze_step4.py
+[12-24 19:25:23] 分析完成 -> STEP4_AUTO_SUMMARY.md
