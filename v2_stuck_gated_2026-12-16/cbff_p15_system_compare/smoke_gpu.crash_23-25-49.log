@@ -1,0 +1,13 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /data/miniconda/envs/dsrl/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Traceback (most recent call last):
+  File "/data/coding/dsrl/v2_stuck_gated_2026-12-16/cbff_p15_system_compare/eval_cbf_p15.py", line 325, in <module>
+    main()
+  File "/data/coding/dsrl/v2_stuck_gated_2026-12-16/cbff_p15_system_compare/eval_cbf_p15.py", line 204, in main
+    core_sha = sha256_16(os.path.join(HERE, "cbf_compare_core.py"))
+  File "/data/coding/dsrl/v2_stuck_gated_2026-12-16/cbff_p15_system_compare/eval_cbf_p15.py", line 66, in sha256_16
+    return sha256_full(p)[:16]
+  File "/data/coding/dsrl/v2_stuck_gated_2026-12-16/cbff_p15_system_compare/eval_cbf_p15.py", line 59, in sha256_full
+    with open(p, "rb") as f:
+FileNotFoundError: [Errno 2] No such file or directory: '/data/coding/dsrl/v2_stuck_gated_2026-12-16/cbff_p15_system_compare/cbf_compare_core.py'

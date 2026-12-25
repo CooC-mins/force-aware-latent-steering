@@ -1,6 +1,6 @@
 # 主主张–证据台账（脚本由 CLAIMS_LEDGER.csv 自动生成，禁止手改数字）
 
-> 生成时间：2026-12-25 23:10:54；状态定义：`confirmatory_pass`（预注册门通过）、`confirmatory_fail`（预注册门未过/负结果）、`exploratory`（事后探索/描述分析，不作确证门）、`confirmatory_branch_mixed`（预注册边界比较落入事先写死的混合分支）、`quarantined`（实现/测量/口径缺陷已隔离废止的结论）。
+> 生成时间：2026-12-25 23:42:30；状态定义：`confirmatory_pass`（预注册门通过）、`confirmatory_fail`（预注册门未过/负结果）、`exploratory`（事后探索/描述分析，不作确证门）、`confirmatory_branch_mixed`（预注册边界比较落入事先写死的混合分支）、`quarantined`（实现/测量/口径缺陷已隔离废止的结论）。
 
 | claim_id | status | 数据 sha256 前16 | 时间关系 | 主张简述 | 允许口径 | 严禁口径 |
 |---|---|---|---|---|---|---|
@@ -24,3 +24,4 @@
 | `EXP1_OFFSET_GEN_PASS` | `confirmatory_pass` | `c06ea6992867e661` | `prereg_before_data` | 实验① Gap2 偏移泛化预注册 IUT 主门 PASS：+5/+15mm 冻结分类器两档 easy 保留 1.000/0.964、ΔFTI Bonf97.5 CI [-15.31,-1.69]/[-21.67,-1.43] 与力率 CI 均<0；未标记逐位 I=0 违例 0 | 零重训安全分流+FTI降载模块在 +5/+15mm 新扩展段（各 n=200）均达预注册主安全门；同时披露 post-K 峰值 CI 跨0（iut_secondary_pass_with_postK_ms=False），只说降力负荷/FTI与保护 easy，不说降瞬时峰值力或涨成功率 | 宣称门控提升成功率（0.775->0.785 / 0.695->0.685 属噪声描述）或显著降低峰值接触力；掩盖 Q8 的 PREREG mtime 编辑记录 |
 | `CBF_SYSTEM_COMPARE_MIXED` | `confirmatory_branch_mixed` | `03a5f826bf668c30` | `prereg_before_data` | CBF 三系统对照（+10mm 新段 n=250，预注册）：CBF 权重提升总成功（0.668->0.760，Δ+9.2pp [0.8,17.6]）且 CBF 与 GS 均显著降 FTI/力率；但 CBF vs GS 的 FTI/力率 CI 跨0，且 CBF 的 baseline easy 保留仅 0.838（GS 为 1.0）→ 按预注册落入混合档 | 明确两系统都能显著降 FTI/力负荷；训练期力惩罚微调（CBF）能大幅改 hard（在 baseline 失败 83 局上 CBF 救回 50 局，GS 后段搜索仅救 2 局），代价是改坏 ~16% baseline easy；GS 门控优势是零重训、未标记 I=0 与 easy 保留 100%，头对头 FTI 差未达显著。各口径必注明 cfrc_ext 与 oe_* 不同及预注册落入 mixed 档 | 把落入 mixed 的结果包装成‘GS 全面优于 CBF’或‘CBF 全面碾压 GS’；忽略 CBF easy 保留 0.838 而只吹 +9.2pp 成功率 |
 | `WRIST_GAP3_BOTH_PASS` | `confirmatory_pass` | `562295818bb0614e` | `prereg_before_data` | Gap 3 腕力传感非理想消融（+10mm 新段 n=200）预注册 R1c 与 R2 双双过主门：R1c easy 0.9648/ΔFTI -11.88 [-24.32,-2.49]，R2 easy 0.9789/ΔFTI -14.65 [-27.46,-4.62]，力率 CI 均<0，未标记 I=0 违例 0 | 仅主张在门控特征输入端引入修正后腕力模型（残余零偏0.8N+噪声0.5N+50ms延迟）时，R1c 仿射校准免重训或 R2 腕力重训均保住 easy 并显著降 FTI/力负荷；相对 Exact-GS 的 ΔFTI 95% CI 跨0（衰减很小）；如实披露导纳输入保持 exact 的单变量范围及 post-K 峰值 CI 跨0 | 把结论外推为导纳控制器本身在腕力误差下也已验证；宣称降低瞬时峰值力或把 R2 succ 0.720 说成过成功率门；忽略 cfrc/腕力与 oe 口径差异 |
+| `P2_CLUSTER_AUDIT` | `exploratory` | `d1cb286881384988` | `prereg_before_data` | 事后簇分层核查（纯 CPU 冻结数据）：Gap3 Exact-GS/R1c/R2 均 5/5 底座簇 easy>=0.92 且 5/5 簇平均 ΔFTI<0；Exp① +5/+15mm easy 门 5/5 簇过，但平均 ΔFTI 各有 1 簇微正（+1.89/+0.34） | 事后描述性异质性佐证：腕力消融 PASS 非单簇驱动；偏移 PASS 的 easy 保护簇间一致、FTI 降载幅度有簇间差异（4/5 簇负）——必须如实同时披露，不做单簇显著推断 | 把事后簇核查包装成预注册逐簇通过门；隐瞒偏移 FTI 在 ps=5(+5mm) 或 ps=4(+15mm) 微正的现象 |

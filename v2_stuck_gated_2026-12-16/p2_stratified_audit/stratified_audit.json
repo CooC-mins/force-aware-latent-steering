@@ -1,0 +1,253 @@
+{
+  "note": "post-hoc descriptive 5-policy-seed cluster heterogeneity audit of frozen PASS results; NOT confirmatory per-cluster gates",
+  "exp1_offset": {
+    "OFF_P5": {
+      "per_ps": {
+        "1": {
+          "easy_ret": 1.0,
+          "easy_pair": "34/34",
+          "mean_d_fti": -7.332,
+          "mean_d_rate": -0.357,
+          "n_flag": 3
+        },
+        "2": {
+          "easy_ret": 1.0,
+          "easy_pair": "24/24",
+          "mean_d_fti": -22.163,
+          "mean_d_rate": -1.108,
+          "n_flag": 10
+        },
+        "3": {
+          "easy_ret": 1.0,
+          "easy_pair": "29/29",
+          "mean_d_fti": -1.932,
+          "mean_d_rate": -0.087,
+          "n_flag": 5
+        },
+        "4": {
+          "easy_ret": 1.0,
+          "easy_pair": "36/36",
+          "mean_d_fti": -10.343,
+          "mean_d_rate": -0.517,
+          "n_flag": 3
+        },
+        "5": {
+          "easy_ret": 1.0,
+          "easy_pair": "32/32",
+          "mean_d_fti": 1.894,
+          "mean_d_rate": 0.169,
+          "n_flag": 7
+        }
+      },
+      "cluster_ranges": {
+        "easy_ret": {
+          "min": 1.0,
+          "median": 1.0,
+          "max": 1.0
+        },
+        "mean_d_fti": {
+          "min": -22.163,
+          "median": -7.332,
+          "max": 1.894
+        },
+        "mean_d_rate": {
+          "min": -1.108,
+          "median": -0.357,
+          "max": 0.169
+        }
+      },
+      "n_ps_with_easy_ret_ge_092": 5,
+      "n_ps_with_mean_d_fti_neg": 4
+    },
+    "OFF_P15": {
+      "per_ps": {
+        "1": {
+          "easy_ret": 0.9667,
+          "easy_pair": "29/30",
+          "mean_d_fti": -11.941,
+          "mean_d_rate": -0.587,
+          "n_flag": 10
+        },
+        "2": {
+          "easy_ret": 0.9474,
+          "easy_pair": "18/19",
+          "mean_d_fti": -19.137,
+          "mean_d_rate": -0.839,
+          "n_flag": 10
+        },
+        "3": {
+          "easy_ret": 0.9643,
+          "easy_pair": "27/28",
+          "mean_d_fti": -13.213,
+          "mean_d_rate": -0.815,
+          "n_flag": 8
+        },
+        "4": {
+          "easy_ret": 0.9412,
+          "easy_pair": "32/34",
+          "mean_d_fti": 0.338,
+          "mean_d_rate": -0.044,
+          "n_flag": 5
+        },
+        "5": {
+          "easy_ret": 1.0,
+          "easy_pair": "28/28",
+          "mean_d_fti": -9.024,
+          "mean_d_rate": -0.451,
+          "n_flag": 6
+        }
+      },
+      "cluster_ranges": {
+        "easy_ret": {
+          "min": 0.9412,
+          "median": 0.9643,
+          "max": 1.0
+        },
+        "mean_d_fti": {
+          "min": -19.137,
+          "median": -11.941,
+          "max": 0.338
+        },
+        "mean_d_rate": {
+          "min": -0.839,
+          "median": -0.587,
+          "max": -0.044
+        }
+      },
+      "n_ps_with_easy_ret_ge_092": 5,
+      "n_ps_with_mean_d_fti_neg": 4
+    }
+  },
+  "gap3_wrist": {
+    "Exact-GS": {
+      "per_ps": {
+        "1": {
+          "easy_ret": 1.0,
+          "easy_pair": "29/29",
+          "mean_d_fti": -36.719
+        },
+        "2": {
+          "easy_ret": 0.9643,
+          "easy_pair": "27/28",
+          "mean_d_fti": -10.782
+        },
+        "3": {
+          "easy_ret": 0.931,
+          "easy_pair": "27/29",
+          "mean_d_fti": -0.661
+        },
+        "4": {
+          "easy_ret": 1.0,
+          "easy_pair": "28/28",
+          "mean_d_fti": -11.544
+        },
+        "5": {
+          "easy_ret": 0.9286,
+          "easy_pair": "26/28",
+          "mean_d_fti": -5.041
+        }
+      },
+      "cluster_ranges": {
+        "easy_ret": {
+          "min": 0.9286,
+          "median": 0.9643,
+          "max": 1.0
+        },
+        "mean_d_fti": {
+          "min": -36.719,
+          "median": -10.782,
+          "max": -0.661
+        }
+      },
+      "n_ps_with_easy_ret_ge_092": 5,
+      "n_ps_with_mean_d_fti_neg": 5
+    },
+    "R1c": {
+      "per_ps": {
+        "1": {
+          "easy_ret": 1.0,
+          "easy_pair": "29/29",
+          "mean_d_fti": -36.867
+        },
+        "2": {
+          "easy_ret": 0.9643,
+          "easy_pair": "27/28",
+          "mean_d_fti": -11.685
+        },
+        "3": {
+          "easy_ret": 0.931,
+          "easy_pair": "27/29",
+          "mean_d_fti": -0.771
+        },
+        "4": {
+          "easy_ret": 1.0,
+          "easy_pair": "28/28",
+          "mean_d_fti": -9.425
+        },
+        "5": {
+          "easy_ret": 0.9286,
+          "easy_pair": "26/28",
+          "mean_d_fti": -0.637
+        }
+      },
+      "cluster_ranges": {
+        "easy_ret": {
+          "min": 0.9286,
+          "median": 0.9643,
+          "max": 1.0
+        },
+        "mean_d_fti": {
+          "min": -36.867,
+          "median": -9.425,
+          "max": -0.637
+        }
+      },
+      "n_ps_with_easy_ret_ge_092": 5,
+      "n_ps_with_mean_d_fti_neg": 5
+    },
+    "R2": {
+      "per_ps": {
+        "1": {
+          "easy_ret": 1.0,
+          "easy_pair": "29/29",
+          "mean_d_fti": -36.867
+        },
+        "2": {
+          "easy_ret": 1.0,
+          "easy_pair": "28/28",
+          "mean_d_fti": -15.788
+        },
+        "3": {
+          "easy_ret": 0.9655,
+          "easy_pair": "28/29",
+          "mean_d_fti": -0.828
+        },
+        "4": {
+          "easy_ret": 1.0,
+          "easy_pair": "28/28",
+          "mean_d_fti": -11.544
+        },
+        "5": {
+          "easy_ret": 0.9286,
+          "easy_pair": "26/28",
+          "mean_d_fti": -8.235
+        }
+      },
+      "cluster_ranges": {
+        "easy_ret": {
+          "min": 0.9286,
+          "median": 1.0,
+          "max": 1.0
+        },
+        "mean_d_fti": {
+          "min": -36.867,
+          "median": -11.544,
+          "max": -0.828
+        }
+      },
+      "n_ps_with_easy_ret_ge_092": 5,
+      "n_ps_with_mean_d_fti_neg": 5
+    }
+  },
+  "sealed_segment": "81000-81199 UNTOUCHED"
+}

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25 23:10:54",
+  "updated": "2026-12-25 23:42:30",
   "seed_blocks": [
     {
       "name": "formal_reeval_0mm",
@@ -54,6 +54,18 @@
       "range": "761600-761849",
       "status": "used_prereg_cbf_done_mixed",
       "note": "CBF 三系统对照已完成（20:06），PREREG mtime 全程未变，落入预注册混合分支"
+    },
+    {
+      "name": "cbff_p15_strong_offset",
+      "range": "762000-762249",
+      "status": "in_use_prereg_cbf_p15",
+      "note": "强卡阻 +15mm CBF 三系统对照，PREREG 23:25:49 冻结 + Amendment 01（0 数据冒烟路径修复），正式在跑"
+    },
+    {
+      "name": "admitgate_block",
+      "range": "762400-762649",
+      "status": "reserved_prereg_admitgate_frozen",
+      "note": "AdmitGate 去随机 w 消融预注册段（+10mm，n=250），PREREG 23:41:57 冻结，时间安全门排队"
     }
   ],
   "dev_exposure_log": {

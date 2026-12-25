@@ -1,22 +1,22 @@
 {
-  "created": "2026-12-25 23:10:54",
+  "created": "2026-12-25 23:42:30",
   "root": "/data/coding/dsrl",
   "files": {
     "AGENTS.md": {
-      "sha256": "8bf02b56304ff849b2b89eaa7cf3e6157d25e9804c8d9d5463780f3e653721bf",
-      "size": 17358
+      "sha256": "a6ec2ecde5cf3ba339ef0b3d6f27655d018c91ad8049f6ebbc59b0c24ca1114d",
+      "size": 19207
     },
     "\u6570\u636e\u66f4\u65b0\u8bb0\u5f55_2026-12-24.md": {
       "sha256": "89eb2e80ed1cfdd57fa56d7617f552d55105d8966189daf89a7a15fcbd8d6b4c",
       "size": 4619
     },
     "\u6570\u636e\u66f4\u65b0\u8bb0\u5f55_2026-12-25.md": {
-      "sha256": "1d54bb27606387b56808cf8a45060d496ef7ff5ff868300b094a911bfcf1e41e",
-      "size": 18427
+      "sha256": "80009b58cf6f8ba9b491c7559e1cfa2687dce88afff60da6e0f6ebd30ec5e4ec",
+      "size": 22352
     },
     "docs/IROS2027_POSITIONING_AND_GAP_PLAN_2026-12-24.md": {
-      "sha256": "ca8f2d2d4f93cbca6546690f0d1a7544344b11348b07149f466073f3241cc38c",
-      "size": 20127
+      "sha256": "85b9d966d610a1cd5158da6123a5d46dcbab5f60b41f84fc8a5e078839cbd1f6",
+      "size": 24724
     },
     "final_experiment_data_report_2026-12-06/00_FORCE_MEASUREMENT_WARNING.md": {
       "sha256": "d2c7e141631b756c8e3bb0f65efe6434051af7effb06df8f93dc288eb3c886c3",
@@ -205,6 +205,62 @@
     "v2_stuck_gated_2026-12-16/gap3_wrist_ft/SMOKE_AND_LAUNCH_RECORD.md": {
       "sha256": "aed4ad4d4f9c0add9a6fe1dbaf0e0641887329caa88db44c5b52d531332e5ec8",
       "size": 640
+    },
+    "v2_stuck_gated_2026-12-16/cbff_p15_system_compare/PREREG_CBF_P15.md": {
+      "sha256": "e1bf1737233f05401f0311cd152984379da93a40a6bc22f7470b3b9d3a68dd42",
+      "size": 8559
+    },
+    "v2_stuck_gated_2026-12-16/cbff_p15_system_compare/PREREG_AMENDMENT_01.md": {
+      "sha256": "6374ee4576a667ce5b4cc0a343b7538df17ab9f14eb73b387b125bdc0d0acd57",
+      "size": 1586
+    },
+    "v2_stuck_gated_2026-12-16/cbff_p15_system_compare/eval_cbf_p15.py": {
+      "sha256": "9d5f59f9ccbaccb287c7e3f2976656424f8dc50c926ab2bbbfce323e628b7c97",
+      "size": 15864
+    },
+    "v2_stuck_gated_2026-12-16/cbff_p15_system_compare/cbf_p15_core.py": {
+      "sha256": "522005df4cc8b86ed1243666703dff7717fa77c64ab002b830526d088ef9ad42",
+      "size": 3152
+    },
+    "v2_stuck_gated_2026-12-16/cbff_p15_system_compare/analyze_cbf_p15.py": {
+      "sha256": "2103866270bab058f21ca52782529fa18b4e209b6474d1196a35c741ede06646",
+      "size": 16801
+    },
+    "v2_stuck_gated_2026-12-16/bplan_figures/make_bplan_figures.py": {
+      "sha256": "7770a96ec24f60d5481222a0f7e5ae3a7c4c0f3b2cab7f8a786863ecf65a5dba",
+      "size": 10050
+    },
+    "v2_stuck_gated_2026-12-16/bplan_figures/FIGURES_INDEX.md": {
+      "sha256": "07fef6d9eacf17ed52d1e2cde915761185b5b0e0193cf7d24cda06a5809fff59",
+      "size": 878
+    },
+    "v2_stuck_gated_2026-12-16/admitgate_ablation/PREREG_ADMITGATE.md": {
+      "sha256": "4e30ee0eefb3c8cee36020db3b6a3836ed6a9f344e4f80ebf82f4849b6db03ca",
+      "size": 10388
+    },
+    "v2_stuck_gated_2026-12-16/admitgate_ablation/eval_admitgate.py": {
+      "sha256": "c9bf6015272ba79752a952396d957d9d96e3103cac55b27fb113fed147361e4a",
+      "size": 15801
+    },
+    "v2_stuck_gated_2026-12-16/admitgate_ablation/admitgate_core.py": {
+      "sha256": "6569aab2553e689f333a8fa2c578085cc45f83ba0d8c022f2ce5569b6f211a33",
+      "size": 1698
+    },
+    "v2_stuck_gated_2026-12-16/admitgate_ablation/analyze_admitgate.py": {
+      "sha256": "84adcb3519e65098ea4122a1acf0acfdc351aa4c8813a6b998b9aa34a551d94d",
+      "size": 11667
+    },
+    "v2_stuck_gated_2026-12-16/p2_stratified_audit/run_stratified_audit.py": {
+      "sha256": "9e14769220814103a5b59f12e4b523221c04ab979c7c57701357cb4eea85c5ff",
+      "size": 3929
+    },
+    "v2_stuck_gated_2026-12-16/p2_stratified_audit/stratified_audit.json": {
+      "sha256": "d1cb286881384988f5887ece2e929b430e4888b887b6215bf7246560a41af1a7",
+      "size": 5832
+    },
+    "v2_stuck_gated_2026-12-16/bplan_offline_analysis/gemini_synthesis_review.md": {
+      "sha256": "daa632278c624995a3c6127290430a352ee1a32d61817d0b9a815917602c4ffa",
+      "size": 10498
     }
   }
 }

@@ -92,6 +92,9 @@ CLAIMS_SPEC = [
     ("WRIST_GAP3_BOTH_PASS", "confirmatory_pass", "Gap 3 腕力传感非理想消融（+10mm 新段 n=200）预注册 R1c 与 R2 双双过主门：R1c easy 0.9648/ΔFTI -11.88 [-24.32,-2.49]，R2 easy 0.9789/ΔFTI -14.65 [-27.46,-4.62]，力率 CI 均<0，未标记 I=0 违例 0",
      f"{V2}/gap3_wrist_ft/PREREG_WRIST.md", f"{V2}/gap3_wrist_ft/wrist_analysis.json",
      "仅主张在门控特征输入端引入修正后腕力模型（残余零偏0.8N+噪声0.5N+50ms延迟）时，R1c 仿射校准免重训或 R2 腕力重训均保住 easy 并显著降 FTI/力负荷；相对 Exact-GS 的 ΔFTI 95% CI 跨0（衰减很小）；如实披露导纳输入保持 exact 的单变量范围及 post-K 峰值 CI 跨0", "把结论外推为导纳控制器本身在腕力误差下也已验证；宣称降低瞬时峰值力或把 R2 succ 0.720 说成过成功率门；忽略 cfrc/腕力与 oe 口径差异"),
+    ("P2_CLUSTER_AUDIT", "exploratory", "事后簇分层核查（纯 CPU 冻结数据）：Gap3 Exact-GS/R1c/R2 均 5/5 底座簇 easy>=0.92 且 5/5 簇平均 ΔFTI<0；Exp① +5/+15mm easy 门 5/5 簇过，但平均 ΔFTI 各有 1 簇微正（+1.89/+0.34）",
+     f"{V2}/p2_stratified_audit/run_stratified_audit.py", f"{V2}/p2_stratified_audit/stratified_audit.json",
+     "事后描述性异质性佐证：腕力消融 PASS 非单簇驱动；偏移 PASS 的 easy 保护簇间一致、FTI 降载幅度有簇间差异（4/5 簇负）——必须如实同时披露，不做单簇显著推断", "把事后簇核查包装成预注册逐簇通过门；隐瞒偏移 FTI 在 ps=5(+5mm) 或 ps=4(+15mm) 微正的现象"),
 ]
 
 
@@ -105,6 +108,8 @@ SEED_BLOCKS = [
     dict(name="gap3_wrist_eval", range="761200-761399", status="used_confirmed_prereg_wrist_both_pass", note="Gap 3 腕力消融已完成（22:32），both_R1c_and_R2_pass，PREREG mtime 全程未变，未标记 I=0 违例 0"),
     dict(name="gap2_off_p15", range="761400-761599", status="used_confirmed_prereg_exp1_pass", note="Exp① +15mm 已完成并 IUT 主门 PASS（18:28）"),
     dict(name="cbf_cbfcompare", range="761600-761849", status="used_prereg_cbf_done_mixed", note="CBF 三系统对照已完成（20:06），PREREG mtime 全程未变，落入预注册混合分支"),
+    dict(name="cbff_p15_strong_offset", range="762000-762249", status="in_use_prereg_cbf_p15", note="强卡阻 +15mm CBF 三系统对照，PREREG 23:25:49 冻结 + Amendment 01（0 数据冒烟路径修复），正式在跑"),
+    dict(name="admitgate_block", range="762400-762649", status="reserved_prereg_admitgate_frozen", note="AdmitGate 去随机 w 消融预注册段（+10mm，n=250），PREREG 23:41:57 冻结，时间安全门排队"),
 ]
 
 
@@ -244,6 +249,21 @@ def build():
         f"v2_stuck_gated_2026-12-16/gap3_wrist_ft/wrist_r2_config.json",
         f"v2_stuck_gated_2026-12-16/gap3_wrist_ft/affine_calib.json",
         f"v2_stuck_gated_2026-12-16/gap3_wrist_ft/SMOKE_AND_LAUNCH_RECORD.md",
+        f"v2_stuck_gated_2026-12-16/cbff_p15_system_compare/PREREG_CBF_P15.md",
+        f"v2_stuck_gated_2026-12-16/cbff_p15_system_compare/PREREG_AMENDMENT_01.md",
+        f"v2_stuck_gated_2026-12-16/cbff_p15_system_compare/eval_cbf_p15.py",
+        f"v2_stuck_gated_2026-12-16/cbff_p15_system_compare/cbf_p15_core.py",
+        f"v2_stuck_gated_2026-12-16/cbff_p15_system_compare/analyze_cbf_p15.py",
+        f"v2_stuck_gated_2026-12-16/bplan_figures/make_bplan_figures.py",
+        f"v2_stuck_gated_2026-12-16/bplan_figures/FIGURES_INDEX.md",
+        f"v2_stuck_gated_2026-12-16/cbff_p15_system_compare/eval_cbf_p15.py",
+        f"v2_stuck_gated_2026-12-16/admitgate_ablation/PREREG_ADMITGATE.md",
+        f"v2_stuck_gated_2026-12-16/admitgate_ablation/eval_admitgate.py",
+        f"v2_stuck_gated_2026-12-16/admitgate_ablation/admitgate_core.py",
+        f"v2_stuck_gated_2026-12-16/admitgate_ablation/analyze_admitgate.py",
+        f"v2_stuck_gated_2026-12-16/p2_stratified_audit/run_stratified_audit.py",
+        f"v2_stuck_gated_2026-12-16/p2_stratified_audit/stratified_audit.json",
+        f"v2_stuck_gated_2026-12-16/bplan_offline_analysis/gemini_synthesis_review.md",
     ]
     man = {rel: dict(sha256=sha256_full(os.path.join(ROOT, rel)), size=os.path.getsize(os.path.join(ROOT, rel))) for rel in manifest_rel}
     json.dump(dict(created=now, root=ROOT, files=man), open(f"{LED}/SHA256_MANIFEST.json", "w"), indent=2)
