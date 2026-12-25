@@ -1,10 +1,10 @@
 {
-  "created": "2026-12-25 23:42:30",
+  "created": "2026-12-26 00:16:01",
   "root": "/data/coding/dsrl",
   "files": {
     "AGENTS.md": {
-      "sha256": "a6ec2ecde5cf3ba339ef0b3d6f27655d018c91ad8049f6ebbc59b0c24ca1114d",
-      "size": 19207
+      "sha256": "39197868af9c780fc96500c0cde69981abbec9cb3c314dbbc127a25e974fd216",
+      "size": 19856
     },
     "\u6570\u636e\u66f4\u65b0\u8bb0\u5f55_2026-12-24.md": {
       "sha256": "89eb2e80ed1cfdd57fa56d7617f552d55105d8966189daf89a7a15fcbd8d6b4c",
@@ -15,8 +15,8 @@
       "size": 22352
     },
     "docs/IROS2027_POSITIONING_AND_GAP_PLAN_2026-12-24.md": {
-      "sha256": "85b9d966d610a1cd5158da6123a5d46dcbab5f60b41f84fc8a5e078839cbd1f6",
-      "size": 24724
+      "sha256": "96306a8ccfce821536ae07b7ad592953b5c17790d7af24063a455cb029ef9efb",
+      "size": 28443
     },
     "final_experiment_data_report_2026-12-06/00_FORCE_MEASUREMENT_WARNING.md": {
       "sha256": "d2c7e141631b756c8e3bb0f65efe6434051af7effb06df8f93dc288eb3c886c3",
@@ -261,6 +261,26 @@
     "v2_stuck_gated_2026-12-16/bplan_offline_analysis/gemini_synthesis_review.md": {
       "sha256": "daa632278c624995a3c6127290430a352ee1a32d61817d0b9a815917602c4ffa",
       "size": 10498
+    },
+    "v2_stuck_gated_2026-12-16/handoff_feas_pilot/PREREG_HANDOFF_FEAS.md": {
+      "sha256": "d8acdb902a96833c2485ade066b0874384d06d0494febebca30d0e46db9cf82c",
+      "size": 12728
+    },
+    "v2_stuck_gated_2026-12-16/handoff_feas_pilot/eval_handoff_feas.py": {
+      "sha256": "3293cfe21edbff2f39d7ff0bc7a9509a4f433dafafaa07e0f59ef4e8cffe2e92",
+      "size": 16787
+    },
+    "v2_stuck_gated_2026-12-16/handoff_feas_pilot/handoff_core.py": {
+      "sha256": "7a751254c0f9d593ab23c0a3f144be0b9c03d3f437894dafaf6f931aa9314a2d",
+      "size": 2589
+    },
+    "v2_stuck_gated_2026-12-16/handoff_feas_pilot/analyze_handoff_feas.py": {
+      "sha256": "2524f548732ab38024a888ca16f5c1ac52f88cd4db3ea9584de19eeb4f422376",
+      "size": 10854
+    },
+    "v2_stuck_gated_2026-12-16/handoff_feas_pilot/test_handoff_unit.py": {
+      "sha256": "b467168ee5ed73c68becc06270da344f56ad28bdef72a69e86b759b365d7e2d6",
+      "size": 1983
     }
   }
 }

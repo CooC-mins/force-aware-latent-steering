@@ -39,3 +39,7 @@ Miniconda3-latest-Linux-x86_64.sh
 steering_d1_2026-12-04/**
 !steering_d1_2026-12-04/d1_summary.json
 !steering_d1_2026-12-04/lambda_counterfactual.csv
+
+# 论文主图 PNG 例外（允许入库便于远端查看）
+!论文主图_2026-12-25/*.png
+!v2_stuck_gated_2026-12-16/bplan_figures/*.png

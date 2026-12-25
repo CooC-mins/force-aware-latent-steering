@@ -7,3 +7,12 @@ Action size is 7
 [CBF_CMP 10/250] seed=762009 ps=5 base=0 gs=0(flag=0) cbf=1 unflag_mis=0 elapsed=247s
 [CBF_CMP 20/250] seed=762019 ps=5 base=0 gs=0(flag=0) cbf=0 unflag_mis=0 elapsed=499s
 [CBF_CMP 30/250] seed=762029 ps=5 base=1 gs=1(flag=0) cbf=1 unflag_mis=0 elapsed=688s
+[CBF_CMP 40/250] seed=762039 ps=5 base=0 gs=0(flag=1) cbf=0 unflag_mis=0 elapsed=978s
+[CBF_CMP 50/250] seed=762049 ps=5 base=1 gs=1(flag=0) cbf=1 unflag_mis=0 elapsed=1184s
+[CBF_CMP 60/250] seed=762059 ps=5 base=1 gs=1(flag=0) cbf=1 unflag_mis=0 elapsed=1428s
+[CBF_CMP 70/250] seed=762069 ps=5 base=1 gs=1(flag=0) cbf=0 unflag_mis=0 elapsed=1571s
+[CBF_CMP 80/250] seed=762079 ps=5 base=0 gs=0(flag=0) cbf=1 unflag_mis=0 elapsed=1744s
+[CBF_CMP 90/250] seed=762089 ps=5 base=1 gs=1(flag=0) cbf=0 unflag_mis=0 elapsed=1926s
+[CBF_CMP 100/250] seed=762099 ps=5 base=1 gs=1(flag=0) cbf=0 unflag_mis=0 elapsed=2173s
+[CBF_CMP 110/250] seed=762109 ps=5 base=0 gs=0(flag=0) cbf=0 unflag_mis=0 elapsed=2432s
+[CBF_CMP 120/250] seed=762119 ps=5 base=1 gs=1(flag=0) cbf=1 unflag_mis=0 elapsed=2617s

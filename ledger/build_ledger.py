@@ -104,6 +104,7 @@ SEED_BLOCKS = [
     dict(name="v2_dev", range="79500-79599", status="used_dev_no_new_default", note="v2 开发验证段，已多次暴露，禁止后续实验默认再进"),
     dict(name="v2_sealed", range="81000-81199", status="SEALED_FORBIDDEN", note="封箱专用，全库 0 个 ep_seed 命中（本次脚本扫描复核）"),
     dict(name="v2_train_snapshots", range="760000-760999", status="used_train", note="卡阻快照采集与训练段；GateSearch 训练用 760000-760499；冒烟惯例 760900-760902"),
+    dict(name="handoff_feas_760500", range="760500-760619", status="in_use_prereg_handoff_feas", note="Gated Latent Handoff 纯训练段可行性预注册段（120 种子，ps 各 24），PREREG 00:14:53 冻结"),
     dict(name="gap2_off_p5", range="761000-761199", status="used_confirmed_prereg_exp1_pass", note="Exp① +5mm 已完成并 IUT 主门 PASS（18:28）"),
     dict(name="gap3_wrist_eval", range="761200-761399", status="used_confirmed_prereg_wrist_both_pass", note="Gap 3 腕力消融已完成（22:32），both_R1c_and_R2_pass，PREREG mtime 全程未变，未标记 I=0 违例 0"),
     dict(name="gap2_off_p15", range="761400-761599", status="used_confirmed_prereg_exp1_pass", note="Exp① +15mm 已完成并 IUT 主门 PASS（18:28）"),
@@ -264,6 +265,11 @@ def build():
         f"v2_stuck_gated_2026-12-16/p2_stratified_audit/run_stratified_audit.py",
         f"v2_stuck_gated_2026-12-16/p2_stratified_audit/stratified_audit.json",
         f"v2_stuck_gated_2026-12-16/bplan_offline_analysis/gemini_synthesis_review.md",
+        f"v2_stuck_gated_2026-12-16/handoff_feas_pilot/PREREG_HANDOFF_FEAS.md",
+        f"v2_stuck_gated_2026-12-16/handoff_feas_pilot/eval_handoff_feas.py",
+        f"v2_stuck_gated_2026-12-16/handoff_feas_pilot/handoff_core.py",
+        f"v2_stuck_gated_2026-12-16/handoff_feas_pilot/analyze_handoff_feas.py",
+        f"v2_stuck_gated_2026-12-16/handoff_feas_pilot/test_handoff_unit.py",
     ]
     man = {rel: dict(sha256=sha256_full(os.path.join(ROOT, rel)), size=os.path.getsize(os.path.join(ROOT, rel))) for rel in manifest_rel}
     json.dump(dict(created=now, root=ROOT, files=man), open(f"{LED}/SHA256_MANIFEST.json", "w"), indent=2)

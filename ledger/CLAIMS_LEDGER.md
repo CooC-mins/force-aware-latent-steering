@@ -1,6 +1,6 @@
 # 主主张–证据台账（脚本由 CLAIMS_LEDGER.csv 自动生成，禁止手改数字）
 
-> 生成时间：2026-12-25 23:42:30；状态定义：`confirmatory_pass`（预注册门通过）、`confirmatory_fail`（预注册门未过/负结果）、`exploratory`（事后探索/描述分析，不作确证门）、`confirmatory_branch_mixed`（预注册边界比较落入事先写死的混合分支）、`quarantined`（实现/测量/口径缺陷已隔离废止的结论）。
+> 生成时间：2026-12-26 00:16:01；状态定义：`confirmatory_pass`（预注册门通过）、`confirmatory_fail`（预注册门未过/负结果）、`exploratory`（事后探索/描述分析，不作确证门）、`confirmatory_branch_mixed`（预注册边界比较落入事先写死的混合分支）、`quarantined`（实现/测量/口径缺陷已隔离废止的结论）。
 
 | claim_id | status | 数据 sha256 前16 | 时间关系 | 主张简述 | 允许口径 | 严禁口径 |
 |---|---|---|---|---|---|---|

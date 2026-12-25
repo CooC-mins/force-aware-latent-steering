@@ -1,0 +1,8 @@
+本目录集中存放今晚已核验的 B 计划主图（PNG 可直接打开看，PDF 为矢量版供排版）。
+原始可复现脚本与源目录：/data/coding/dsrl/v2_stuck_gated_2026-12-16/bplan_figures/make_bplan_figures.py
+1. fig1_triage_fti_easy_forest.png —— 安全门控跨 +5/+15mm 偏移与跨腕力传感器噪声的 FTI 降载与 easy 保留森林图（预注册门通过结果）
+2. fig2_cbf_vs_gate_systems.png —— 你 11 月训练的 CBF（力惩罚微调）vs GateSearch vs Baseline 三系统对比图（+10mm，n=250）
+3. fig3_time_budget_cutoff_curves.png —— 限时解卡 vs 迟发成功的时间截断曲线（解释 adm15 的 hard 成功多发生在 60 chunk 后）
+
+注：项目根 .gitignore 原本全局忽略 *.png，导致推送 GitHub 时只传了 PDF 未传 PNG。
+现已复制到本好找目录并在 git 中强制跟踪这些 PNG（本次 Git 提交一并推送），无论在本机文件管理器还是 GitHub 网页都能看到。

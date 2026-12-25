@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25 23:42:30",
+  "updated": "2026-12-26 00:16:01",
   "seed_blocks": [
     {
       "name": "formal_reeval_0mm",
@@ -30,6 +30,12 @@
       "range": "760000-760999",
       "status": "used_train",
       "note": "卡阻快照采集与训练段；GateSearch 训练用 760000-760499；冒烟惯例 760900-760902"
+    },
+    {
+      "name": "handoff_feas_760500",
+      "range": "760500-760619",
+      "status": "in_use_prereg_handoff_feas",
+      "note": "Gated Latent Handoff 纯训练段可行性预注册段（120 种子，ps 各 24），PREREG 00:14:53 冻结"
     },
     {
       "name": "gap2_off_p5",
