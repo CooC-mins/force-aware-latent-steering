@@ -78,7 +78,7 @@ def load_py_func(name, path, func_name):
     return getattr(m, func_name)
 
 
-def run_baseline_capture(env, sim, rob, fx, model, K_gate, tau_gate, extract_features, predict_proba,
+def run_baseline_capture(env, e, sim, rob, fx, model, K_gate, tau_gate, extract_features, predict_proba,
                          clf, ep_seed, ps, force_flag=None):
     obs, derived = EpisodeRNGSync.seed_all_for_episode(env, ps, ep_seed, SALT)
     q = sim.data.qpos.copy()
@@ -184,7 +184,7 @@ def run_branch_from_snap(env, e, sim, rob, fx, cbf_model, snap, variant, branch_
 def make_row(env, e, sim, rob, fx, base_policy, models_base, models_cbf, clf, predict_proba, extract_features,
              K_gate, tau_gate, script_sha, ep_seed, ps, block, force_flag=None):
     t0 = time.time()
-    bc = run_baseline_capture(env, sim, rob, fx, models_base[ps], K_gate, tau_gate,
+    bc = run_baseline_capture(env, e, sim, rob, fx, models_base[ps], K_gate, tau_gate,
                               extract_features, predict_proba, clf, ep_seed, ps, force_flag=force_flag)
     base = bc["base"]
     branch_seed = EpisodeRNGSync.derive_seed(ps, ep_seed, HANDOFF_SALT)
@@ -295,7 +295,7 @@ def main():
     if args.smoke:
         rows = []
         # 760001 为已知 baseline 失败训练种子（必到 K=20 并产快照），760900 强制标记测试门控组装
-        specs = [(760001, 2, None), (760900, 1, True)]
+        specs = [("smoke_real", 760001, 2, None), ("smoke_forced_flag", 760900, 1, True)]
         with open(out_path, "w") as fout:
             for bname, seed, ps, ff in specs:
                 r = make_row(env, e, sim, rob, fx, base_policy, models_base, models_cbf, clf, predict_proba,

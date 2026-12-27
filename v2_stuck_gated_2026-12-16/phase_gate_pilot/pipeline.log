@@ -1,0 +1,49 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /data/miniconda/envs/dsrl/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Created environment with name NutAssemblySquare
+Action size is 7
+[PG 1/200] seed=763200 base=1 cbf=1 CG=0/11 SG=1/50 wall=1.5m eta=290.7m
+[PG 5/200] seed=763204 base=1 cbf=0 CG=1/28 SG=1/50 wall=7.4m eta=290.5m
+[PG 10/200] seed=763209 base=1 cbf=1 CG=1/19 SG=1/50 wall=14.8m eta=280.4m
+[PG 15/200] seed=763214 base=1 cbf=1 CG=1/21 SG=1/50 wall=22.1m eta=272.9m
+[PG 20/200] seed=763219 base=1 cbf=1 CG=0/15 SG=1/50 wall=29.4m eta=264.8m
+[PG 25/200] seed=763224 base=1 cbf=1 CG=1/9 SG=1/50 wall=36.7m eta=257.2m
+[PG 30/200] seed=763229 base=1 cbf=0 CG=1/15 SG=1/50 wall=44.2m eta=250.3m
+[PG 35/200] seed=763234 base=1 cbf=1 CG=1/26 SG=1/50 wall=51.5m eta=242.6m
+[PG 40/200] seed=763239 base=1 cbf=1 CG=1/30 SG=1/50 wall=58.7m eta=235.0m
+[PG 45/200] seed=763244 base=1 cbf=1 CG=1/13 SG=1/50 wall=66.0m eta=227.5m
+[PG 50/200] seed=763249 base=1 cbf=1 CG=1/25 SG=1/50 wall=73.4m eta=220.2m
+[PG 55/200] seed=763254 base=1 cbf=0 CG=1/18 SG=1/50 wall=80.7m eta=212.8m
+[PG 60/200] seed=763259 base=1 cbf=1 CG=1/None SG=1/50 wall=88.2m eta=205.7m
+[PG 65/200] seed=763264 base=1 cbf=1 CG=1/None SG=1/50 wall=95.5m eta=198.3m
+[PG 70/200] seed=763269 base=1 cbf=1 CG=1/19 SG=1/34 wall=102.8m eta=190.9m
+[PG 75/200] seed=763274 base=1 cbf=1 CG=1/15 SG=1/50 wall=110.1m eta=183.5m
+[PG 80/200] seed=763279 base=0 cbf=0 CG=0/50 SG=0/50 wall=117.5m eta=176.2m
+[PG 85/200] seed=763284 base=0 cbf=1 CG=0/13 SG=0/29 wall=124.8m eta=168.8m
+[PG 90/200] seed=763289 base=0 cbf=0 CG=0/12 SG=0/20 wall=132.1m eta=161.5m
+[PG 95/200] seed=763294 base=1 cbf=0 CG=1/13 SG=1/50 wall=139.6m eta=154.3m
+[PG 100/200] seed=763299 base=0 cbf=1 CG=0/13 SG=0/50 wall=146.9m eta=146.9m
+[PG 105/200] seed=763304 base=1 cbf=1 CG=1/16 SG=1/50 wall=154.1m eta=139.4m
+[PG 110/200] seed=763309 base=1 cbf=1 CG=1/36 SG=1/50 wall=161.4m eta=132.1m
+[PG 115/200] seed=763314 base=1 cbf=1 CG=1/26 SG=1/34 wall=168.7m eta=124.7m
+[PG 120/200] seed=763319 base=1 cbf=1 CG=1/17 SG=1/50 wall=176.0m eta=117.4m
+[PG 125/200] seed=763324 base=0 cbf=0 CG=0/89 SG=1/50 wall=183.4m eta=110.0m
+[PG 130/200] seed=763329 base=1 cbf=1 CG=1/12 SG=1/50 wall=190.7m eta=102.7m
+[PG 135/200] seed=763334 base=1 cbf=1 CG=1/23 SG=1/50 wall=198.0m eta=95.3m
+[PG 140/200] seed=763339 base=0 cbf=0 CG=0/None SG=0/50 wall=205.3m eta=88.0m
+[PG 145/200] seed=763344 base=0 cbf=1 CG=0/28 SG=0/36 wall=212.7m eta=80.7m
+[PG 150/200] seed=763349 base=1 cbf=1 CG=1/27 SG=1/50 wall=220.1m eta=73.4m
+[PG 155/200] seed=763354 base=1 cbf=0 CG=1/15 SG=1/50 wall=227.4m eta=66.0m
+[PG 160/200] seed=763359 base=1 cbf=1 CG=1/26 SG=1/50 wall=234.7m eta=58.7m
+[PG 165/200] seed=763364 base=0 cbf=0 CG=0/19 SG=0/50 wall=242.0m eta=51.3m
+[PG 170/200] seed=763369 base=0 cbf=1 CG=0/27 SG=0/33 wall=249.4m eta=44.0m
+[PG 175/200] seed=763374 base=1 cbf=0 CG=0/15 SG=1/50 wall=256.8m eta=36.7m
+[PG 180/200] seed=763379 base=1 cbf=1 CG=1/29 SG=1/50 wall=264.1m eta=29.3m
+[PG 185/200] seed=763384 base=0 cbf=1 CG=1/31 SG=1/39 wall=271.3m eta=22.0m
+[PG 190/200] seed=763389 base=0 cbf=0 CG=1/18 SG=0/50 wall=278.7m eta=14.7m
+[PG 195/200] seed=763394 base=1 cbf=1 CG=0/16 SG=1/50 wall=286.0m eta=7.3m
+[PG 200/200] seed=763399 base=1 cbf=1 CG=1/16 SG=1/50 wall=293.3m eta=0.0m
+PG_RUN_DONE
+{"w_key": "easy_protection_only_no_sig_succ_gain", "pareto_ok": [], "recommended": null}
+PG_ANALYZE_DONE

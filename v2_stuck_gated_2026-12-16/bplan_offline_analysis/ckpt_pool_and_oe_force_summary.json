@@ -1,0 +1,295 @@
+{
+  "ckpt_pool_by_seed": {
+    "1": [
+      {
+        "step": 20000,
+        "is_cbf_wrapper_run": false,
+        "path": "logs/robomimic-dsrl/robomimic_square_dsrl_2026-11-17_14-17-35_1/2026-11-17_14-17-35_1/checkpoint/ft_policy_20000_steps.zip",
+        "sha16": "0aaa827a81ae4687"
+      },
+      {
+        "step": 40000,
+        "is_cbf_wrapper_run": false,
+        "path": "logs/robomimic-dsrl/robomimic_square_dsrl_2026-11-17_14-17-35_1/2026-11-17_14-17-35_1/checkpoint/ft_policy_40000_steps.zip",
+        "sha16": "c155eef00d94a78e"
+      },
+      {
+        "step": 100000,
+        "is_cbf_wrapper_run": false,
+        "path": "logs/robomimic-dsrl/robomimic_square_dsrl_2026-11-17_21-11-19_1/2026-11-17_21-11-19_1/checkpoint/ft_policy_100000_steps.zip",
+        "sha16": "0154e4079cec0e8e"
+      },
+      {
+        "step": 120000,
+        "is_cbf_wrapper_run": false,
+        "path": "logs/robomimic-dsrl/robomimic_square_dsrl_2026-11-17_21-11-19_1/2026-11-17_21-11-19_1/checkpoint/ft_policy_120000_steps.zip",
+        "sha16": "7c3c65e9893319a2"
+      },
+      {
+        "step": 140000,
+        "is_cbf_wrapper_run": false,
+        "path": "logs/robomimic-dsrl/robomimic_square_dsrl_2026-11-17_21-11-19_1/2026-11-17_21-11-19_1/checkpoint/ft_policy_140000_steps.zip",
+        "sha16": "9654c7a0fa80e6fb"
+      },
+      {
+        "step": 160000,
+        "is_cbf_wrapper_run": false,
+        "path": "logs/robomimic-dsrl/robomimic_square_dsrl_2026-11-17_21-11-19_1/2026-11-17_21-11-19_1/checkpoint/ft_policy_160000_steps.zip",
+        "sha16": "2ebcdc6aa60d0aef"
+      },
+      {
+        "step": 180000,
+        "is_cbf_wrapper_run": false,
+        "path": "logs/robomimic-dsrl/robomimic_square_dsrl_2026-11-17_21-11-19_1/2026-11-17_21-11-19_1/checkpoint/ft_policy_180000_steps.zip",
+        "sha16": "32773ede8e327cc1"
+      },
+      {
+        "step": 200000,
+        "is_cbf_wrapper_run": false,
+        "path": "logs/robomimic-dsrl/robomimic_square_dsrl_2026-11-17_21-11-19_1/2026-11-17_21-11-19_1/checkpoint/ft_policy_200000_steps.zip",
+        "sha16": "b0b77d533158503f"
+      },
+      {
+        "step": 20000,
+        "is_cbf_wrapper_run": false,
+        "path": "logs/robomimic-dsrl/robomimic_square_dsrl_2026-11-17_21-11-19_1/2026-11-17_21-11-19_1/checkpoint/ft_policy_20000_steps.zip",
+        "sha16": "c45763322c3a0a39"
+      },
+      {
+        "step": 220000,
+        "is_cbf_wrapper_run": false,
+        "path": "logs/robomimic-dsrl/robomimic_square_dsrl_2026-11-17_21-11-19_1/2026-11-17_21-11-19_1/checkpoint/ft_policy_220000_steps.zip",
+        "sha16": "319a50a80c833d52"
+      },
+      {
+        "step": 240000,
+        "is_cbf_wrapper_run": false,
+        "path": "logs/robomimic-dsrl/robomimic_square_dsrl_2026-11-17_21-11-19_1/2026-11-17_21-11-19_1/checkpoint/ft_policy_240000_steps.zip",
+        "sha16": "1c069f9ce7213ffb"
+      },
+      {
+        "step": 260000,
+        "is_cbf_wrapper_run": false,
+        "path": "logs/robomimic-dsrl/robomimic_square_dsrl_2026-11-17_21-11-19_1/2026-11-17_21-11-19_1/checkpoint/ft_policy_260000_steps.zip",
+        "sha16": "35a3bd210265eb25"
+      },
+      {
+        "step": 280000,
+        "is_cbf_wrapper_run": false,
+        "path": "logs/robomimic-dsrl/robomimic_square_dsrl_2026-11-17_21-11-19_1/2026-11-17_21-11-19_1/checkpoint/ft_policy_280000_steps.zip",
+        "sha16": "289d5b571ffefa10"
+      },
+      {
+        "step": 300000,
+        "is_cbf_wrapper_run": false,
+        "path": "logs/robomimic-dsrl/robomimic_square_dsrl_2026-11-17_21-11-19_1/2026-11-17_21-11-19_1/checkpoint/ft_policy_300000_steps.zip",
+        "sha16": "668cf6ccd4a1b803"
+      },
+      {
+        "step": 320000,
+        "is_cbf_wrapper_run": false,
+        "path": "logs/robomimic-dsrl/robomimic_square_dsrl_2026-11-17_21-11-19_1/2026-11-17_21-11-19_1/checkpoint/ft_policy_320000_steps.zip",
+        "sha16": "e037f2c4a9ceb30f"
+      },
+      {
+        "step": 340000,
+        "is_cbf_wrapper_run": false,
+        "path": "logs/robomimic-dsrl/robomimic_square_dsrl_2026-11-17_21-11-19_1/2026-11-17_21-11-19_1/checkpoint/ft_policy_340000_steps.zip",
+        "sha16": "6fe658ed30689ec2"
+      },
+      {
+        "step": 40000,
+        "is_cbf_wrapper_run": false,
+        "path": "logs/robomimic-dsrl/robomimic_square_dsrl_2026-11-17_21-11-19_1/2026-11-17_21-11-19_1/checkpoint/ft_policy_40000_steps.zip",
+        "sha16": "4ea8f7ed9d53e41d"
+      },
+      {
+        "step": 60000,
+        "is_cbf_wrapper_run": false,
+        "path": "logs/robomimic-dsrl/robomimic_square_dsrl_2026-11-17_21-11-19_1/2026-11-17_21-11-19_1/checkpoint/ft_policy_60000_steps.zip",
+        "sha16": "14f215096bc2431a"
+      },
+      {
+        "step": 80000,
+        "is_cbf_wrapper_run": false,
+        "path": "logs/robomimic-dsrl/robomimic_square_dsrl_2026-11-17_21-11-19_1/2026-11-17_21-11-19_1/checkpoint/ft_policy_80000_steps.zip",
+        "sha16": "e8b56d2dca6a9a3e"
+      },
+      {
+        "step": 100000,
+        "is_cbf_wrapper_run": true,
+        "path": "logs/robomimic-dsrl/robomimic_square_dsrl_2026-11-20_14-02-47_1/2026-11-20_14-02-47_1/checkpoint/ft_policy_100000_steps.zip",
+        "sha16": "a91b8a2702497a61"
+      },
+      {
+        "step": 120000,
+        "is_cbf_wrapper_run": true,
+        "path": "logs/robomimic-dsrl/robomimic_square_dsrl_2026-11-20_14-02-47_1/2026-11-20_14-02-47_1/checkpoint/ft_policy_120000_steps.zip",
+        "sha16": "25c7420c922ece45"
+      },
+      {
+        "step": 140000,
+        "is_cbf_wrapper_run": true,
+        "path": "logs/robomimic-dsrl/robomimic_square_dsrl_2026-11-20_14-02-47_1/2026-11-20_14-02-47_1/checkpoint/ft_policy_140000_steps.zip",
+        "sha16": "2349cd31729d76f5"
+      },
+      {
+        "step": 160000,
+        "is_cbf_wrapper_run": true,
+        "path": "logs/robomimic-dsrl/robomimic_square_dsrl_2026-11-20_14-02-47_1/2026-11-20_14-02-47_1/checkpoint/ft_policy_160000_steps.zip",
+        "sha16": "f8d9f92b6a25f6fd"
+      },
+      {
+        "step": 180000,
+        "is_cbf_wrapper_run": true,
+        "path": "logs/robomimic-dsrl/robomimic_square_dsrl_2026-11-20_14-02-47_1/2026-11-20_14-02-47_1/checkpoint/ft_policy_180000_steps.zip",
+        "sha16": "51a2476499043f7b"
+      },
+      {
+        "step": 200000,
+        "is_cbf_wrapper_run": true,
+        "path": "logs/robomimic-dsrl/robomimic_square_dsrl_2026-11-20_14-02-47_1/2026-11-20_14-02-47_1/checkpoint/ft_policy_200000_steps.zip",
+        "sha16": "03a37001d7ad6a98"
+      },
+      {
+        "step": 20000,
+        "is_cbf_wrapper_run": true,
+        "path": "logs/robomimic-dsrl/robomimic_square_dsrl_2026-11-20_14-02-47_1/2026-11-20_14-02-47_1/checkpoint/ft_policy_20000_steps.zip",
+        "sha16": "624f22ab2afea1f9"
+      },
+      {
+        "step": 220000,
+        "is_cbf_wrapper_run": true,
+        "path": "logs/robomimic-dsrl/robomimic_square_dsrl_2026-11-20_14-02-47_1/2026-11-20_14-02-47_1/checkpoint/ft_policy_220000_steps.zip",
+        "sha16": "1706d07163e68a52"
+      },
+      {
+        "step": 240000,
+        "is_cbf_wrapper_run": true,
+        "path": "logs/robomimic-dsrl/robomimic_square_dsrl_2026-11-20_14-02-47_1/2026-11-20_14-02-47_1/checkpoint/ft_policy_240000_steps.zip",
+        "sha16": "9b5e209afdbb98e9"
+      },
+      {
+        "step": 40000,
+        "is_cbf_wrapper_run": true,
+        "path": "logs/robomimic-dsrl/robomimic_square_dsrl_2026-11-20_14-02-47_1/2026-11-20_14-02-47_1/checkpoint/ft_policy_40000_steps.zip",
+        "sha16": "5d18b99885bc3554"
+      },
+      {
+        "step": 60000,
+        "is_cbf_wrapper_run": true,
+        "path": "logs/robomimic-dsrl/robomimic_square_dsrl_2026-11-20_14-02-47_1/2026-11-20_14-02-47_1/checkpoint/ft_policy_60000_steps.zip",
+        "sha16": "6181cfa00d64c3bf"
+      },
+      {
+        "step": 80000,
+        "is_cbf_wrapper_run": true,
+        "path": "logs/robomimic-dsrl/robomimic_square_dsrl_2026-11-20_14-02-47_1/2026-11-20_14-02-47_1/checkpoint/ft_policy_80000_steps.zip",
+        "sha16": "7edceab6ff55ec75"
+      },
+      {
+        "step": 260000,
+        "is_cbf_wrapper_run": false,
+        "path": "logs/robomimic-dsrl/robomimic_square_dsrl_2026-11-21_18-22-04_1/2026-11-21_18-22-04_1/checkpoint/ft_policy_260000_steps.zip",
+        "sha16": "3d4fa37a0b50c6fa"
+      }
+    ],
+    "2": [
+      {
+        "step": 240000,
+        "is_cbf_wrapper_run": false,
+        "path": "logs/robomimic-dsrl/robomimic_square_dsrl_2026-11-22_14-47-33_2/2026-11-22_14-47-33_2/checkpoint/ft_policy_240000_steps.zip",
+        "sha16": "ac1cc6f3a1764534"
+      },
+      {
+        "step": 240000,
+        "is_cbf_wrapper_run": true,
+        "path": "logs/robomimic-dsrl/robomimic_square_dsrl_2026-11-22_23-12-12_2/2026-11-22_23-12-12_2/checkpoint/ft_policy_240000_steps.zip",
+        "sha16": "490e121940ec29b3"
+      }
+    ],
+    "3": [
+      {
+        "step": 160000,
+        "is_cbf_wrapper_run": false,
+        "path": "logs/robomimic-dsrl/robomimic_square_dsrl_2026-11-24_06-27-19_3/2026-11-24_06-27-19_3/checkpoint/ft_policy_160000_steps.zip",
+        "sha16": "04ecfa5036e59679"
+      },
+      {
+        "step": 80000,
+        "is_cbf_wrapper_run": false,
+        "path": "logs/robomimic-dsrl/robomimic_square_dsrl_2026-11-24_06-27-19_3/2026-11-24_06-27-19_3/checkpoint/ft_policy_80000_steps.zip",
+        "sha16": "023f5d8258cee676"
+      },
+      {
+        "step": 240000,
+        "is_cbf_wrapper_run": false,
+        "path": "logs/robomimic-dsrl/robomimic_square_dsrl_2026-11-26_23-26-53_3/2026-11-26_23-26-53_3/checkpoint/ft_policy_240000_steps.zip",
+        "sha16": "1d0f1b580ea0ab91"
+      },
+      {
+        "step": 240000,
+        "is_cbf_wrapper_run": true,
+        "path": "logs/robomimic-dsrl/robomimic_square_dsrl_2026-11-26_23-53-53_3/2026-11-26_23-53-53_3/checkpoint/ft_policy_240000_steps.zip",
+        "sha16": "2e861c1137ac261d"
+      }
+    ],
+    "4": [
+      {
+        "step": 240000,
+        "is_cbf_wrapper_run": false,
+        "path": "logs/robomimic-dsrl/robomimic_square_dsrl_2026-11-28_17-44-40_4/2026-11-28_17-44-40_4/checkpoint/ft_policy_240000_steps.zip",
+        "sha16": "c3e2c8252357632e"
+      },
+      {
+        "step": 240000,
+        "is_cbf_wrapper_run": true,
+        "path": "logs/robomimic-dsrl/robomimic_square_dsrl_2026-11-28_18-01-50_4/2026-11-28_18-01-50_4/checkpoint/ft_policy_240000_steps.zip",
+        "sha16": "f3c764b61de2b6fe"
+      }
+    ],
+    "5": [
+      {
+        "step": 240000,
+        "is_cbf_wrapper_run": false,
+        "path": "logs/robomimic-dsrl/robomimic_square_dsrl_2026-11-30_11-18-07_5/2026-11-30_11-18-07_5/checkpoint/ft_policy_240000_steps.zip",
+        "sha16": "bd189bdce28e8952"
+      },
+      {
+        "step": 240000,
+        "is_cbf_wrapper_run": true,
+        "path": "logs/robomimic-dsrl/robomimic_square_dsrl_2026-11-30_11-36-48_5/2026-11-30_11-36-48_5/checkpoint/ft_policy_240000_steps.zip",
+        "sha16": "dff708e26a57a0c1"
+      }
+    ]
+  },
+  "oe_f_mean_quantiles": {
+    "all": [
+      0.0,
+      0.155,
+      0.155,
+      0.155,
+      2.885,
+      14.54,
+      40.804
+    ],
+    "hard_10_44": [
+      0.0,
+      0.155,
+      0.155,
+      6.611,
+      25.645,
+      37.571,
+      67.098
+    ],
+    "easy_10_24": [
+      0.0,
+      0.0,
+      0.0,
+      0.155,
+      2.142,
+      6.332,
+      17.819
+    ]
+  }
+}

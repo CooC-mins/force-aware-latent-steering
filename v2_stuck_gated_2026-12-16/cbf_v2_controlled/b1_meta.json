@@ -1,0 +1,59 @@
+{
+  "created": "2026-12-27 23:20:00",
+  "prereg_path": "/data/coding/dsrl/v2_stuck_gated_2026-12-16/cbf_v2_controlled/PREREG_CBF_V2_B1.md",
+  "prereg_mtime_epoch": 1798384792.3566206,
+  "prereg_sha16": "3c58eb8eae9dfd5a",
+  "locked_sha16_map": {
+    "train": "15879218b4806c0a",
+    "eval": "9db3d5374befe673",
+    "analyze": "fcee8ee3701bbce8",
+    "core": "dc64fb6b67763682",
+    "wrapper": "d2007e8bbd1bc022",
+    "run_sh": "a7d2cdffaada2603",
+    "penalty_json_sha16": "4420ae0cf04a56d4"
+  },
+  "penalty": {
+    "F_TH": 4.0,
+    "DELTA": 4.0,
+    "BETA": 0.04,
+    "PEN_CAP": 0.6
+  },
+  "penalty_json_sha256": "4420ae0cf04a56d41995d481838121b49b33efde950114cb36b546342c517518",
+  "penalty_source": "PRECHECK_PASS_SELECTED_A",
+  "train_hyper": {
+    "n_prefill_sb3": 10000,
+    "burnin_grad_steps": 1500,
+    "n_additional_sb3": 25000,
+    "actor_lr": 0.0001,
+    "critic_lr": 0.0003,
+    "batch_size": 256,
+    "n_envs": 4,
+    "ent_coef_mode": "auto_keep_loaded"
+  },
+  "b1_ps": 1,
+  "seed0": 763600,
+  "n": 200,
+  "block": "B1_R1_TRAIN_763600_763799",
+  "offset_dx": 0.01,
+  "arms": [
+    "baseline",
+    "CBF_v2_t0",
+    "Route_v2",
+    "CBF_old_t0"
+  ],
+  "base_ckpt_sha256": {
+    "1": "1c069f9ce7213ffb08a8e01d75a434ed21b143d625e251cdd34127015ed727bc",
+    "2": "ac1cc6f3a176453470c35deb3d8f38c67e51e608fc7e8769495aff6706146b29",
+    "3": "1d0f1b580ea0ab9108dfd42bd4e5f0006cc781e4feb3dbcb00706134dde7ea9e",
+    "4": "c3e2c8252357632e447ea94d34ed43b89c326244cad8c5332e5e33573fa9bded",
+    "5": "bd189bdce28e89529b7682f80b2491cfb3eb2e201fc3f9924540b4a4fb8e9424"
+  },
+  "cbf_old_ckpt_sha256": {
+    "fixed_force_penalty_seed1": "9b5e209afdbb98e9630fd502ee3ac963b5c7e88d87885170ed33673978169218",
+    "fixed_force_penalty_seed2": "490e121940ec29b3a962eb04a5a4fb3e2b4cfe5291c2e5c8741bfa42d9491362",
+    "fixed_force_penalty_seed3": "2e861c1137ac261d8297ec47a8d8e4be36277c02df1f19599c6f4fd534ace1d9",
+    "fixed_force_penalty_seed4": "f3c764b61de2b6fe067dec363c40b1e3b8f5302420bd8f956910e736460a817a",
+    "fixed_force_penalty_seed5": "dff708e26a57a0c1dc08aeb04217e20892da7d5f3ee9388b8d2d43b618bc0c16"
+  },
+  "base_dp_ckpt_sha256": "e4b391aedc33e8a94bb5cbe25fc737159b64963f51bec22c5e3e104dc1e32373"
+}

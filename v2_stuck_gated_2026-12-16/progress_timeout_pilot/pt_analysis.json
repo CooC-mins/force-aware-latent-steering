@@ -1,0 +1,178 @@
+{
+  "created": "2026-12-26 23:29:19",
+  "study_type": "pre_registered_pure_training_4arm_closed_loop_progress_timeout_handoff_pilot",
+  "seed_segment": "763000-763199 (fresh pure training segment, n=200, ps 40 each; offset +0.01; 0 overlap with prior seeds)",
+  "dev_exposure_count": "0 new dev simulations",
+  "determinism_mode": "same_proc_cublas_locked_shared_base_dp_full_closed_loop",
+  "code_and_ckpt_sha256_16": {
+    "run": "46f282ba048f4a8c",
+    "core": "480277b6f3447d6f",
+    "analyze": "4bbeecb1f7becbf9",
+    "base_dp_ckpt": "e4b391aedc33e8a9"
+  },
+  "metric_scope": {
+    "horizon": "100 chunks (400 steps) NO early stop in all 4 arms; success=cumulative is_success latch; oe_fti/oe_ms_peak over full fixed 400 steps",
+    "g1_g2": "G1 full: succ_v >= max(succ_base+0.02, succ_adm15_full+0.05) and easy_ret>=0.92; G2: hard_rec>=0.25 (point comparisons); pass_g12_full",
+    "g3_feas": "d_fti and d_ms_peak vs baseline paired mean Bonferroni M=2 97.5% CI upper<0 (ordinary 95% CI also reported)",
+    "candidate_defs": "V1: pre-K baseline raw, post-K CBF actor raw iff not succeeded by K; V4: pre-K baseline+adm15, post-K CBF actor raw iff not succeeded by K else continue baseline+adm15; both switch latched at start of chunk ci==20",
+    "adm15_ref": "adm15 arm is true t=0 full-episode NormalAdmittance(f_th=15) on baseline predict_diffused"
+  },
+  "falsification_rule": {
+    "pass_full_candidates": [],
+    "g12_full_only_candidates": [
+      "V1",
+      "V4"
+    ],
+    "only_basic_g12_candidates": [],
+    "selected_for_dev_candidate": null,
+    "auto_run_dev": false,
+    "requires_user_approval_for_dev": true,
+    "w_key": "g12_full_pass_g3_fail",
+    "wording": "至少一个候选通过了完整 G1（含 succ>=adm15+0.05 与 easy>=0.92）与 G2（hard>=0.25）全部门点值，但卡在 G3 双力 CI 上界<0。按原定推进纪律 selected_for_dev_candidate=None（不自动进 dev），如实向用户与导师呈现 G1/G2 正向原型信号与 G3 口径瓶颈，供导师拍板是否修订 G3 口径并另行批准 dev。"
+  },
+  "prereg_mtime_epoch": 1798280373.9298182,
+  "prereg_unmodified": true,
+  "B": 10000,
+  "boot_seed": 20261227,
+  "n_easy": 151,
+  "n_hard": 49,
+  "arms": {
+    "baseline": {
+      "succ_rate": 0.755,
+      "hard_rec_on_base_hard": 0.0,
+      "easy_ret_on_base_easy": 1.0,
+      "fti_mean": 37.74,
+      "ms_peak_mean": 8.49,
+      "switched_n": null
+    },
+    "adm15": {
+      "succ_rate": 0.735,
+      "hard_rec_on_base_hard": 0.1224,
+      "easy_ret_on_base_easy": 0.9338,
+      "fti_mean": 43.1,
+      "ms_peak_mean": 7.612,
+      "switched_n": null
+    },
+    "V1": {
+      "succ_rate": 0.805,
+      "hard_rec_on_base_hard": 0.3469,
+      "easy_ret_on_base_easy": 0.9536,
+      "fti_mean": 34.75,
+      "ms_peak_mean": 8.666,
+      "switched_n": 200
+    },
+    "V4": {
+      "succ_rate": 0.81,
+      "hard_rec_on_base_hard": 0.3673,
+      "easy_ret_on_base_easy": 0.9536,
+      "fti_mean": 39.22,
+      "ms_peak_mean": 8.535,
+      "switched_n": 200
+    }
+  },
+  "variants": {
+    "V1": {
+      "pass_succ_feas": true,
+      "pass_g12_full": true,
+      "pass_full_feas": false,
+      "g1_basic_ok": true,
+      "g1_adm_item_ok": true,
+      "g2_ok": true,
+      "succ_total": 0.805,
+      "succ_minus_base_pt": 0.05,
+      "succ_minus_adm_pt": 0.07,
+      "d_succ_vs_base_ci95": [
+        0.005,
+        0.1
+      ],
+      "d_succ_vs_adm_ci95": [
+        0.015,
+        0.125
+      ],
+      "hard_rec_e2e": 0.3469,
+      "hard_wilson95": [
+        0.2292,
+        0.4869
+      ],
+      "easy_ret": 0.9536,
+      "easy_wilson95": [
+        0.9074,
+        0.9774
+      ],
+      "d_fti_bonf975": [
+        -2.9865,
+        -19.7913,
+        15.2609
+      ],
+      "d_ms_bonf975": [
+        0.1758,
+        -0.8787,
+        1.218
+      ],
+      "d_fti_95": [
+        -2.9865,
+        -17.8404,
+        12.9439
+      ],
+      "d_ms_95": [
+        0.1758,
+        -0.7593,
+        1.0949
+      ],
+      "unswitched_ref_arm": "baseline",
+      "unswitched_i0_mismatch_count": 0
+    },
+    "V4": {
+      "pass_succ_feas": true,
+      "pass_g12_full": true,
+      "pass_full_feas": false,
+      "g1_basic_ok": true,
+      "g1_adm_item_ok": true,
+      "g2_ok": true,
+      "succ_total": 0.81,
+      "succ_minus_base_pt": 0.055,
+      "succ_minus_adm_pt": 0.075,
+      "d_succ_vs_base_ci95": [
+        0.005,
+        0.105
+      ],
+      "d_succ_vs_adm_ci95": [
+        0.02,
+        0.13
+      ],
+      "hard_rec_e2e": 0.3673,
+      "hard_wilson95": [
+        0.2466,
+        0.5073
+      ],
+      "easy_ret": 0.9536,
+      "easy_wilson95": [
+        0.9074,
+        0.9774
+      ],
+      "d_fti_bonf975": [
+        1.4844,
+        -17.5646,
+        22.7636
+      ],
+      "d_ms_bonf975": [
+        0.0448,
+        -1.0408,
+        1.1049
+      ],
+      "d_fti_95": [
+        1.4844,
+        -15.3714,
+        20.1573
+      ],
+      "d_ms_95": [
+        0.0448,
+        -0.8987,
+        0.974
+      ],
+      "unswitched_ref_arm": "adm15",
+      "unswitched_i0_mismatch_count": 0
+    }
+  },
+  "sealed_segment": "81000-81199 UNTOUCHED"
+}

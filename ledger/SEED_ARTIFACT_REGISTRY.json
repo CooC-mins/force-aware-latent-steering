@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26 00:16:01",
+  "updated": "2026-12-27 23:30:02",
   "seed_blocks": [
     {
       "name": "formal_reeval_0mm",
@@ -34,8 +34,14 @@
     {
       "name": "handoff_feas_760500",
       "range": "760500-760619",
-      "status": "in_use_prereg_handoff_feas",
-      "note": "Gated Latent Handoff 纯训练段可行性预注册段（120 种子，ps 各 24），PREREG 00:14:53 冻结"
+      "status": "used_train_reused_as_recgate_threshold_data",
+      "note": "Handoff pilot 1 已完成（none_pass）；其 120 行随后作为纯训练标签数据用于离线选定 recgate pilot 的 t_cbf/t_adm（不得再充当新方案验证集）"
+    },
+    {
+      "name": "recgate_760702",
+      "range": "760702-760851",
+      "status": "used_prereg_recgate_done_none_pass",
+      "note": "Recoverability-Gate Handoff 全新纯训练段可行性已于 17:45 完成（150/150，none_pass，selected=None，未进 dev）；U_CBF 为预注册描述对照（点后硬恢复 0.2927）"
     },
     {
       "name": "gap2_off_p5",
@@ -64,14 +70,68 @@
     {
       "name": "cbff_p15_strong_offset",
       "range": "762000-762249",
-      "status": "in_use_prereg_cbf_p15",
-      "note": "强卡阻 +15mm CBF 三系统对照，PREREG 23:25:49 冻结 + Amendment 01（0 数据冒烟路径修复），正式在跑"
+      "status": "used_prereg_cbf_p15_done_branchC",
+      "note": "强卡阻 +15mm CBF 三系统对照已于 00:56 完成，落入预注册分支 branchC_cbf_succ_adv_not_replicated_gs_load_stable"
+    },
+    {
+      "name": "pt_handoff_763000",
+      "range": "763000-763199",
+      "status": "used_prereg_pt_done_g12_pass_g3_fail",
+      "note": "Progress-Timeout Handoff 纯训练 4 臂闭环已于 23:29 完成（200/200，PREREG mtime 与代码 sha 未变）：V1/V4 过完整 G1+G2 点门但卡 G3 双力 CI，落入 g12_full_pass_g3_fail，selected=None，未进 dev；同段数据不得改 K/改定义当确证重报"
     },
     {
       "name": "admitgate_block",
       "range": "762400-762649",
       "status": "reserved_prereg_admitgate_frozen",
       "note": "AdmitGate 去随机 w 消融预注册段（+10mm，n=250），PREREG 23:41:57 冻结，时间安全门排队"
+    },
+    {
+      "name": "phase_gate_763200",
+      "range": "763200-763399",
+      "status": "used_prereg_pg_done_easy_protection_only",
+      "note": "Physical Phase/Stall-Gated Dual-Expert Routing 纯物理门 4 臂不早停验证段已于 12-27 05:20 完成（200/200，PIPELINE_EXIT=0，PREREG mtime 与代码 sha 全程未变）：落入 easy_protection_only_no_sig_succ_gain（StallGate succ 0.785/easy 0.9934 但 Step1 Bonf 下界 0.0 未>0，ContactGate succ 0.740/easy 0.9073），pareto_ok=[]、recommended=None，未进 dev；同段数据不得事后改门重报确证"
+    },
+    {
+      "name": "sparse_stall_763400",
+      "range": "763400-763599",
+      "status": "used_prereg_sg_done_easy_protection_only",
+      "note": "Sparse Phase-Stall Physical Gate 4 臂不早停预注册（唯一确证候选 PhaseStallGate：ci>=20 且近 8 chunk 平均 f_mean>=2.0N 且 eef_z 极差<=0.015m，无超时兜底；M=1 fixed-sequence 95% CI 主门；Timer20 为非确证定时参照）：PREREG_SG.md sha16 bc4da5fa77dc2943 mtime 1798347596.634804242 于 12-27 12:59 冻结（chmod 444），Gemini 氢预审一次 PASS_TO_FREEZE，全新段全库 ep_seed 0 重叠，未进 dev/sealed"
+    },
+    {
+      "name": "cbf_v2_b1_eval_763600",
+      "range": "763600-763799",
+      "status": "in_use_prereg_b1_frozen_running",
+      "note": "终路线 Controlled-OE-DSRL B1 第 1 轮正式评测预留段（n=200，固定 ps=1，+10mm 不早停）：随用户 2026-12-27 批准终路线锁定登记，全库 ep_seed/seed 0 重叠；必须 B1 PREREG 冻结且过 Gemini 预审后才使用"
+    },
+    {
+      "name": "cbf_v2_b3_confirm_763800",
+      "range": "763800-764199",
+      "status": "reserved_locked_route_b3",
+      "note": "终路线 B3 全 5-seed 独立确证预留段容量（n<=400，具体子区间/n 在 B3 PREREG 内冻结，须子区间 0 重叠复核）"
+    },
+    {
+      "name": "cbf_v2_b4_0mm_764200",
+      "range": "764200-764399",
+      "status": "reserved_locked_route_b4",
+      "note": "终路线 B4 跨偏移 0mm 非劣检验预留段 n=200"
+    },
+    {
+      "name": "cbf_v2_b4_p5mm_764400",
+      "range": "764400-764599",
+      "status": "reserved_locked_route_b4",
+      "note": "终路线 B4 跨偏移 +5mm 检验预留段 n=200"
+    },
+    {
+      "name": "cbf_v2_b4_p15mm_764600",
+      "range": "764600-764799",
+      "status": "reserved_locked_route_b4",
+      "note": "终路线 B4 跨偏移 +15mm 检验预留段 n=200"
+    },
+    {
+      "name": "cbf_v2_b1_r2_764800",
+      "range": "764800-764999",
+      "status": "reserved_locked_route_b1_round2_only",
+      "note": "终路线 B1 第 2 轮（仅第 1 轮 none_pass 触发时）全新评测预留段 n=200，严禁在第 1 轮已看过的段上重测调参后版本"
     }
   ],
   "dev_exposure_log": {

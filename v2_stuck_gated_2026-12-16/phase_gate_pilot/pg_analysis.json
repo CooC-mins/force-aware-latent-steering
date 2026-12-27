@@ -1,0 +1,337 @@
+{
+  "created": "2026-12-27 05:20:20",
+  "study_type": "pre_registered_pure_training_4arm_nonstop_physical_phase_stall_gate_dual_expert_routing",
+  "seed_segment": "763200-763399 (fresh zero-exposure segment, n=200, ps 40 each; offset +10mm; verified 0 overlap with all prior ep_seed)",
+  "dev_exposure_count": "0 new dev simulations (dev 79500-79599 and sealed 81000-81199 both untouched)",
+  "determinism_mode": "same_proc_cublas_locked_shared_base_dp_full_closed_loop_nonstop_400_steps",
+  "code_and_ckpt_sha256_16": {
+    "run": "e389b3fafa6e3ee8",
+    "core": "fdeb47f9d2bdc4dc",
+    "analyze": "b3ca7e4c5b79650b",
+    "base_dp_ckpt": "e4b391aedc33e8a9"
+  },
+  "metric_scope": {
+    "horizon": "100 chunks (400 steps) NO early stop in all 4 arms; success=cumulative is_success latch; oe_fti/oe_ms_peak over full fixed 400 steps; all arms raw predict_diffused without adm15",
+    "gate_rules": {
+      "gate_constants": {
+        "K_MIN_CONTACT": 8,
+        "W_CONTACT": 2,
+        "F_CONTACT": 0.8,
+        "K_MIN_STALL": 20,
+        "W_STALL": 3,
+        "F_STALL": 2.0,
+        "D_STALL": 0.5,
+        "K_FALLBACK_STALL": 50
+      },
+      "contact_gate": "switch latched at start of chunk ci>=8 iff mean f_mean (N) over last 2 completed chunks >=0.8; pure physical signals, no is_success oracle in gate"
+    },
+    "stall_gate_rule": "switch latched at start of chunk ci if ci>=50 fallback OR (ci>=20 and mean f_mean of last 3 chunks >=2.0 N and mean disp_mm of last 3 chunks <0.5 mm/step); gate inputs are logged rounded f_mean(4dp) and disp_mm(4dp)",
+    "primary_fixed_sequence": "Bonferroni M=2 across 2 candidates (97.5% CI, B=10000 shared bootstrap idx). Step1: d_succ(candidate - baseline) CI lo > 0. Step2 (conditional on Step1 for familywise alpha control): on baseline observed easy subset, paired d_easy_ret(candidate - CBF_t0) CI lo > 0 (bootstrap over fixed n_easy subset with separate rng stream) AND easy_ret point >=0.94. Subset CI conditions on observed baseline-easy set.",
+    "secondary_metrics": "FTI reduction (d_fti Bonf97.5% CI upper<0), MS_peak non-inferiority (d_ms Bonf97.5% CI upper<0.5N), hard_rec Wilson95, switch_rate/unswitched_n/easy_strict_i0_protected_frac, 5 policy_seed cluster breakdown",
+    "legacy_g123_not_used": "Claude-version G1 adm15+0.05 point gate and G3 full-horizon MS_peak CI<0 gate are retired for this study; PT legacy result remains archived unchanged as g12_full_pass_g3_fail",
+    "force_caliber_disclosure": "oe_* from corrected EnvForceExtractor obj×(peg∪env) contact force; differs from CBF training penalty on gripper cfrc_ext>400N"
+  },
+  "falsification_rule": {
+    "pareto_ok_candidates": [],
+    "step1_succ_only_candidates": [],
+    "easy_only_candidates": [
+      "StallGate"
+    ],
+    "recommended_next_stage_candidate": null,
+    "w_key": "easy_protection_only_no_sig_succ_gain",
+    "auto_run_new_sim": false,
+    "requires_user_approval_for_followup": true,
+    "dev_and_sealed_untouched": true,
+    "wording": "无候选过第 1 步成功率显著增益门，但有候选 easy_ret 达到 0.94 下限。如实报告易保留但成功率增益未显著，供内部判断门触发是否过晚/过少，不触碰 dev/sealed。"
+  },
+  "prereg_mtime_epoch": 1798301687.2052038,
+  "prereg_unmodified": true,
+  "B": 10000,
+  "boot_seed": 20261227,
+  "n_easy": 151,
+  "n_hard": 49,
+  "arms": {
+    "baseline": {
+      "succ_rate": 0.755,
+      "hard_rec_on_base_hard": 0.0,
+      "easy_ret_on_base_easy": 1.0,
+      "fti_mean": 41.61,
+      "ms_peak_mean": 8.687,
+      "fti_vs_base_pt": 0.0,
+      "switched_n": null,
+      "switch_rate": null,
+      "median_switch_ci": null
+    },
+    "CBF_t0": {
+      "succ_rate": 0.725,
+      "hard_rec_on_base_hard": 0.551,
+      "easy_ret_on_base_easy": 0.7815,
+      "fti_mean": 31.49,
+      "ms_peak_mean": 8.321,
+      "fti_vs_base_pt": -10.122,
+      "switched_n": null,
+      "switch_rate": null,
+      "median_switch_ci": null
+    },
+    "ContactGate": {
+      "succ_rate": 0.74,
+      "hard_rec_on_base_hard": 0.2245,
+      "easy_ret_on_base_easy": 0.9073,
+      "fti_mean": 34.54,
+      "ms_peak_mean": 9.448,
+      "fti_vs_base_pt": -7.067,
+      "switched_n": 192,
+      "switch_rate": 0.96,
+      "median_switch_ci": 16.0
+    },
+    "StallGate": {
+      "succ_rate": 0.785,
+      "hard_rec_on_base_hard": 0.1429,
+      "easy_ret_on_base_easy": 0.9934,
+      "fti_mean": 30.44,
+      "ms_peak_mean": 9.126,
+      "fti_vs_base_pt": -11.169,
+      "switched_n": 200,
+      "switch_rate": 1.0,
+      "median_switch_ci": 50.0
+    }
+  },
+  "cbf_t0_vs_baseline": {
+    "d_succ_vs_base_95": [
+      -0.03,
+      -0.105,
+      0.045
+    ],
+    "d_fti_vs_base_95": [
+      -10.1218,
+      -25.8729,
+      5.2684
+    ],
+    "d_succ_vs_base_bonf": [
+      -0.03,
+      -0.115,
+      0.06
+    ],
+    "d_fti_vs_base_bonf": [
+      -10.1218,
+      -28.3003,
+      7.4425
+    ]
+  },
+  "variants": {
+    "ContactGate": {
+      "succ_total": 0.74,
+      "easy_ret": 0.9073,
+      "easy_ret_cbf_t0_on_base_easy": 0.7815,
+      "easy_wilson95": [
+        0.8504,
+        0.944
+      ],
+      "hard_rec": 0.2245,
+      "hard_wilson95": [
+        0.1302,
+        0.3588
+      ],
+      "d_succ_vs_base_bonf975": [
+        -0.015,
+        -0.07,
+        0.04
+      ],
+      "d_succ_vs_base_95": [
+        -0.015,
+        -0.065,
+        0.035
+      ],
+      "d_succ_vs_cbf_t0_95": [
+        0.015,
+        -0.06,
+        0.09
+      ],
+      "d_easy_ret_vs_cbf_t0_on_base_easy_bonf975": [
+        0.1258,
+        0.0464,
+        0.2053
+      ],
+      "d_fti_bonf975": [
+        -7.0666,
+        -22.8675,
+        6.8794
+      ],
+      "d_ms_bonf975": [
+        0.7618,
+        -0.1423,
+        1.6736
+      ],
+      "d_fti_95": [
+        -7.0666,
+        -20.6194,
+        5.1584
+      ],
+      "d_ms_95": [
+        0.7618,
+        -0.0425,
+        1.5648
+      ],
+      "unswitched_n": 8,
+      "unswitched_i0_mismatch_count": 0,
+      "pre_switch_chunk_mismatch_count": 0,
+      "easy_strict_i0_protected_frac": 0.0464,
+      "step1_succ_vs_base": false,
+      "step2_easy_vs_cbf_and_floor": false,
+      "pass_primary_pareto": false,
+      "fti_sig_vs_base": false,
+      "ms_ni_ok_vs_base": false
+    },
+    "StallGate": {
+      "succ_total": 0.785,
+      "easy_ret": 0.9934,
+      "easy_ret_cbf_t0_on_base_easy": 0.7815,
+      "easy_wilson95": [
+        0.9634,
+        0.9988
+      ],
+      "hard_rec": 0.1429,
+      "hard_wilson95": [
+        0.071,
+        0.2667
+      ],
+      "d_succ_vs_base_bonf975": [
+        0.03,
+        0.0,
+        0.065
+      ],
+      "d_succ_vs_base_95": [
+        0.03,
+        0.005,
+        0.06
+      ],
+      "d_succ_vs_cbf_t0_95": [
+        0.06,
+        -0.015,
+        0.135
+      ],
+      "d_easy_ret_vs_cbf_t0_on_base_easy_bonf975": [
+        0.2119,
+        0.1391,
+        0.2849
+      ],
+      "d_fti_bonf975": [
+        -11.1685,
+        -25.4179,
+        0.7439
+      ],
+      "d_ms_bonf975": [
+        0.4395,
+        -0.0844,
+        0.9986
+      ],
+      "d_fti_95": [
+        -11.1685,
+        -23.1666,
+        -0.7401
+      ],
+      "d_ms_95": [
+        0.4395,
+        -0.0198,
+        0.934
+      ],
+      "unswitched_n": 0,
+      "unswitched_i0_mismatch_count": 0,
+      "pre_switch_chunk_mismatch_count": 0,
+      "easy_strict_i0_protected_frac": 0.9139,
+      "step1_succ_vs_base": false,
+      "step2_easy_vs_cbf_and_floor": true,
+      "pass_primary_pareto": false,
+      "fti_sig_vs_base": false,
+      "ms_ni_ok_vs_base": false
+    }
+  },
+  "per_policy_seed": {
+    "1": {
+      "n": 40,
+      "base_succ": 0.775,
+      "cbf_t0_succ": 0.8,
+      "ContactGate": {
+        "succ": 0.675,
+        "d_succ_vs_base": -0.1,
+        "d_fti_vs_base": -4.43,
+        "switch_rate": 1.0
+      },
+      "StallGate": {
+        "succ": 0.775,
+        "d_succ_vs_base": 0.0,
+        "d_fti_vs_base": -22.57,
+        "switch_rate": 1.0
+      }
+    },
+    "2": {
+      "n": 40,
+      "base_succ": 0.675,
+      "cbf_t0_succ": 0.75,
+      "ContactGate": {
+        "succ": 0.75,
+        "d_succ_vs_base": 0.075,
+        "d_fti_vs_base": -12.57,
+        "switch_rate": 0.975
+      },
+      "StallGate": {
+        "succ": 0.725,
+        "d_succ_vs_base": 0.05,
+        "d_fti_vs_base": -23.48,
+        "switch_rate": 1.0
+      }
+    },
+    "3": {
+      "n": 40,
+      "base_succ": 0.7,
+      "cbf_t0_succ": 0.65,
+      "ContactGate": {
+        "succ": 0.725,
+        "d_succ_vs_base": 0.025,
+        "d_fti_vs_base": -4.47,
+        "switch_rate": 1.0
+      },
+      "StallGate": {
+        "succ": 0.75,
+        "d_succ_vs_base": 0.05,
+        "d_fti_vs_base": -7.21,
+        "switch_rate": 1.0
+      }
+    },
+    "4": {
+      "n": 40,
+      "base_succ": 0.9,
+      "cbf_t0_succ": 0.725,
+      "ContactGate": {
+        "succ": 0.85,
+        "d_succ_vs_base": -0.05,
+        "d_fti_vs_base": -7.82,
+        "switch_rate": 0.9
+      },
+      "StallGate": {
+        "succ": 0.9,
+        "d_succ_vs_base": 0.0,
+        "d_fti_vs_base": -4.11,
+        "switch_rate": 1.0
+      }
+    },
+    "5": {
+      "n": 40,
+      "base_succ": 0.725,
+      "cbf_t0_succ": 0.7,
+      "ContactGate": {
+        "succ": 0.7,
+        "d_succ_vs_base": -0.025,
+        "d_fti_vs_base": -6.05,
+        "switch_rate": 0.925
+      },
+      "StallGate": {
+        "succ": 0.775,
+        "d_succ_vs_base": 0.05,
+        "d_fti_vs_base": 1.53,
+        "switch_rate": 1.0
+      }
+    }
+  },
+  "sealed_segment": "81000-81199 UNTOUCHED"
+}

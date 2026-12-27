@@ -16,3 +16,32 @@ Action size is 7
 [CBF_CMP 100/250] seed=762099 ps=5 base=1 gs=1(flag=0) cbf=0 unflag_mis=0 elapsed=2173s
 [CBF_CMP 110/250] seed=762109 ps=5 base=0 gs=0(flag=0) cbf=0 unflag_mis=0 elapsed=2432s
 [CBF_CMP 120/250] seed=762119 ps=5 base=1 gs=1(flag=0) cbf=1 unflag_mis=0 elapsed=2617s
+[CBF_CMP 130/250] seed=762129 ps=5 base=1 gs=1(flag=0) cbf=0 unflag_mis=0 elapsed=2793s
+[CBF_CMP 140/250] seed=762139 ps=5 base=1 gs=1(flag=1) cbf=0 unflag_mis=0 elapsed=2963s
+[CBF_CMP 150/250] seed=762149 ps=5 base=1 gs=1(flag=0) cbf=1 unflag_mis=0 elapsed=3091s
+[CBF_CMP 160/250] seed=762159 ps=5 base=1 gs=1(flag=0) cbf=0 unflag_mis=0 elapsed=3312s
+[CBF_CMP 170/250] seed=762169 ps=5 base=1 gs=1(flag=0) cbf=1 unflag_mis=0 elapsed=3528s
+[CBF_CMP 180/250] seed=762179 ps=5 base=0 gs=0(flag=0) cbf=1 unflag_mis=0 elapsed=3773s
+[CBF_CMP 190/250] seed=762189 ps=5 base=1 gs=1(flag=0) cbf=0 unflag_mis=0 elapsed=4020s
+[CBF_CMP 200/250] seed=762199 ps=5 base=1 gs=1(flag=0) cbf=1 unflag_mis=0 elapsed=4220s
+[CBF_CMP 210/250] seed=762209 ps=5 base=1 gs=1(flag=0) cbf=1 unflag_mis=0 elapsed=4371s
+[CBF_CMP 220/250] seed=762219 ps=5 base=1 gs=1(flag=0) cbf=1 unflag_mis=0 elapsed=4536s
+[CBF_CMP 230/250] seed=762229 ps=5 base=1 gs=1(flag=0) cbf=0 unflag_mis=0 elapsed=4739s
+[CBF_CMP 240/250] seed=762239 ps=5 base=1 gs=0(flag=1) cbf=0 unflag_mis=0 elapsed=4939s
+[CBF_CMP 250/250] seed=762249 ps=5 base=1 gs=1(flag=0) cbf=1 unflag_mis=0 elapsed=5190s
+CBF_CMP_RUN_DONE
+{
+  "branch": "branchC_cbf_succ_adv_not_replicated_gs_load_stable",
+  "inputs": {
+    "cbf_succ_adv_base": false,
+    "cbf_force_adv_base": false,
+    "gs_force_adv_base": true,
+    "cbf_lower_fti_rate_than_gs": false
+  },
+  "succ": {
+    "System-Baseline": 0.628,
+    "System-GS": 0.636,
+    "System-CBF": 0.7
+  }
+}
+CBF_ANALYZE_DONE

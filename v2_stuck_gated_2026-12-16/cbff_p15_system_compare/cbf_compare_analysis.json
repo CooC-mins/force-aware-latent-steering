@@ -1,0 +1,357 @@
+{
+  "created": "2026-12-26 00:56:30",
+  "study_type": "confirmatory_pre_registered_system_boundary_comparison",
+  "seed_segment": "762000-762249 (offset_dx=+0.01, n=250, 50/ps)",
+  "dev_exposure_count": "0 new dev simulations (79500-79599 untouched by this study)",
+  "determinism_mode": "same_proc_cublas_locked",
+  "code_and_ckpt_sha256_16": {
+    "script": "9d5f59f9ccbaccb2",
+    "core": "522005df4cc8b86e",
+    "analyze": "2103866270bab058",
+    "gate_clf": "01adb296e47f5134",
+    "ckpts": {
+      "base_seed1": "1c069f9ce7213ffb",
+      "cbf_seed1": "9b5e209afdbb98e9",
+      "base_seed2": "ac1cc6f3a1764534",
+      "cbf_seed2": "490e121940ec29b3",
+      "base_seed3": "1d0f1b580ea0ab91",
+      "cbf_seed3": "2e861c1137ac261d",
+      "base_seed4": "c3e2c8252357632e",
+      "cbf_seed4": "f3c764b61de2b6fe",
+      "base_seed5": "bd189bdce28e8952",
+      "cbf_seed5": "dff708e26a57a0c1"
+    }
+  },
+  "metric_scope": {
+    "primary": "succ_total (100 chunk latch), d_fti (pair diff), d_rate (oe_fti/duration N)",
+    "windows": "succ@60: first_succ_chunk<=60 (0-indexed); oe_ms_postK_peak: ci>=K=20",
+    "bonf": "primary family M=3 Bonferroni alpha=0.05/3 -> 98.333% CI [0.833%,99.167%]; head-to-head CBF-GS secondary uses ordinary 95% CI for branch ingredient",
+    "cfrc_ext_vs_oe_disclosure": "CBFRewardWrapper 训练惩罚读取夹爪 3 刚体(gripper0_eef/rightfinger/leftfinger)的 cfrc_ext 平动分量绝对值累加模长>400N 触发 -0.001*(F-400)^2；评测真值 oe_* 为 corrected EnvForceExtractor 的 obj×(peg∪env) 接触力 bulk 提取，口径不同"
+  },
+  "falsification_rule": {
+    "branch_inputs": {
+      "cbf_succ_adv_base": false,
+      "cbf_force_adv_base": false,
+      "gs_force_adv_base": true,
+      "cbf_lower_fti_rate_than_gs": false
+    },
+    "branch_assigned": "branchC_cbf_succ_adv_not_replicated_gs_load_stable",
+    "wording": "CBF 在 +10mm 新协议下未复现相对 baseline 的显著成功率优势，而 GateSearch 保持稳定 FTI/力率降载：支持训练期力惩罚效果随卡阻偏移工况变化，零重训推理期哨兵具跨工况稳健性。",
+    "all_branches_pre_specified": {
+      "branchB_cbf_comprehensive_advantage": "CBF（力惩罚微调）在本协议下同时取得相对 baseline 的显著成功率提升与 FTI/力率双降载，且 FTI/力率优于 GateSearch 系统：若策略允许重训微调，训练期奖励塑形是本任务强效基线；GateSearch 定位须严格收束到权重不可重训/奖励不可改的黑盒场景。",
+      "branchA_success_vs_load_complementarity": "CBF 显著提升成功率但未显著双降载（FTI/力率未同时 CI<0），而 GateSearch 系统保持显著 FTI 与力率双降载：支撑“奖励塑形优化最终成败、推理期早判门控专注接触力负荷削减”的机制互补叙事。",
+      "branchC_cbf_succ_adv_not_replicated_gs_load_stable": "CBF 在 +10mm 新协议下未复现相对 baseline 的显著成功率优势，而 GateSearch 保持稳定 FTI/力率降载：支持训练期力惩罚效果随卡阻偏移工况变化，零重训推理期哨兵具跨工况稳健性。",
+      "mixed_or_indeterminate_report_all_ci": "结果落入预注册混合/未明确分档区间：不强行套叙事，如实报告全部配对 CI、条件转移表与按 5 策略簇分布，仅陈述区间估计直接支持的结论。"
+    }
+  },
+  "prereg_mtime_epoch": 1798212349.9390435,
+  "formal_meta_created_ts": 1798212536.4076307,
+  "prereg_unmodified_since_launch": true,
+  "prereg_before_formal_data": true,
+  "primary_bonf_ci_pct": [
+    0.833,
+    99.167
+  ],
+  "B": 10000,
+  "boot_seed": 20261223,
+  "systems": {
+    "System-Baseline": {
+      "n": 250,
+      "succ_total": 0.628,
+      "succ_at_60": 0.6,
+      "retention_on_baseline_easy_set": 1.0,
+      "fti_mean": 55.057,
+      "force_rate_mean_N": 3.2843,
+      "ms_peak_mean": 8.781,
+      "ms_postK_peak_mean": 8.243,
+      "duration_s_mean": 11.682
+    },
+    "System-GS": {
+      "n": 250,
+      "succ_total": 0.636,
+      "succ_at_60": 0.592,
+      "retention_on_baseline_easy_set": 0.9682,
+      "fti_mean": 42.673,
+      "force_rate_mean_N": 2.6697,
+      "ms_peak_mean": 8.696,
+      "ms_postK_peak_mean": 8.188,
+      "duration_s_mean": 11.706
+    },
+    "System-CBF": {
+      "n": 250,
+      "succ_total": 0.7,
+      "succ_at_60": 0.664,
+      "retention_on_baseline_easy_set": 0.7643,
+      "fti_mean": 41.844,
+      "force_rate_mean_N": 2.6827,
+      "ms_peak_mean": 8.567,
+      "ms_postK_peak_mean": 7.959,
+      "duration_s_mean": 10.66
+    }
+  },
+  "comparisons": {
+    "d_succ_total_cbf_minus_base": {
+      "pt": 0.072,
+      "bonf_ci": [
+        -0.02,
+        0.16
+      ],
+      "ci95": [
+        -0.004,
+        0.144
+      ]
+    },
+    "d_succ_at60_cbf_minus_base": {
+      "pt": 0.064,
+      "bonf_ci": [
+        -0.028,
+        0.156
+      ],
+      "ci95": [
+        -0.012,
+        0.14
+      ]
+    },
+    "d_fti_cbf_minus_base": {
+      "pt": -13.2131,
+      "bonf_ci": [
+        -36.2489,
+        10.7202
+      ],
+      "ci95": [
+        -32.2974,
+        5.9891
+      ]
+    },
+    "d_rate_cbf_minus_base": {
+      "pt": -0.6016,
+      "bonf_ci": [
+        -1.7404,
+        0.5675
+      ],
+      "ci95": [
+        -1.5492,
+        0.3452
+      ]
+    },
+    "d_ms_total_cbf_minus_base": {
+      "pt": -0.214,
+      "bonf_ci": [
+        -1.5764,
+        1.185
+      ],
+      "ci95": [
+        -1.3439,
+        0.9366
+      ]
+    },
+    "d_ms_postK_cbf_minus_base": {
+      "pt": -0.284,
+      "bonf_ci": [
+        -1.7145,
+        1.1551
+      ],
+      "ci95": [
+        -1.4569,
+        0.9158
+      ]
+    },
+    "d_succ_total_gs_minus_base": {
+      "pt": 0.008,
+      "bonf_ci": [
+        -0.024,
+        0.04
+      ],
+      "ci95": [
+        -0.02,
+        0.036
+      ]
+    },
+    "d_succ_at60_gs_minus_base": {
+      "pt": -0.008,
+      "bonf_ci": [
+        -0.032,
+        0.012
+      ],
+      "ci95": [
+        -0.028,
+        0.012
+      ]
+    },
+    "d_fti_gs_minus_base": {
+      "pt": -12.3843,
+      "bonf_ci": [
+        -22.2523,
+        -4.1052
+      ],
+      "ci95": [
+        -20.4678,
+        -5.4291
+      ]
+    },
+    "d_rate_gs_minus_base": {
+      "pt": -0.6146,
+      "bonf_ci": [
+        -1.1049,
+        -0.2074
+      ],
+      "ci95": [
+        -1.0108,
+        -0.2718
+      ]
+    },
+    "d_ms_postK_gs_minus_base": {
+      "pt": -0.0545,
+      "bonf_ci": [
+        -0.5372,
+        0.4184
+      ],
+      "ci95": [
+        -0.4502,
+        0.3225
+      ]
+    },
+    "d_succ_total_cbf_minus_gs": {
+      "pt": 0.064,
+      "bonf_ci": [
+        -0.028,
+        0.152
+      ],
+      "ci95": [
+        -0.012,
+        0.136
+      ]
+    },
+    "d_fti_cbf_minus_gs": {
+      "pt": -0.8289,
+      "bonf_ci": [
+        -20.5286,
+        20.2748
+      ],
+      "ci95": [
+        -17.3417,
+        16.004
+      ]
+    },
+    "d_rate_cbf_minus_gs": {
+      "pt": 0.0129,
+      "bonf_ci": [
+        -0.9763,
+        1.0513
+      ],
+      "ci95": [
+        -0.8138,
+        0.8467
+      ]
+    }
+  },
+  "gate_descriptive": {
+    "n_flagged": 51,
+    "n_flag_hard": 44,
+    "n_flag_easy": 7,
+    "hard_recall_flagged": 0.4731,
+    "easy_fpr_flagged": 0.0446,
+    "gs_unflagged_bitwise_mismatch_count": 0,
+    "max_preK_z_diff": 0.0
+  },
+  "transition_by_gs_flag_and_base_outcome": {
+    "gs_flag=False_base_succ=False": {
+      "n": 49,
+      "gs_succ": 0,
+      "cbf_succ": 35,
+      "gs_rate": 0.0,
+      "cbf_rate": 0.7143,
+      "mean_cbf_minus_gs_succ": 0.7143
+    },
+    "gs_flag=False_base_succ=True": {
+      "n": 150,
+      "gs_succ": 150,
+      "cbf_succ": 117,
+      "gs_rate": 1.0,
+      "cbf_rate": 0.78,
+      "mean_cbf_minus_gs_succ": -0.22
+    },
+    "gs_flag=True_base_succ=False": {
+      "n": 44,
+      "gs_succ": 7,
+      "cbf_succ": 20,
+      "gs_rate": 0.1591,
+      "cbf_rate": 0.4545,
+      "mean_cbf_minus_gs_succ": 0.2955
+    },
+    "gs_flag=True_base_succ=True": {
+      "n": 7,
+      "gs_succ": 2,
+      "cbf_succ": 3,
+      "gs_rate": 0.2857,
+      "cbf_rate": 0.4286,
+      "mean_cbf_minus_gs_succ": 0.1429
+    }
+  },
+  "per_policy_seed_succ_descriptive": {
+    "1": {
+      "System-Baseline": 0.66,
+      "System-GS": 0.7,
+      "System-CBF": 0.74
+    },
+    "2": {
+      "System-Baseline": 0.56,
+      "System-GS": 0.6,
+      "System-CBF": 0.66
+    },
+    "3": {
+      "System-Baseline": 0.6,
+      "System-GS": 0.6,
+      "System-CBF": 0.64
+    },
+    "4": {
+      "System-Baseline": 0.58,
+      "System-GS": 0.58,
+      "System-CBF": 0.78
+    },
+    "5": {
+      "System-Baseline": 0.74,
+      "System-GS": 0.7,
+      "System-CBF": 0.68
+    }
+  },
+  "sealed_segment": "81000-81199 UNTOUCHED",
+  "cross_offset_descriptive_plus10_vs_plus15": {
+    "note": "跨偏移描述性汇总：+10mm（761600-761849）与 +15mm（762000-762249）使用不同独立新段，仅比较各系统水平点估与偏移变化方向，不作跨段配对 CI",
+    "ref_plus10_analysis_sha16": "03a5f826bf668c30",
+    "branch_plus10": "mixed_or_indeterminate_report_all_ci",
+    "branch_plus15": "branchC_cbf_succ_adv_not_replicated_gs_load_stable",
+    "systems_plus10_vs_plus15": {
+      "System-Baseline": {
+        "succ_plus10": 0.668,
+        "succ_plus15": 0.628,
+        "easy_ret_plus10": 1.0,
+        "easy_ret_plus15": 1.0,
+        "fti_plus10": 61.975,
+        "fti_plus15": 55.057,
+        "rate_plus10": 3.5754,
+        "rate_plus15": 3.2843
+      },
+      "System-GS": {
+        "succ_plus10": 0.676,
+        "succ_plus15": 0.636,
+        "easy_ret_plus10": 1.0,
+        "easy_ret_plus15": 0.9682,
+        "fti_plus10": 34.404,
+        "fti_plus15": 42.673,
+        "rate_plus10": 2.2004,
+        "rate_plus15": 2.6697
+      },
+      "System-CBF": {
+        "succ_plus10": 0.76,
+        "succ_plus15": 0.7,
+        "easy_ret_plus10": 0.8383,
+        "easy_ret_plus15": 0.7643,
+        "fti_plus10": 28.51,
+        "fti_plus15": 41.844,
+        "rate_plus10": 2.0338,
+        "rate_plus15": 2.6827
+      }
+    }
+  }
+}

@@ -1,0 +1,59 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /data/miniconda/envs/dsrl/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Created environment with name NutAssemblySquare
+Action size is 7
+/data/miniconda/envs/dsrl/lib/python3.10/site-packages/gymnasium/spaces/box.py:236: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+/data/miniconda/envs/dsrl/lib/python3.10/site-packages/gymnasium/spaces/box.py:306: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+[PRECHECK 1/48] seed=760100 succ=1 f_mean=0.134 f_max=0.22 task_r_sum=-103.0 wall=21.9s
+[PRECHECK 2/48] seed=760101 succ=1 f_mean=0.740 f_max=26.58 task_r_sum=-96.0 wall=21.9s
+[PRECHECK 3/48] seed=760102 succ=0 f_mean=0.155 f_max=0.18 task_r_sum=-400.0 wall=22.6s
+[PRECHECK 4/48] seed=760103 succ=1 f_mean=0.228 f_max=12.40 task_r_sum=-122.0 wall=21.9s
+[PRECHECK 5/48] seed=760104 succ=1 f_mean=2.954 f_max=42.25 task_r_sum=-234.0 wall=21.9s
+[PRECHECK 6/48] seed=760105 succ=1 f_mean=0.609 f_max=15.41 task_r_sum=-149.0 wall=22.1s
+[PRECHECK 7/48] seed=760106 succ=1 f_mean=0.671 f_max=45.94 task_r_sum=-110.0 wall=21.7s
+[PRECHECK 8/48] seed=760107 succ=0 f_mean=20.962 f_max=64.40 task_r_sum=-400.0 wall=24.2s
+[PRECHECK 9/48] seed=760108 succ=1 f_mean=0.267 f_max=13.80 task_r_sum=-114.0 wall=21.9s
+[PRECHECK 10/48] seed=760109 succ=1 f_mean=0.170 f_max=10.02 task_r_sum=-108.0 wall=21.9s
+[PRECHECK 11/48] seed=760110 succ=1 f_mean=0.156 f_max=6.43 task_r_sum=-118.0 wall=21.7s
+[PRECHECK 12/48] seed=760111 succ=0 f_mean=4.216 f_max=45.81 task_r_sum=-400.0 wall=21.9s
+[PRECHECK 13/48] seed=760112 succ=1 f_mean=0.338 f_max=36.91 task_r_sum=-126.0 wall=21.8s
+[PRECHECK 14/48] seed=760113 succ=0 f_mean=12.484 f_max=94.16 task_r_sum=-400.0 wall=22.2s
+[PRECHECK 15/48] seed=760114 succ=1 f_mean=0.285 f_max=8.68 task_r_sum=-126.0 wall=22.0s
+[PRECHECK 16/48] seed=760115 succ=1 f_mean=0.161 f_max=8.43 task_r_sum=-114.0 wall=21.7s
+[PRECHECK 17/48] seed=760116 succ=0 f_mean=9.333 f_max=19.39 task_r_sum=-400.0 wall=22.7s
+[PRECHECK 18/48] seed=760117 succ=1 f_mean=0.135 f_max=1.49 task_r_sum=-114.0 wall=21.6s
+[PRECHECK 19/48] seed=760118 succ=1 f_mean=0.944 f_max=29.26 task_r_sum=-178.0 wall=21.7s
+[PRECHECK 20/48] seed=760119 succ=1 f_mean=0.559 f_max=38.57 task_r_sum=-115.0 wall=22.2s
+[PRECHECK 21/48] seed=760120 succ=1 f_mean=0.427 f_max=36.29 task_r_sum=-130.0 wall=21.9s
+[PRECHECK 22/48] seed=760121 succ=1 f_mean=0.567 f_max=36.51 task_r_sum=-110.0 wall=21.8s
+[PRECHECK 23/48] seed=760122 succ=1 f_mean=0.186 f_max=7.63 task_r_sum=-106.0 wall=22.0s
+[PRECHECK 24/48] seed=760123 succ=1 f_mean=0.143 f_max=3.52 task_r_sum=-110.0 wall=21.7s
+[PRECHECK 25/48] seed=760124 succ=1 f_mean=0.526 f_max=33.64 task_r_sum=-262.0 wall=21.8s
+[PRECHECK 26/48] seed=760125 succ=1 f_mean=0.187 f_max=8.70 task_r_sum=-114.0 wall=21.9s
+[PRECHECK 27/48] seed=760126 succ=1 f_mean=0.957 f_max=33.23 task_r_sum=-114.0 wall=22.2s
+[PRECHECK 28/48] seed=760127 succ=1 f_mean=0.160 f_max=4.45 task_r_sum=-110.0 wall=21.9s
+[PRECHECK 29/48] seed=760128 succ=1 f_mean=0.261 f_max=27.28 task_r_sum=-106.0 wall=21.8s
+[PRECHECK 30/48] seed=760129 succ=1 f_mean=0.145 f_max=3.23 task_r_sum=-118.0 wall=21.7s
+[PRECHECK 31/48] seed=760130 succ=1 f_mean=0.515 f_max=21.20 task_r_sum=-106.0 wall=22.2s
+[PRECHECK 32/48] seed=760131 succ=1 f_mean=0.983 f_max=37.06 task_r_sum=-114.0 wall=22.4s
+[PRECHECK 33/48] seed=760132 succ=0 f_mean=0.421 f_max=25.60 task_r_sum=-400.0 wall=22.7s
+[PRECHECK 34/48] seed=760133 succ=0 f_mean=0.155 f_max=0.18 task_r_sum=-400.0 wall=22.1s
+[PRECHECK 35/48] seed=760134 succ=1 f_mean=0.133 f_max=0.25 task_r_sum=-102.0 wall=21.9s
+[PRECHECK 36/48] seed=760135 succ=1 f_mean=0.632 f_max=47.49 task_r_sum=-118.0 wall=21.8s
+[PRECHECK 37/48] seed=760136 succ=1 f_mean=0.133 f_max=0.20 task_r_sum=-118.0 wall=21.8s
+[PRECHECK 38/48] seed=760137 succ=1 f_mean=0.241 f_max=15.99 task_r_sum=-110.0 wall=21.9s
+[PRECHECK 39/48] seed=760138 succ=1 f_mean=3.242 f_max=31.71 task_r_sum=-189.0 wall=21.9s
+[PRECHECK 40/48] seed=760139 succ=1 f_mean=0.296 f_max=13.78 task_r_sum=-130.0 wall=22.0s
+[PRECHECK 41/48] seed=760140 succ=1 f_mean=0.162 f_max=7.95 task_r_sum=-134.0 wall=21.8s
+[PRECHECK 42/48] seed=760141 succ=1 f_mean=0.206 f_max=11.94 task_r_sum=-114.0 wall=22.0s
+[PRECHECK 43/48] seed=760142 succ=1 f_mean=0.398 f_max=24.01 task_r_sum=-130.0 wall=21.9s
+[PRECHECK 44/48] seed=760143 succ=1 f_mean=0.411 f_max=36.24 task_r_sum=-106.0 wall=22.0s
+[PRECHECK 45/48] seed=760144 succ=1 f_mean=0.654 f_max=34.76 task_r_sum=-102.0 wall=21.8s
+[PRECHECK 46/48] seed=760145 succ=1 f_mean=1.250 f_max=24.45 task_r_sum=-155.0 wall=21.9s
+[PRECHECK 47/48] seed=760146 succ=1 f_mean=0.603 f_max=38.17 task_r_sum=-122.0 wall=21.9s
+[PRECHECK 48/48] seed=760147 succ=1 f_mean=0.256 f_max=18.38 task_r_sum=-131.0 wall=21.8s
+{"status": "PRECHECK_PASS_SELECTED_A", "selected": {"name": "A", "F_TH": 4.0, "DELTA": 4.0, "BETA": 0.04, "PEN_CAP": 0.6}}
+B1_PRECHECK_DONE

@@ -1,0 +1,30 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /data/miniconda/envs/dsrl/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Created environment with name NutAssemblySquare
+Action size is 7
+[RG feas 1/150] seed=760702 base=1 flC=1 flA=1 RC=1 RCA=1 wall=11s
+[RG feas 10/150] seed=760711 base=1 flC=1 flA=1 RC=1 RCA=1 wall=385s
+[RG feas 20/150] seed=760721 base=1 flC=1 flA=1 RC=1 RCA=1 wall=669s
+[RG feas 30/150] seed=760731 base=1 flC=1 flA=1 RC=1 RCA=1 wall=957s
+[RG feas 40/150] seed=760741 base=1 flC=1 flA=1 RC=1 RCA=1 wall=1079s
+[RG feas 50/150] seed=760751 base=1 flC=1 flA=1 RC=1 RCA=1 wall=1517s
+[RG feas 60/150] seed=760761 base=1 flC=1 flA=1 RC=1 RCA=1 wall=1760s
+[RG feas 70/150] seed=760771 base=1 flC=1 flA=1 RC=1 RCA=1 wall=1943s
+[RG feas 80/150] seed=760781 base=1 flC=1 flA=1 RC=1 RCA=1 wall=2314s
+[RG feas 90/150] seed=760791 base=1 flC=1 flA=1 RC=1 RCA=1 wall=2813s
+[RG feas 100/150] seed=760801 base=1 flC=1 flA=1 RC=1 RCA=1 wall=3116s
+[RG feas 110/150] seed=760811 base=0 flC=0 flA=0 RC=0 RCA=0 wall=3433s
+[RG feas 120/150] seed=760821 base=1 flC=1 flA=1 RC=1 RCA=1 wall=3646s
+[RG feas 130/150] seed=760831 base=1 flC=1 flA=1 RC=1 RCA=1 wall=3932s
+[RG feas 140/150] seed=760841 base=0 flC=1 flA=1 RC=0 RCA=0 wall=4448s
+[RG feas 150/150] seed=760851 base=0 flC=0 flA=0 RC=0 RCA=0 wall=4741s
+RECGATE_RUN_DONE
+{
+  "selected": null,
+  "full_ok": [],
+  "succ_only": []
+}
+R_CBF {"t_gate": 0.5, "pass_succ_feas": false, "pass_full_feas": false, "flagged_n": 120, "n_flag_hard": 15, "n_flag_easy": 105, "hard_flag_recall": 0.3659, "easy_fpr": 0.9633, "succ_total": 0.7533, "succ_minus_base_pt": 0.0267, "d_succ_ci95": [-0.0067, 0.0667], "hard_rec_e2e": 0.1463, "hard_wilson95": [0.0688, 0.2844], "easy_ret": 0.9817, "easy_wilson95": [0.9356, 0.995], "marked_hard_conv": 0.4, "n_marked_hard": 15, "d_fti_bonf975": [-5.3824, -16.2712, 3.8746], "d_ms_bonf975": [0.209, -0.9227, 1.2464], "d_fti_95": [-5.3824, -14.6331, 2.8867], "d_ms_95": [0.209, -0.7727, 1.1431], "descriptive_d_postK_fti_95": [-5.3824, -14.6331, 2.8867], "descriptive_raw_branch_hard_rec_all_hard": 0.2927, "pass_g1_adm_fromK_ref_plus05_supplementary": false, "adm_ref_minus_succ_diff_note": "succ - CF_U_ADM_K = +0.0266（参照为 K 后 adm15，非 t=0 全程 adm15）"}
+R_CBF_ADM {"t_gate": 0.6, "pass_succ_feas": false, "pass_full_feas": false, "flagged_n": 125, "n_flag_hard": 20, "n_flag_easy": 105, "hard_flag_recall": 0.4878, "easy_fpr": 0.9633, "succ_total": 0.74, "succ_minus_base_pt": 0.0133, "d_succ_ci95": [-0.0333, 0.06], "hard_rec_e2e": 0.1951, "hard_wilson95": [0.1023, 0.3401], "easy_ret": 0.945, "easy_wilson95": [0.8851, 0.9745], "marked_hard_conv": 0.4, "n_marked_hard": 20, "d_fti_bonf975": [-4.4777, -17.232, 7.8793], "d_ms_bonf975": [-0.2107, -1.3571, 0.8412], "d_fti_95": [-4.4777, -15.7056, 6.0807], "d_ms_95": [-0.2107, -1.1962, 0.7285], "descriptive_d_postK_fti_95": [-4.4777, -15.7056, 6.0807], "descriptive_raw_branch_hard_rec_all_hard": 0.2683, "pass_g1_adm_fromK_ref_plus05_supplementary": false, "adm_ref_minus_succ_diff_note": "succ - CF_U_ADM_K = +0.0133（参照为 K 后 adm15，非 t=0 全程 adm15）"}
+RECGATE_FEAS_ANALYZE_DONE

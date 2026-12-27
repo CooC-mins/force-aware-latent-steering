@@ -1,0 +1,9 @@
+你是预审复核员（只读静态审查 plan 模式，严禁修改文件或运行 GPU）。上一轮复核已给 PASS_TO_FREEZE（见 /data/coding/dsrl/v2_stuck_gated_2026-12-16/cbf_v2_controlled/gemini_preflight_recheck.md）。之后在正式数据 0 行、PREREG 未冻结的真实 GPU 训练冒烟中暴露一条断言口径笔误并已修，另顺带改了一个纯测试核验脚本的 draft 分支。请只核对本次改动是否安全且无新问题：
+
+1) /data/coding/dsrl/v2_stuck_gated_2026-12-16/cbf_v2_controlled/train_cbf_v2_warm.py 中 execute_training 预填循环后断言：原来写 model.replay_buffer.size() >= prefill_transitions（其中 prefill_transitions 累加了 env.num_envs，即 16），现改为 model.replay_buffer.size() == int(n_prefill_vec)（其中 n_prefill_vec 是 _store_transition 调用次数，冒烟为 8、正式为 2500），print 同步改为 rows=...。背景：SB3 ReplayBuffer.size() 返回 self.pos（已写入 vec 行数，每次 add 写一行含 n_envs 个转移）。请对照 /data/coding/dsrl/stable-baselines3/stable_baselines3/common/buffers.py 的 add 与 size 以及 _store_transition 核实：新断言是否与实际写入行数精确一致、无误杀正常预填风险？
+
+2) /data/coding/dsrl/v2_stuck_gated_2026-12-16/cbf_v2_controlled/verify_freeze_ready.py 的 --draft-check 分支改为不依赖 b1_penalty_frozen.json 是否存在而直接短路返回（正式冻结模式即不带 --draft-check 时运行的分支逻辑未变：仍强制无 __PEN_ 占位符、核对 penalty json sha 与 F_TH/DELTA/BETA/PEN_CAP k=v 参数与 TRAIN_HYPER 含 n_envs=4 字符串并核验正式产物 0 存在）。请核对正式模式检查没有任何削弱。
+
+3) /data/coding/dsrl/v2_stuck_gated_2026-12-16/cbf_v2_controlled/PREREG_CBF_V2_B1.md 仅更新了上述两个文件的 sha16 表行，其余正文与 __PEN_JSON_SHA16__、__PEN_PARAMS_LINE__ 两个占位符原样未动。
+
+输出第一行严格 VERDICT: PASS_TO_FREEZE 或 VERDICT: BLOCK，随后 Blocker/Major/Minor 三节（无则写 None）。

@@ -46,3 +46,24 @@
 - CBF 三系统对照在 18:33 冒烟通过（`CBF_SMOKE_PASS`）后首次启动正式时，先写 `cbf_compare_meta.json` 再无条件 `open(out_path)` 读 `done`，因新 run 的 `cbf_compare_episodes.jsonl` 尚未创建而抛 `FileNotFoundError` 退出（`PIPELINE_EXIT=1`），**0 行正式回合数据产生**（`episodes.jsonl` 从未生成）。根因同 Stage 1b 首启：冒烟分支不经过正式 resume 初始化段。
 - 处置完全按 append-only 与 0 数据修订先例：原 meta 原地改名 `cbf_compare_meta.zero_data_crash_18-33-33.json`（sha256 前后一致 `12af6ce9494dee...`），旧退出码与日志一并改名保留；仅补 `if os.path.exists(out_path):` 守卫，另立 `PREREG_AMENDMENT_01.md`（原 PREREG 未改，sha16 `59c55f2c0359e647`），新 `eval_cbf_compare.py` sha16 `a0575700dd0e9652`。重启再次冒烟通过后于 18:42 正式开跑，首行 `unflag_eq=True`。
 - 连带运维规范：所有“先写 meta 再读 out”模式必须先判断 `out_path` 存在；链条等待条件一律用**原子退出文件存在性**或 **PID `kill -0`**，禁止用 `pgrep -f` 匹配脚本名。
+
+## Q11. `fixed_force_penalty`（历史称 CBF）训练力惩罚几乎零激活——机制表述勘误（行为实测数据不作废）
+- **发现时间**：2026-12-27 下午（SG 实验在跑期间，纯 CPU 只读审计源码、hydra 配置、tensorboard 与训练 stdout 日志）。
+- **代码与配置事实**：
+  1. `train_dsrl_cbf.py` 与 `train_dsrl.py` 经 `diff -w` 核对**仅差两行**（`CBFRewardWrapper` 的 import 与包装）；5 对 `CKPTS_BASE[ps]` 与 `fixed_force_penalty_seed{ps}` 的 `.hydra/config.yaml` **逐键完全一致**（同为 `seed=ps` 1..5、`utd=20`、`actor_lr=0.0003`、`ent_coef=-1`、`init_rollout_steps=2001`、`n_envs=4` 等，且训练脚本未锁 `cudnn.deterministic`/`use_deterministic_algorithms`）。
+  2. `CBFRewardWrapper(f_max=400.0, alpha=0.001)` 包在 `ActionChunkWrapper` **外层**：每个 4 步 chunk 只在其 `step` 末尾读一次力；力读取对象是 **3 个夹爪刚体**（`gripper0_eef`/`gripper0_rightfinger`/`gripper0_leftfinger`）`cfrc_ext` 分量绝对值累加后取 L2 范数，**不是**评测指标 `oe_sum_pegenv`（后者为 `SquareNut`（`geom_kind='obj'`）与孔板/环境接触的逐接触力范数之和，见 `src/steer_comply/force_sensor.py`）。阈值 `400` 与真实 `cfrc_ext` 读数尺度错配。
+- **训练日志铁证**：`logs/cbf_seed2_20261122_2312.log`、`logs/cbf_seed5_20261130_1136.log`、`logs/multiseed_lane_b_auto.log` 等真实 stdout 中 `[CBF]` 窗口统计显示 `force_mean≈1.58–4.83`、`force_max` 多在 `134.9–373.4`、`violation_rate <= 0.00015`（绝大多数窗口 `0.000000`）、**`penalty_mean=0.000000`**。即训练期 `-0.001*(F-400)^2` 惩罚几乎从未触发，对策略梯度的实际贡献近似 0。
+- **隔离/勘误范围（只勘误机制归因与命名，不删除/作废实测行为数据）**：
+  - **继续有效**：所有在冻结评测协议下实测的 `fixed_force_penalty` 权重的 `success`、`oe_fti`、`oe_ms_peak`、轨迹、hard_rec/easy_ret 数字（含 12-02 native success、CBFF、PG 的 `CBF_t0` 等），其数值与配对统计本身不受影响。
+  - **必须更正的表述**：历史文档、台账 claim 文本（含 Q1 连带命名映射与 `CBF_SYSTEM_COMPARE_MIXED` 中“训练期力惩罚微调（CBF）”措辞）凡把该权重行为差异归因于“力惩罚/力正则生效”的说法一律挂 `[ERRATA-Q11]`。正确表述为：**一组与 baseline 配置完全相同、仅多套了一个几乎零惩罚 wrapper 的独立 DSRL 微调训练产物，因 RL 训练非确定性与探索轨迹混沌分叉落在不同的策略盆地**（tensorboard `rollout/success_rate` 早期轨迹显著不同佐证）。
+  - **对论文叙事的影响**：`CBF` 不能再无修饰地称为“力正则专家/力惩罚专家”；相关双专家机制解释改为基于实测行为的能力互补/策略盆地多样性，或须以真正受控、惩罚确实非零且作用在 `oe` 口径上的新训练实验重新建立“力正则”因果链。PG 预注册主裁决 `easy_protection_only_no_sig_succ_gain` 与 PT 归档裁决不受此勘误改变（它们本就只判行为指标）。
+- **附带核实的正确代码事实**：`DSRL.load` 加载的 checkpoint zip 内 `policy.pth` 同时包含 `actor.*`（16 键）与 `critic.*`（28 键），并另存 `critic_noise.pth` 与 optimizer，故 `DSRL.load` 可恢复 actor+critic；DSRL 的 replay buffer 存的是**去噪后的环境动作块**（`dsrl.py:451 buffer_action = action`），故 `resume_dsrl_cbf.py` 手动 `replay_buffer.add` 传入 `predict_diffused` 动作的量纲类型方向一致，但其手动循环在 episode `done` 边界及 `terminal_observation` 处理上是否严谨须在使用前另行静态审查（建议改用官方 `utils.collect_rollouts` 或经过审查的等价实现）。
+
+## Q12. 对 Q11 的精度修正（补正“惩罚梯度贡献≈0”的过度简化；Q11 的因果隔离结论保留并加强）
+- **缘起**：2026-12-27 14:10 Gemini Neon 审查时指出 Q11 把多数零违例窗口外推成“梯度贡献实质为 0”不精确。Kimi 随后用脚本逐行扫了 `logs/cbf_seed2_*.log`..`cbf_seed5_*.log` 的**全部 16 行/worker 序列**（非只抽样第 0/4/8/12/15 行）核实，Neon 的数字全部属实。
+- **核实后的精确事实**：
+  - 每个日志含 16 行 `[CBF]`（4 worker × 20k 本地 chunk 步 × 4 窗口）。非零惩罚窗口数：seed2 为 **3/16**、seed3 **4/16**、seed4 **5/16**、seed5 **1/16**（合计 13/80 个已记录 worker 窗口非零，其余 67/80 严格为 0）。
+  - **但触发的少数惩罚是巨大平方尖峰**（`alpha=0.001`）：seed3 `force_max=971.963` 对应单 chunk `penalty_mean=-0.016357`（单步惩罚 **`-327.14`**）；seed4 `force_max=676.904`（3 次违例合计窗口惩罚 `-86.92`）；seed2 `force_max=627.648`（单步 **`-51.82`**）；seed5 `force_max=479.018`（单步 `-6.24`）。
+  - 对照任务奖励尺度（`reward_offset=1`）：单 env step 任务奖励 `r_task = 1 - 1 = 0`（成功时）或 `0 - 1 = -1`（未成功时），故 `ActionChunkWrapper` 单 chunk 原始任务奖励区间为 **`[-4, 0]`**，整局 400 步任务回报区间为 **`[-400, 0]`**。一个 `-327` 的 chunk 奖励尖峰相当于单 chunk 任务回报的 **80 倍量级**，在 `UTD=20` 与 replay buffer 中构成**极端离群 TD 冲击（TD outlier）**，绝非受控连续力正则；同时它对正常低力状态又 0 覆盖（67/80 窗口严格无信号）。
+  - 另核实 `DSRL` checkpoint `policy.pth` 实测同时含 `actor`（16 键）、`critic`（28 键）与 **`critic_target`（28 键）**；`critic_noise` 单独存于 `critic_noise.pth`，而 `DSRL._get_torch_save_params` **未列 `critic_noise.optimizer`**（暖启动加载时其 Adam 动量会重置，需知情）。
+- **修正后的统一结论（取代 Q11 中“梯度贡献实质为 0”的措辞）**：`fixed_force_penalty` 的训练奖励 = **99.99%+ 步与 baseline 完全相同 + 极稀疏但幅度可达 `-327`/chunk 的夹爪 `cfrc_ext>400N` 极端离群惩罚尖峰（作用于错误刚体、末步采样、无平滑覆盖）**。因此它**不是**受控平滑力正则专家，也不能简单当作“零惩罚同分布复跑”——它是“独立随机 RL 训练盆地 + 极端稀疏尖峰扰动”混合产物。Q11 的核心裁决（**禁止在论文中称为受控 force-regularized / CBF 安全专家；实测行为数据仍有效**）不变且更加坚实。

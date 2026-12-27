@@ -1,0 +1,184 @@
+{
+  "created": "2026-12-26 17:45:31",
+  "study_type": "pre_registered_pure_training_feasibility_branch_study_for_recoverability_gated_handoff",
+  "seed_segment": "760702-760851 (fresh pure training segment; disjoint from gate_clf train 760000-760499, pilot1 760500-760619, snapshot bank; offset +0.01)",
+  "dev_exposure_count": "0 new dev simulations",
+  "determinism_mode": "same_proc_cublas_locked_shared_base_dp",
+  "code_and_ckpt_sha256_16": {
+    "run": "fd67ae2c0c3904c2",
+    "core": "3dcb3a2e7e98f46a",
+    "analyze": "3b2ae71f8c03d517",
+    "gate_params": "9223b8c10a846550",
+    "gate_clf": "01adb296e47f5134",
+    "base_dp_ckpt": "e4b391aedc33e8a9"
+  },
+  "metric_scope": {
+    "g12_gate": "point: hard_rec_e2e>=0.25 & easy_ret>=0.92 & succ_total>=baseline+0.02; supplementary flag vs CF_U_ADM_K (adm15 from K only, NOT full-episode adm15 from t=0)",
+    "g3_feas": "d_fti and d_ms_peak paired mean Bonferroni M=2 97.5% CI upper<0 (ordinary 95% CI also reported); oe_ms_peak for flagged = max(pre_ms, branch_ms) includes pre-K max (unflagged diff=0)",
+    "counterfactual_exactness": "unflagged handoff uses baseline metrics verbatim (I=0); flagged uses pre-FTI/peak + branch with shared branch_seed per seed so online handoff re-seeding at K matches branch",
+    "t_grid_freeze": "R_CBF uses p_fail<=0.5; R_CBF_ADM uses p_fail<=0.6; fixed from prior pure-training pilot before fresh seeds"
+  },
+  "falsification_rule": {
+    "pass_full_candidates": [],
+    "pass_succ_only_candidates": [],
+    "selected_for_dev_candidate": null,
+    "auto_run_dev": false,
+    "requires_user_approval_for_dev": true,
+    "wording": "两个 Recoverability-Gate Handoff 候选变体均未通过成功率预演门：说明从可恢复性导向门控（p_fail<=t）切入仍不足以在 K=20 事后接管上同时达成 hard 恢复与 easy 保留/净增益，如实封存负结果，不触碰 dev/sealed。"
+  },
+  "prereg_mtime_epoch": 1798273165.9369597,
+  "prereg_unmodified": true,
+  "B": 10000,
+  "boot_seed": 20261226,
+  "baseline": {
+    "succ_total": 0.7267,
+    "n_easy": 109,
+    "n_hard": 41,
+    "n_branch_executed": 150,
+    "descriptive_U_CBF_unconditional_handoff": {
+      "succ_total": 0.7733,
+      "hard_rec": 0.2927,
+      "easy_ret": 0.9541,
+      "d_fti": [
+        1.6565,
+        -17.8145,
+        22.715
+      ],
+      "d_ms": [
+        0.6893,
+        -0.4033,
+        1.742
+      ]
+    },
+    "descriptive_U_ADM_K_unconditional_adm15_from_K": {
+      "succ_total": 0.7267,
+      "hard_rec": 0.1707,
+      "easy_ret": 0.9358,
+      "d_fti": [
+        -6.2922,
+        -19.2938,
+        6.3366
+      ],
+      "d_ms": [
+        -0.5807,
+        -1.3802,
+        0.1972
+      ]
+    }
+  },
+  "variants": {
+    "R_CBF": {
+      "t_gate": 0.5,
+      "pass_succ_feas": false,
+      "pass_full_feas": false,
+      "flagged_n": 120,
+      "n_flag_hard": 15,
+      "n_flag_easy": 105,
+      "hard_flag_recall": 0.3659,
+      "easy_fpr": 0.9633,
+      "succ_total": 0.7533,
+      "succ_minus_base_pt": 0.0267,
+      "d_succ_ci95": [
+        -0.0067,
+        0.0667
+      ],
+      "hard_rec_e2e": 0.1463,
+      "hard_wilson95": [
+        0.0688,
+        0.2844
+      ],
+      "easy_ret": 0.9817,
+      "easy_wilson95": [
+        0.9356,
+        0.995
+      ],
+      "marked_hard_conv": 0.4,
+      "n_marked_hard": 15,
+      "d_fti_bonf975": [
+        -5.3824,
+        -16.2712,
+        3.8746
+      ],
+      "d_ms_bonf975": [
+        0.209,
+        -0.9227,
+        1.2464
+      ],
+      "d_fti_95": [
+        -5.3824,
+        -14.6331,
+        2.8867
+      ],
+      "d_ms_95": [
+        0.209,
+        -0.7727,
+        1.1431
+      ],
+      "descriptive_d_postK_fti_95": [
+        -5.3824,
+        -14.6331,
+        2.8867
+      ],
+      "descriptive_raw_branch_hard_rec_all_hard": 0.2927,
+      "pass_g1_adm_fromK_ref_plus05_supplementary": false,
+      "adm_ref_minus_succ_diff_note": "succ - CF_U_ADM_K = +0.0266（参照为 K 后 adm15，非 t=0 全程 adm15）"
+    },
+    "R_CBF_ADM": {
+      "t_gate": 0.6,
+      "pass_succ_feas": false,
+      "pass_full_feas": false,
+      "flagged_n": 125,
+      "n_flag_hard": 20,
+      "n_flag_easy": 105,
+      "hard_flag_recall": 0.4878,
+      "easy_fpr": 0.9633,
+      "succ_total": 0.74,
+      "succ_minus_base_pt": 0.0133,
+      "d_succ_ci95": [
+        -0.0333,
+        0.06
+      ],
+      "hard_rec_e2e": 0.1951,
+      "hard_wilson95": [
+        0.1023,
+        0.3401
+      ],
+      "easy_ret": 0.945,
+      "easy_wilson95": [
+        0.8851,
+        0.9745
+      ],
+      "marked_hard_conv": 0.4,
+      "n_marked_hard": 20,
+      "d_fti_bonf975": [
+        -4.4777,
+        -17.232,
+        7.8793
+      ],
+      "d_ms_bonf975": [
+        -0.2107,
+        -1.3571,
+        0.8412
+      ],
+      "d_fti_95": [
+        -4.4777,
+        -15.7056,
+        6.0807
+      ],
+      "d_ms_95": [
+        -0.2107,
+        -1.1962,
+        0.7285
+      ],
+      "descriptive_d_postK_fti_95": [
+        -4.4777,
+        -15.7056,
+        6.0807
+      ],
+      "descriptive_raw_branch_hard_rec_all_hard": 0.2683,
+      "pass_g1_adm_fromK_ref_plus05_supplementary": false,
+      "adm_ref_minus_succ_diff_note": "succ - CF_U_ADM_K = +0.0133（参照为 K 后 adm15，非 t=0 全程 adm15）"
+    }
+  },
+  "sealed_segment": "81000-81199 UNTOUCHED"
+}

@@ -1,0 +1,27 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /data/miniconda/envs/dsrl/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Created environment with name NutAssemblySquare
+Action size is 7
+[HF feas 1/120] seed=760500 base=1 flag=0 HC=1 HCA=1 elapsed=9s
+[HF feas 10/120] seed=760509 base=1 flag=0 HC=1 HCA=1 elapsed=129s
+[HF feas 20/120] seed=760519 base=1 flag=0 HC=1 HCA=1 elapsed=523s
+[HF feas 30/120] seed=760529 base=0 flag=0 HC=0 HCA=0 elapsed=858s
+[HF feas 40/120] seed=760539 base=1 flag=0 HC=1 HCA=1 elapsed=1083s
+[HF feas 50/120] seed=760549 base=1 flag=0 HC=1 HCA=1 elapsed=1315s
+[HF feas 60/120] seed=760559 base=1 flag=0 HC=1 HCA=1 elapsed=1563s
+[HF feas 70/120] seed=760569 base=0 flag=0 HC=0 HCA=0 elapsed=1796s
+[HF feas 80/120] seed=760579 base=0 flag=1 HC=1 HCA=1 elapsed=2128s
+[HF feas 90/120] seed=760589 base=1 flag=0 HC=1 HCA=1 elapsed=2335s
+[HF feas 100/120] seed=760599 base=1 flag=0 HC=1 HCA=1 elapsed=2594s
+[HF feas 110/120] seed=760609 base=0 flag=0 HC=0 HCA=0 elapsed=2902s
+[HF feas 120/120] seed=760619 base=1 flag=0 HC=1 HCA=1 elapsed=3105s
+HANDOFF_FEAS_RUN_DONE
+{
+  "selected": null,
+  "full_ok": [],
+  "succ_only": []
+}
+H_CBF {"pass_succ_feas": false, "pass_full_feas": false, "succ_total": 0.7167, "succ_minus_base_pt": 0.0167, "d_succ_ci95": [-0.0167, 0.05], "hard_rec_e2e": 0.0833, "hard_wilson95": [0.0287, 0.2183], "easy_ret": 0.9881, "easy_wilson95": [0.9356, 0.9979], "marked_hard_conv": 0.1667, "n_marked_hard": 18, "d_fti_bonf975": [0.1573, -22.528, 24.7167], "d_ms_bonf975": [0.1364, -0.5206, 0.9386], "d_fti_95": [0.1573, -19.5184, 20.9923], "d_ms_95": [0.1364, -0.4458, 0.8142], "descriptive_unconditional_branch_hard_rec": 0.3611}
+H_CBF_ADM {"pass_succ_feas": false, "pass_full_feas": false, "succ_total": 0.6917, "succ_minus_base_pt": -0.0083, "d_succ_ci95": [-0.0417, 0.0167], "hard_rec_e2e": 0.0278, "hard_wilson95": [0.0049, 0.1417], "easy_ret": 0.9762, "easy_wilson95": [0.9173, 0.9934], "marked_hard_conv": 0.0556, "n_marked_hard": 18, "d_fti_bonf975": [-9.1583, -29.9759, 7.1772], "d_ms_bonf975": [-0.2659, -0.8344, 0.2186], "d_fti_95": [-9.1583, -26.852, 5.3697], "d_ms_95": [-0.2659, -0.7561, 0.1656], "descriptive_unconditional_branch_hard_rec": 0.2778}
+HANDOFF_FEAS_ANALYZE_DONE

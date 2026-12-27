@@ -1,0 +1,26 @@
+{
+  "created": "2026-12-26 16:25:17",
+  "created_ts": 1798273517.6025453,
+  "prereg_mtime_epoch": 1798273165.9369597,
+  "script_sha256_16": "fd67ae2c0c3904c2",
+  "core_sha256_16": "3dcb3a2e7e98f46a",
+  "analyze_sha256_16": "3b2ae71f8c03d517",
+  "gate_params_sha256_16": "9223b8c10a846550",
+  "t_cbf": 0.5,
+  "t_adm": 0.6,
+  "gate_clf_sha256_16": "01adb296e47f5134",
+  "K": 20,
+  "offset_dx": 0.01,
+  "seed0": 760702,
+  "n": 150,
+  "block": "REC_TRAIN_760702_760851",
+  "cbf_ckpt_sha256_full": {
+    "fixed_force_penalty_seed1": "9b5e209afdbb98e9630fd502ee3ac963b5c7e88d87885170ed33673978169218",
+    "fixed_force_penalty_seed2": "490e121940ec29b3a962eb04a5a4fb3e2b4cfe5291c2e5c8741bfa42d9491362",
+    "fixed_force_penalty_seed3": "2e861c1137ac261d8297ec47a8d8e4be36277c02df1f19599c6f4fd534ace1d9",
+    "fixed_force_penalty_seed4": "f3c764b61de2b6fe067dec363c40b1e3b8f5302420bd8f956910e736460a817a",
+    "fixed_force_penalty_seed5": "dff708e26a57a0c1dc08aeb04217e20892da7d5f3ee9388b8d2d43b618bc0c16"
+  },
+  "base_dp_ckpt_sha256": "e4b391aedc33e8a94bb5cbe25fc737159b64963f51bec22c5e3e104dc1e32373",
+  "cublas_workspace_config": ":4096:8"
+}

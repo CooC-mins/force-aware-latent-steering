@@ -1,10 +1,10 @@
 {
-  "created": "2026-12-26 00:16:01",
+  "created": "2026-12-27 23:30:02",
   "root": "/data/coding/dsrl",
   "files": {
     "AGENTS.md": {
-      "sha256": "39197868af9c780fc96500c0cde69981abbec9cb3c314dbbc127a25e974fd216",
-      "size": 19856
+      "sha256": "455aebe34320489252ea74d5610657c38ca14899ab31ef9684addd8c5bc53a5d",
+      "size": 32149
     },
     "\u6570\u636e\u66f4\u65b0\u8bb0\u5f55_2026-12-24.md": {
       "sha256": "89eb2e80ed1cfdd57fa56d7617f552d55105d8966189daf89a7a15fcbd8d6b4c",
@@ -267,8 +267,8 @@
       "size": 12728
     },
     "v2_stuck_gated_2026-12-16/handoff_feas_pilot/eval_handoff_feas.py": {
-      "sha256": "3293cfe21edbff2f39d7ff0bc7a9509a4f433dafafaa07e0f59ef4e8cffe2e92",
-      "size": 16787
+      "sha256": "5bc8e4e8756f66cb7645ded9c3023bb7f4ee3d6a2983bfa825bd14f2aa474581",
+      "size": 16828
     },
     "v2_stuck_gated_2026-12-16/handoff_feas_pilot/handoff_core.py": {
       "sha256": "7a751254c0f9d593ab23c0a3f144be0b9c03d3f437894dafaf6f931aa9314a2d",
@@ -281,6 +281,354 @@
     "v2_stuck_gated_2026-12-16/handoff_feas_pilot/test_handoff_unit.py": {
       "sha256": "b467168ee5ed73c68becc06270da344f56ad28bdef72a69e86b759b365d7e2d6",
       "size": 1983
+    },
+    "v2_stuck_gated_2026-12-16/handoff_feas_pilot/PREREG_AMENDMENT_01.md": {
+      "sha256": "9f9afd7d2c5f7504cd8c4b5036fdb1ceb402502f5b2f55e9c9ba92c8b692d206",
+      "size": 2643
+    },
+    "v2_stuck_gated_2026-12-16/handoff_feas_pilot/handoff_feas_analysis.json": {
+      "sha256": "8d8f6bf1109062ac7fb8929d54b25c92037fcbafb5ae2d8e1143a10d797990e0",
+      "size": 3812
+    },
+    "v2_stuck_gated_2026-12-16/handoff_feas_pilot/HANDOFF_FEAS_REPORT.md": {
+      "sha256": "aa6d1a51b9744331a6efd27e18da971dae52fbfc0427177127c5413c08240726",
+      "size": 2118
+    },
+    "v2_stuck_gated_2026-12-16/handoff_feas_pilot/analyze_handoff_posthoc.py": {
+      "sha256": "3936a38a1eaedbf11aa8254ccd1e60f7223ff4794bada478a2dd1aab5913ef8a",
+      "size": 8236
+    },
+    "v2_stuck_gated_2026-12-16/handoff_feas_pilot/handoff_posthoc_diagnosis.json": {
+      "sha256": "151a66c8715572972b97bc5d2443df4ae73103088e5f6da64022ae42dc5da13e",
+      "size": 13193
+    },
+    "v2_stuck_gated_2026-12-16/handoff_feas_pilot/POSTHOC_DIAGNOSIS.md": {
+      "sha256": "207cb76e31cee6b9d5b787cc66f427affcae7407d32c29ca902916e51e2a982b",
+      "size": 2084
+    },
+    "v2_stuck_gated_2026-12-16/cbff_p15_system_compare/cbf_compare_analysis.json": {
+      "sha256": "f665285a195ad67ba5878c43d6dcb80a31d49a39ea5ea5d19b0a037cd29bdc08",
+      "size": 9974
+    },
+    "v2_stuck_gated_2026-12-16/cbff_p15_system_compare/CBF_COMPARE_REPORT.md": {
+      "sha256": "29095ea7c61c09e938fbae19945c14948d54733781b8c809ce065b02c24a0019",
+      "size": 5880
+    },
+    "v2_stuck_gated_2026-12-16/bplan_offline_analysis/GEMINI_HANDOFF_REVIEW_BRIEF.md": {
+      "sha256": "8d3e71034f38edee3366d17bd9aa289eb14822dd25495e6d209a92be6906cb57",
+      "size": 8177
+    },
+    "v2_stuck_gated_2026-12-16/bplan_offline_analysis/gemini_handoff_review.md": {
+      "sha256": "1fbf2f0596334061896e6b7016a207d7f2f145d8d31d7da50ecbe5b812a12c06",
+      "size": 9609
+    },
+    "v2_stuck_gated_2026-12-16/handoff_recgate_pilot/PREREG_RECGATE_FEAS.md": {
+      "sha256": "54977ef3ef16e6caa5cb8fda966674b726b67f5aa0c701daad101dec0a2b5597",
+      "size": 11306
+    },
+    "v2_stuck_gated_2026-12-16/handoff_recgate_pilot/recgate_core.py": {
+      "sha256": "3dcb3a2e7e98f46a5b59591c93d73b8c722cb2ff730c4a82e0a4489a72c3a60e",
+      "size": 3179
+    },
+    "v2_stuck_gated_2026-12-16/handoff_recgate_pilot/eval_recgate.py": {
+      "sha256": "fd67ae2c0c3904c2eae38a41fa786481d29da7ad401e7e1989aa83bf8888b9bf",
+      "size": 20086
+    },
+    "v2_stuck_gated_2026-12-16/handoff_recgate_pilot/analyze_recgate.py": {
+      "sha256": "3b2ae71f8c03d517fb99df659fb869cfdae58bfd2baa08ad18d9c1b9b238d12a",
+      "size": 15786
+    },
+    "v2_stuck_gated_2026-12-16/handoff_recgate_pilot/test_recgate_unit.py": {
+      "sha256": "c29b516e11c96118db02debc0d1dc74d1caeab116391db9f8fee9b041a741d59",
+      "size": 2720
+    },
+    "v2_stuck_gated_2026-12-16/handoff_recgate_pilot/select_gate_thresholds.py": {
+      "sha256": "62191483fd5a0af22393a7c39dccbdf57810d873ebbb36ae578d5251b0d58eec",
+      "size": 3976
+    },
+    "v2_stuck_gated_2026-12-16/handoff_recgate_pilot/gate_thresholds.json": {
+      "sha256": "9223b8c10a8465502179c41438f8b768e206a569bfa8b2938738afa4dd6d64ed",
+      "size": 8553
+    },
+    "v2_stuck_gated_2026-12-16/handoff_recgate_pilot/gemini_preflight_review.md": {
+      "sha256": "ef378dd3176cf3a2a5fc573a73cba76c2c4f434feb64ef1dac7cb1cec1f94204",
+      "size": 5296
+    },
+    "v2_stuck_gated_2026-12-16/handoff_recgate_pilot/gemini_preflight_recheck.md": {
+      "sha256": "425ab555d9c3ccadd0f4d2dcbea1d01cfd11fd4186a8ef82be019efaedc6fc49",
+      "size": 1414
+    },
+    "v2_stuck_gated_2026-12-16/handoff_recgate_pilot/recgate_feas_analysis.json": {
+      "sha256": "eb9c7ca9d2ba9fedfebd3635cb10a9de098863fdca9311404da0800aa679c6b5",
+      "size": 5294
+    },
+    "v2_stuck_gated_2026-12-16/handoff_recgate_pilot/RECGATE_FEAS_REPORT.md": {
+      "sha256": "3fee6d7dd93452fd7d57d5719704a03a74ef3911dbc159e4bb5006cd4e285a29",
+      "size": 3154
+    },
+    "v2_stuck_gated_2026-12-16/progress_timeout_pilot/PREREG_PT_HANDOFF.md": {
+      "sha256": "756413eb2cdec6ca1eebc76f47afb132cdeafd4422bdd3778236e70bdc1a1b69",
+      "size": 11120
+    },
+    "v2_stuck_gated_2026-12-16/progress_timeout_pilot/pt_core.py": {
+      "sha256": "480277b6f3447d6f97c5a83d4eefbc9952e65d6296e3d7e26076e7e5ff82500f",
+      "size": 3324
+    },
+    "v2_stuck_gated_2026-12-16/progress_timeout_pilot/eval_pt_handoff.py": {
+      "sha256": "46f282ba048f4a8c179ed51600e44de9b518992b7fb5325b12c4f3589897a77c",
+      "size": 13659
+    },
+    "v2_stuck_gated_2026-12-16/progress_timeout_pilot/analyze_pt_handoff.py": {
+      "sha256": "4bbeecb1f7becbf962282053b80695c6faae919ce1f3ec903b70848e19fb14fe",
+      "size": 13726
+    },
+    "v2_stuck_gated_2026-12-16/progress_timeout_pilot/test_pt_unit.py": {
+      "sha256": "f12c5837b7e0eb9d6a61d0877ab998d464e4ae9602d24c6095f96f2e73a7a6ae",
+      "size": 2035
+    },
+    "v2_stuck_gated_2026-12-16/progress_timeout_pilot/gemini_preflight_review.md": {
+      "sha256": "ca8221c28d78548b58b2b1137da95df76ccf138eabcf4f0afef8afe92257127d",
+      "size": 4767
+    },
+    "v2_stuck_gated_2026-12-16/progress_timeout_pilot/run_pt_now.sh": {
+      "sha256": "7126865de9a74206c3cbe1211fa790b7f883b6d235f21c447a5e591b69ab8691",
+      "size": 1290
+    },
+    "v2_stuck_gated_2026-12-16/progress_timeout_pilot/pt_meta.json": {
+      "sha256": "521ce2beaa4282ac2561755ba9870ba2692e523dbd875a31d5853d7397370b7d",
+      "size": 1122
+    },
+    "v2_stuck_gated_2026-12-16/progress_timeout_pilot/pt_episodes.jsonl": {
+      "sha256": "4e137c476ce382cf8481e7a051429a81b6c1528468dad3893a9e3a304a981b9b",
+      "size": 247906
+    },
+    "v2_stuck_gated_2026-12-16/progress_timeout_pilot/pt_analysis.json": {
+      "sha256": "9faf12bef2d649f0dca3c2aeb89849ff15d8a9a2fa7ef87f7eae7470f39b7af2",
+      "size": 5094
+    },
+    "v2_stuck_gated_2026-12-16/progress_timeout_pilot/PT_HANDOFF_REPORT.md": {
+      "sha256": "53905f0078dfe51804d01055d2df2c48cb23dd6278ddabd08a3a33e62c615c3f",
+      "size": 2927
+    },
+    "v2_stuck_gated_2026-12-16/bplan_offline_analysis/SOTA_STRATEGY_BRIEF_2026-12-26.md": {
+      "sha256": "088b1c0db0fd04d0013a991d51d2ad381a148d0e8275dc963492fc341d32d36a",
+      "size": 12871
+    },
+    "v2_stuck_gated_2026-12-16/bplan_offline_analysis/gemini_hydrogen_sota_review.md": {
+      "sha256": "b1c7caeb06fbfe3a2bbc7aa05568df8ec9396f9adfcd3575d472431c7c7722a8",
+      "size": 21797
+    },
+    "v2_stuck_gated_2026-12-16/bplan_offline_analysis/gemini_neon_sota_review.md": {
+      "sha256": "8bf85c2f674f229b666087440fcec52a97a684fc91fe5beaf497555a257aa1ba",
+      "size": 26024
+    },
+    "\u6570\u636e\u66f4\u65b0\u8bb0\u5f55_2026-12-27.md": {
+      "sha256": "312f74091943d9b667231c58d8efd6bd62015f2325cb5601b11966d71cae9f37",
+      "size": 48183
+    },
+    "v2_stuck_gated_2026-12-16/phase_gate_pilot/PREREG_PG_HANDOFF.md": {
+      "sha256": "b74f2426951ecf69227d3f35fc76a844ae37f6c2ec12778e75ad73e715ed53cf",
+      "size": 14924
+    },
+    "v2_stuck_gated_2026-12-16/phase_gate_pilot/gate_core.py": {
+      "sha256": "fdeb47f9d2bdc4dc02def7e801c6e4a69b3979225322ae90db05775784bbd345",
+      "size": 6094
+    },
+    "v2_stuck_gated_2026-12-16/phase_gate_pilot/eval_pg_handoff.py": {
+      "sha256": "e389b3fafa6e3ee8c570cc730f5c1837f4445319c4f8af81b8626179b477b7d0",
+      "size": 16018
+    },
+    "v2_stuck_gated_2026-12-16/phase_gate_pilot/analyze_pg_handoff.py": {
+      "sha256": "b3ca7e4c5b79650bd2593dae0acc6d651475bc304631f75b92fabd896244142c",
+      "size": 20621
+    },
+    "v2_stuck_gated_2026-12-16/phase_gate_pilot/test_pg_unit.py": {
+      "sha256": "fe47032b2385751254e6f843a535b3a8eaf403c25ce65dcba7b02e0415a770c1",
+      "size": 4309
+    },
+    "v2_stuck_gated_2026-12-16/phase_gate_pilot/run_pg_now.sh": {
+      "sha256": "39a49d780c7a7dad77d5af959cd84642861bf899186d2b111aa30806dab046e1",
+      "size": 1378
+    },
+    "v2_stuck_gated_2026-12-16/phase_gate_pilot/gemini_preflight_review.md": {
+      "sha256": "9e1dec3f97bff66889e6ac542f8dd47b7da55222811401fa99e11be7511ac6aa",
+      "size": 6878
+    },
+    "v2_stuck_gated_2026-12-16/phase_gate_pilot/gemini_preflight_recheck.md": {
+      "sha256": "95c892f345db13c491cfeeecd198d02b6d51180156bbceaae40e54f54ffa9959",
+      "size": 2069
+    },
+    "v2_stuck_gated_2026-12-16/phase_gate_pilot/pg_meta.json": {
+      "sha256": "67653aef1b95a0e816d4e90726213b0af60a91bafdd916e512f434799bd8c91f",
+      "size": 1329
+    },
+    "v2_stuck_gated_2026-12-16/phase_gate_pilot/pg_episodes.jsonl": {
+      "sha256": "01bd2e06a4d652bbeadc311ecfab5b7c66740b8470560edb2f9e3ce23d59d89f",
+      "size": 3257974
+    },
+    "v2_stuck_gated_2026-12-16/phase_gate_pilot/pg_analysis.json": {
+      "sha256": "867a3a5d40dad04d02ef508563d8b519d99935b947a1ebbf466c0e5be650f533",
+      "size": 9451
+    },
+    "v2_stuck_gated_2026-12-16/phase_gate_pilot/PG_HANDOFF_REPORT.md": {
+      "sha256": "c3fd95736755f42b95705ec740421183e12fc7cbfcd5de4c83bcce31848f9872",
+      "size": 6631
+    },
+    "v2_stuck_gated_2026-12-16/sparse_stall_gate_pilot/PREREG_SG.md": {
+      "sha256": "bc4da5fa77dc2943e9174ab008029a371e2820dd3ec0d271dc2505cac39e326f",
+      "size": 18988
+    },
+    "v2_stuck_gated_2026-12-16/sparse_stall_gate_pilot/sg_core.py": {
+      "sha256": "cae870e80c8492377e7e516471fb99e6c8c656d879f3e367999cc583fcfd11fc",
+      "size": 6071
+    },
+    "v2_stuck_gated_2026-12-16/sparse_stall_gate_pilot/eval_sg_handoff.py": {
+      "sha256": "0ea276a180c1181bea9132fc9d0d5c3848a124e4e98d96f4b8bda047e435bb78",
+      "size": 16615
+    },
+    "v2_stuck_gated_2026-12-16/sparse_stall_gate_pilot/analyze_sg_handoff.py": {
+      "sha256": "7deef849312570b4f37275fc0ae68f67a337c8562a770e57f23c483a449176e6",
+      "size": 22607
+    },
+    "v2_stuck_gated_2026-12-16/sparse_stall_gate_pilot/test_sg_unit.py": {
+      "sha256": "cd3934ada032674557199c9b22aed5086db82a14d5a5dd32c8c65b1b868246fb",
+      "size": 7364
+    },
+    "v2_stuck_gated_2026-12-16/sparse_stall_gate_pilot/run_sg_now.sh": {
+      "sha256": "334ea8b92f4c1820633f2d8bc417c869de06d430c43aa0b83e3f84e779640e5c",
+      "size": 1385
+    },
+    "v2_stuck_gated_2026-12-16/sparse_stall_gate_pilot/gemini_preflight_review.md": {
+      "sha256": "738359ee24c45a2a614deb3d59638074ea361b2f48f46eb9b76a36fed0806e8c",
+      "size": 4883
+    },
+    "v2_stuck_gated_2026-12-16/sparse_stall_gate_pilot/gemini_preflight_run_meta.txt": {
+      "sha256": "7b424fa42ac041deb017d53435300e4c44ca6c216a2d757b9f207d41d6dcaed5",
+      "size": 39
+    },
+    "v2_stuck_gated_2026-12-16/sparse_stall_gate_pilot/gate_design_offline_check.py": {
+      "sha256": "11eb9401215eaafc7860c01d375755cf1cfdbcad6d43e321ef298fa8964026d1",
+      "size": 3264
+    },
+    "v2_stuck_gated_2026-12-16/sparse_stall_gate_pilot/gate_design_offline_check.json": {
+      "sha256": "e24863725c9da8d6e93b61a555c1bcf5b655b7c83a418963bfbf1e3e7677ce91",
+      "size": 1290
+    },
+    "v2_stuck_gated_2026-12-16/sparse_stall_gate_pilot/sg_meta.json": {
+      "sha256": "6922bbb14a64ea29edf1236883531841a2f6f791a93cd5524f59fbe1bec6d433",
+      "size": 1315
+    },
+    "v2_stuck_gated_2026-12-16/bplan_offline_analysis/GEMINI_STRATEGY_BRIEF_2026-12-27_PM.md": {
+      "sha256": "33a86d96e83f22d2a42b1a68ed5d63fa785cf286a85676a8941f4d955f6d18da",
+      "size": 22315
+    },
+    "v2_stuck_gated_2026-12-16/bplan_offline_analysis/ckpt_pool_and_oe_force_summary.json": {
+      "sha256": "e37683e2185fd47c69f666e211d86b085c4d6c3eca241fdaa3fa3318d593fa1d",
+      "size": 11242
+    },
+    "v2_stuck_gated_2026-12-16/bplan_offline_analysis/gemini_hydrogen_strategy_review_2026-12-27_pm.md": {
+      "sha256": "fd90d860f9c5b253e9aa51e727ea9097b20b80a7d82fcc267fcc2a2a37eb4d86",
+      "size": 28297
+    },
+    "v2_stuck_gated_2026-12-16/bplan_offline_analysis/gemini_neon_strategy_review_2026-12-27_pm.md": {
+      "sha256": "11ea4af6e79eafca43e5bb1b40bb01da95c2ec26cbd42153205381e6f156c60d",
+      "size": 27723
+    },
+    "v2_stuck_gated_2026-12-16/cbf_v2_controlled/cv2_core.py": {
+      "sha256": "dc64fb6b677636827666214eb3a890ef93b2bf8a5368d17e46cf1120a00f4dcc",
+      "size": 10748
+    },
+    "v2_stuck_gated_2026-12-16/cbf_v2_controlled/oe_penalty_wrapper.py": {
+      "sha256": "d2007e8bbd1bc022c74ce19c75c5f7ce59541cae17f40e58b6f0033b9d08e93e",
+      "size": 4080
+    },
+    "v2_stuck_gated_2026-12-16/cbf_v2_controlled/precheck_baseline_force.py": {
+      "sha256": "cba74433b9de5eb343d1ae0648642f828a3110c02d0764fb23ce4f87b1037ddd",
+      "size": 5861
+    },
+    "v2_stuck_gated_2026-12-16/cbf_v2_controlled/train_cbf_v2_warm.py": {
+      "sha256": "15879218b4806c0a5a82fc4259dfbedad87166366bf4f248b57c6bf78b7a4ea5",
+      "size": 20400
+    },
+    "v2_stuck_gated_2026-12-16/cbf_v2_controlled/eval_cbf_v2_b1.py": {
+      "sha256": "9db3d5374befe67304d5e06f12302f914783a198ffddba34ecf565cdbae63d4e",
+      "size": 15543
+    },
+    "v2_stuck_gated_2026-12-16/cbf_v2_controlled/analyze_cbf_v2_b1.py": {
+      "sha256": "fcee8ee3701bbce8ffe310377eed1993a5ca101560acd6787180f8f57e82c08a",
+      "size": 19179
+    },
+    "v2_stuck_gated_2026-12-16/cbf_v2_controlled/test_cv2_unit.py": {
+      "sha256": "45a38c8b2067b71a395d2955036111cb5683557d6b2d3744f8e27afd79492cc2",
+      "size": 7215
+    },
+    "v2_stuck_gated_2026-12-16/cbf_v2_controlled/run_b1_formal.sh": {
+      "sha256": "a7d2cdffaada260324f976a07aa3365bab308472cee866fec2835e8bf6354b21",
+      "size": 1629
+    },
+    "v2_stuck_gated_2026-12-16/cbf_v2_controlled/verify_freeze_ready.py": {
+      "sha256": "f6bc8e22f21f7ef484d0cd3e74b39d438ff669000eceff91f3893edc8e7590c4",
+      "size": 3309
+    },
+    "v2_stuck_gated_2026-12-16/cbf_v2_controlled/prepare_and_freeze_b1.sh": {
+      "sha256": "e09e6926b655e479a97eb59bb650ef12ea0d31598c94050f09329876cf5bb089",
+      "size": 4383
+    },
+    "v2_stuck_gated_2026-12-16/cbf_v2_controlled/gemini_preflight_review.md": {
+      "sha256": "f5cb2d2cf274b3ab001a3c1c2a58fbd36e51428fde1fd5e69033fe5b007b7ae9",
+      "size": 9422
+    },
+    "v2_stuck_gated_2026-12-16/cbf_v2_controlled/gemini_preflight_recheck.md": {
+      "sha256": "a4443e0d9a5ab91af38c66c844488b450f09ef071e479b3737510279e4d033e7",
+      "size": 3338
+    },
+    "v2_stuck_gated_2026-12-16/cbf_v2_controlled/gemini_preflight_run_meta.txt": {
+      "sha256": "60e4e2b1dfd7852467e67878881519977406c45d32f0a3bc5f685c13ebb415e4",
+      "size": 38
+    },
+    "v2_stuck_gated_2026-12-16/cbf_v2_controlled/gemini_preflight_recheck_meta.txt": {
+      "sha256": "d07a71913cbcfeec890e27d53dc8dcaf35bc852b72b235859ae69d07eab9a9f0",
+      "size": 36
+    },
+    "v2_stuck_gated_2026-12-16/sparse_stall_gate_pilot/sg_episodes.jsonl": {
+      "sha256": "af98631124beae758dbd2c581a2fae32756dcd837ed4c3a6c47ff024f6310ddd",
+      "size": 3258795
+    },
+    "v2_stuck_gated_2026-12-16/sparse_stall_gate_pilot/sg_analysis.json": {
+      "sha256": "108a2f907f6ded2661fd7e360f0c1e4b31276fc28c2543c57e043fd56600b88d",
+      "size": 8754
+    },
+    "v2_stuck_gated_2026-12-16/sparse_stall_gate_pilot/SG_HANDOFF_REPORT.md": {
+      "sha256": "038f201f4d70648820fead665a6784ffeed907162ba36a2c9f029ca3ecfaac6a",
+      "size": 6908
+    },
+    "v2_stuck_gated_2026-12-16/cbf_v2_controlled/gemini_preflight_recheck2.md": {
+      "sha256": "2525feb7e025f6215e58def4150d45e2351262eb8bdf0b5c4f93f924d2694000",
+      "size": 1032
+    },
+    "v2_stuck_gated_2026-12-16/cbf_v2_controlled/gemini_preflight_recheck2_meta.txt": {
+      "sha256": "c5d911d7cd02d1d499a3058fe45660d8aeadee52a8ddecc04059ebc49a6aa334",
+      "size": 41
+    },
+    "v2_stuck_gated_2026-12-16/cbf_v2_controlled/PREREG_CBF_V2_B1.md": {
+      "sha256": "3c58eb8eae9dfd5ac27459786851f4d610ba32e165e82c30f9f7963724db0344",
+      "size": 22499
+    },
+    "v2_stuck_gated_2026-12-16/cbf_v2_controlled/b1_penalty_frozen.json": {
+      "sha256": "4420ae0cf04a56d41995d481838121b49b33efde950114cb36b546342c517518",
+      "size": 2442
+    },
+    "v2_stuck_gated_2026-12-16/cbf_v2_controlled/b1_meta.json": {
+      "sha256": "d200c87a1ffbf8c3622936e0b3e16c673f6cbd81463838ba41808b81479a708e",
+      "size": 2204
+    },
+    "v2_stuck_gated_2026-12-16/cbf_v2_controlled/prereg_freeze_record.txt": {
+      "sha256": "fce64b9dbffa25dde35a8b02d7e2891b0062521bc4abd033eae362016d9cd382",
+      "size": 163
+    },
+    "HANDOFF_NEXT_SESSION_2026-12-27.md": {
+      "sha256": "829989135ba8d83ad8df04d932b2d02a27a1cbea75b6fcd53adb52d7030d21b7",
+      "size": 26252
     }
   }
 }

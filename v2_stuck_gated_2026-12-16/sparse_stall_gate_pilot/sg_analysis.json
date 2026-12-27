@@ -1,0 +1,264 @@
+{
+  "created": "2026-12-27 18:07:22",
+  "study_type": "pre_registered_pure_training_4arm_nonstop_sparse_phase_stall_gate_single_confirmatory",
+  "seed_segment": "763400-763599 (fresh zero-exposure segment, n=200, ps 40 each; offset +10mm; verified 0 overlap with all prior ep_seed)",
+  "dev_exposure_count": "0 new dev simulations (dev 79500-79599 and sealed 81000-81199 both untouched)",
+  "determinism_mode": "same_proc_cublas_locked_shared_base_dp_full_closed_loop_nonstop_400_steps",
+  "code_and_ckpt_sha256_16": {
+    "run": "0ea276a180c1181b",
+    "core": "cae870e80c849237",
+    "analyze": "7deef849312570b4",
+    "base_dp_ckpt": "e4b391aedc33e8a9"
+  },
+  "metric_scope": {
+    "horizon": "100 chunks (400 steps) NO early stop in all 4 arms; success=cumulative is_success latch; oe_fti/oe_ms_peak over full fixed 400 steps; all arms raw predict_diffused without adm15",
+    "gate_rules": {
+      "gate_constants": {
+        "K_MIN_STALL": 20,
+        "W_STALL": 8,
+        "F_STALL": 2.0,
+        "Z_RANGE_STALL": 0.015,
+        "TIMER_K": 20,
+        "EASY_RET_FLOOR": 0.94,
+        "MS_NI_DELTA": 0.5
+      },
+      "phase_stall_gate": "ONLY confirmatory candidate: switch latched at start of chunk ci iff ci>=20 and mean f_mean (index 3, N) of last 8 completed chunks >=2.0 and (max(eef_z)-min(eef_z)) (index 1, m) of last 8 completed chunks <=0.015; NO timeout fallback; gate never reads is_success/succeeded (index 4)"
+    },
+    "timer20_reference_arm": "non-confirmatory descriptive timer reference: baseline for ci<20, latches to CBF at ci>=20 unconditionally (pure chunk index, no is_success oracle); mirrors PT V1 timing on same seeds",
+    "primary_fixed_sequence_M1": "ONE confirmatory candidate (M=1) -> fixed-sequence gatekeeping at FWER alpha=0.05 with plain 95% CIs (B=10000, boot_seed=20261228). Step1: d_succ(PhaseStallGate - baseline) 95% CI lo > 0. Step2 (tested ONLY if Step1 rejects null, hence no alpha inflation): on observed baseline-easy subset, paired d_easy_ret(PhaseStallGate - CBF_t0) 95% CI lo > 0 (bootstrap over fixed n_easy subset with separate rng stream seed=BOOT_SEED+1) AND easy_ret point >=0.94. Subset CI conditions on observed baseline-easy set.",
+    "secondary_metrics": "secondary (non-gate-changing) flags: FTI reduction (d_fti 95% CI upper<0), MS_peak non-inferiority (d_ms 95% CI upper<+0.5N); hard_rec Wilson95, switch_rate/unswitched_n/easy_strict_i0_protected_frac, descriptive contrasts vs Timer20 and CBF_t0, 5 policy_seed cluster breakdown",
+    "legacy_g123_not_used": "Claude-version G1 adm15+0.05 point gate and G3 full-horizon MS_peak CI<0 gate are retired; PT and PG historical verdicts remain archived unchanged",
+    "offline_calibration_disclosure": "Gate constants selected BEFORE touching any new seed data by pure-CPU replay of trigger rules on three old completed baseline trajectory sets (PG 763200-763399 +10mm nonstop n=200; CBFF 761600-761849 +10mm early-stop prefix n=250; CBFF-P15 762000-762249 +15mm early-stop prefix n=250), documented in gate_design_offline_check.json. Replay estimates trigger rate/I=0 protection only, NOT closed-loop post-switch recovery.",
+    "force_caliber_disclosure": "oe_* from corrected EnvForceExtractor obj×(peg∪env) contact force; differs from CBF training penalty on gripper cfrc_ext>400N"
+  },
+  "falsification_rule": {
+    "confirmatory_candidates": [
+      "PhaseStallGate"
+    ],
+    "pass_primary_pareto": false,
+    "recommended_next_stage_candidate": null,
+    "w_key": "easy_protection_only_no_sig_succ_gain",
+    "auto_run_new_sim": false,
+    "requires_user_approval_for_followup": true,
+    "dev_and_sealed_untouched": true,
+    "wording": "PhaseStallGate 未过第 1 步成功率显著增益门，但 easy_ret 达到 0.94 下限。如实报告易保留但成功率增益未达 95% CI 显著，不触碰 dev/sealed。"
+  },
+  "prereg_mtime_epoch": 1798347596.6348042,
+  "prereg_unmodified": true,
+  "B": 10000,
+  "boot_seed": 20261228,
+  "n_easy": 147,
+  "n_hard": 53,
+  "arms": {
+    "baseline": {
+      "succ_rate": 0.735,
+      "hard_rec_on_base_hard": 0.0,
+      "easy_ret_on_base_easy": 1.0,
+      "fti_mean": 52.07,
+      "ms_peak_mean": 8.541,
+      "fti_vs_base_pt": 0.0,
+      "switched_n": null,
+      "switch_rate": null,
+      "median_switch_ci": null
+    },
+    "CBF_t0": {
+      "succ_rate": 0.79,
+      "hard_rec_on_base_hard": 0.5849,
+      "easy_ret_on_base_easy": 0.8639,
+      "fti_mean": 36.1,
+      "ms_peak_mean": 8.384,
+      "fti_vs_base_pt": -15.972,
+      "switched_n": null,
+      "switch_rate": null,
+      "median_switch_ci": null
+    },
+    "PhaseStallGate": {
+      "succ_rate": 0.74,
+      "hard_rec_on_base_hard": 0.1321,
+      "easy_ret_on_base_easy": 0.9592,
+      "fti_mean": 52.13,
+      "ms_peak_mean": 9.066,
+      "fti_vs_base_pt": 0.064,
+      "switched_n": 70,
+      "switch_rate": 0.35,
+      "median_switch_ci": 30.5
+    },
+    "Timer20": {
+      "succ_rate": 0.75,
+      "hard_rec_on_base_hard": 0.283,
+      "easy_ret_on_base_easy": 0.9184,
+      "fti_mean": 47.81,
+      "ms_peak_mean": 8.216,
+      "fti_vs_base_pt": -4.26,
+      "switched_n": 200,
+      "switch_rate": 1.0,
+      "median_switch_ci": 20.0
+    }
+  },
+  "reference_contrasts": {
+    "note": "pre-registered descriptive reference contrasts (NOT confirmatory candidates; plain 95% CI)",
+    "timer20_vs_base_d_succ_95": [
+      0.015,
+      -0.035,
+      0.065
+    ],
+    "timer20_vs_base_d_fti_95": [
+      -4.2604,
+      -16.9538,
+      8.0691
+    ],
+    "cbf_t0_vs_base_d_succ_95": [
+      0.055,
+      -0.015,
+      0.125
+    ],
+    "cbf_t0_vs_base_d_fti_95": [
+      -15.9719,
+      -36.1143,
+      4.0571
+    ]
+  },
+  "variants": {
+    "PhaseStallGate": {
+      "succ_total": 0.74,
+      "easy_ret": 0.9592,
+      "easy_ret_cbf_t0_on_base_easy": 0.8639,
+      "easy_wilson95": [
+        0.9138,
+        0.9812
+      ],
+      "hard_rec": 0.1321,
+      "hard_wilson95": [
+        0.0655,
+        0.2484
+      ],
+      "d_succ_vs_base_95": [
+        0.005,
+        -0.03,
+        0.04
+      ],
+      "d_succ_vs_cbf_t0_95": [
+        -0.05,
+        -0.115,
+        0.02
+      ],
+      "d_succ_vs_timer20_95": [
+        -0.01,
+        -0.06,
+        0.035
+      ],
+      "d_easy_ret_vs_cbf_t0_on_base_easy_95": [
+        0.0952,
+        0.034,
+        0.1565
+      ],
+      "d_fti_95": [
+        0.0639,
+        -12.7653,
+        13.2703
+      ],
+      "d_ms_95": [
+        0.5247,
+        -0.0097,
+        1.2586
+      ],
+      "unswitched_n": 130,
+      "unswitched_i0_mismatch_count": 0,
+      "pre_switch_chunk_mismatch_count": 0,
+      "easy_strict_i0_protected_frac": 0.8571,
+      "step1_succ_vs_base": false,
+      "step2_easy_vs_cbf_and_floor": true,
+      "pass_primary_pareto": false,
+      "fti_sig_vs_base": false,
+      "ms_ni_ok_vs_base": false
+    }
+  },
+  "per_policy_seed": {
+    "1": {
+      "n": 40,
+      "base_succ": 0.775,
+      "cbf_t0_succ": 0.8,
+      "PhaseStallGate": {
+        "succ": 0.775,
+        "d_succ_vs_base": 0.0,
+        "d_fti_vs_base": -3.63,
+        "switch_rate": 0.325
+      },
+      "Timer20": {
+        "succ": 0.8,
+        "d_succ_vs_base": 0.025,
+        "d_fti_vs_base": -3.75,
+        "switch_rate": 1.0
+      }
+    },
+    "2": {
+      "n": 40,
+      "base_succ": 0.6,
+      "cbf_t0_succ": 0.85,
+      "PhaseStallGate": {
+        "succ": 0.625,
+        "d_succ_vs_base": 0.025,
+        "d_fti_vs_base": -31.29,
+        "switch_rate": 0.4
+      },
+      "Timer20": {
+        "succ": 0.7,
+        "d_succ_vs_base": 0.1,
+        "d_fti_vs_base": -50.33,
+        "switch_rate": 1.0
+      }
+    },
+    "3": {
+      "n": 40,
+      "base_succ": 0.775,
+      "cbf_t0_succ": 0.8,
+      "PhaseStallGate": {
+        "succ": 0.725,
+        "d_succ_vs_base": -0.05,
+        "d_fti_vs_base": 24.06,
+        "switch_rate": 0.35
+      },
+      "Timer20": {
+        "succ": 0.775,
+        "d_succ_vs_base": 0.0,
+        "d_fti_vs_base": 18.1,
+        "switch_rate": 1.0
+      }
+    },
+    "4": {
+      "n": 40,
+      "base_succ": 0.8,
+      "cbf_t0_succ": 0.825,
+      "PhaseStallGate": {
+        "succ": 0.85,
+        "d_succ_vs_base": 0.05,
+        "d_fti_vs_base": -1.66,
+        "switch_rate": 0.375
+      },
+      "Timer20": {
+        "succ": 0.8,
+        "d_succ_vs_base": 0.0,
+        "d_fti_vs_base": 10.21,
+        "switch_rate": 1.0
+      }
+    },
+    "5": {
+      "n": 40,
+      "base_succ": 0.725,
+      "cbf_t0_succ": 0.675,
+      "PhaseStallGate": {
+        "succ": 0.725,
+        "d_succ_vs_base": 0.0,
+        "d_fti_vs_base": 12.83,
+        "switch_rate": 0.3
+      },
+      "Timer20": {
+        "succ": 0.675,
+        "d_succ_vs_base": -0.05,
+        "d_fti_vs_base": 4.47,
+        "switch_rate": 1.0
+      }
+    }
+  },
+  "sealed_segment": "81000-81199 UNTOUCHED"
+}

@@ -1,0 +1,39 @@
+{
+  "rule": "PhaseStallGate: ci>=20 and mean f_mean(last 8)>=2.0 N and (max eef_z - min eef_z)(last 8)<=0.015 m; NO fallback timer; never uses is_success",
+  "note": "Pure-CPU trigger replay on old frozen baseline trajectories only; closed-loop post-switch outcomes NOT simulated.",
+  "batches": {
+    "PG_baseline_763200_763399_nonstop_n200": {
+      "n": 200,
+      "hard_n": 49,
+      "easy_n": 151,
+      "hard_triggered": 37,
+      "easy_switched_total": 17,
+      "easy_switched_at_or_before_fsc": 14,
+      "switch_rate": 0.27,
+      "easy_strict_i0_protected_frac": 0.9073,
+      "median_switch_ci": 33.0
+    },
+    "CBFF_SystemBaseline_761600_761849_plus10mm_n250": {
+      "n": 250,
+      "hard_n": 83,
+      "easy_n": 167,
+      "hard_triggered": 57,
+      "easy_switched_total": 18,
+      "easy_switched_at_or_before_fsc": 18,
+      "switch_rate": 0.3,
+      "easy_strict_i0_protected_frac": 0.8922,
+      "median_switch_ci": 27.0
+    },
+    "CBFF_P15_SystemBaseline_762000_762249_plus15mm_n250": {
+      "n": 250,
+      "hard_n": 93,
+      "easy_n": 157,
+      "hard_triggered": 63,
+      "easy_switched_total": 23,
+      "easy_switched_at_or_before_fsc": 23,
+      "switch_rate": 0.344,
+      "easy_strict_i0_protected_frac": 0.8535,
+      "median_switch_ci": 32.0
+    }
+  }
+}

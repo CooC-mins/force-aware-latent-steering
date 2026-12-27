@@ -1,0 +1,22 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /data/miniconda/envs/dsrl/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /data/miniconda/envs/dsrl/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+/data/miniconda/envs/dsrl/lib/python3.10/site-packages/gymnasium/spaces/box.py:236: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+/data/miniconda/envs/dsrl/lib/python3.10/site-packages/gymnasium/spaces/box.py:306: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+/data/miniconda/envs/dsrl/lib/python3.10/site-packages/gymnasium/spaces/box.py:236: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+/data/miniconda/envs/dsrl/lib/python3.10/site-packages/gymnasium/spaces/box.py:306: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+Traceback (most recent call last):
+  File "/data/coding/dsrl/v2_stuck_gated_2026-12-16/cbf_v2_controlled/train_cbf_v2_warm.py", line 379, in <module>
+    main()
+  File "/data/coding/dsrl/v2_stuck_gated_2026-12-16/cbf_v2_controlled/train_cbf_v2_warm.py", line 260, in main
+    ckpt_path, summary = execute_training(
+  File "/data/coding/dsrl/v2_stuck_gated_2026-12-16/cbf_v2_controlled/train_cbf_v2_warm.py", line 181, in execute_training
+    assert model.replay_buffer.size() >= prefill_transitions, (model.replay_buffer.size(), prefill_transitions)
+AssertionError: (8, 16)

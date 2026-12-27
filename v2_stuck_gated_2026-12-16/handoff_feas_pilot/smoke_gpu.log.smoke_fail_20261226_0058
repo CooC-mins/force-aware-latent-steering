@@ -1,0 +1,11 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /data/miniconda/envs/dsrl/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Created environment with name NutAssemblySquare
+Action size is 7
+Traceback (most recent call last):
+  File "/data/coding/dsrl/v2_stuck_gated_2026-12-16/handoff_feas_pilot/eval_handoff_feas.py", line 341, in <module>
+    main()
+  File "/data/coding/dsrl/v2_stuck_gated_2026-12-16/handoff_feas_pilot/eval_handoff_feas.py", line 300, in main
+    for bname, seed, ps, ff in specs:
+ValueError: not enough values to unpack (expected 4, got 3)

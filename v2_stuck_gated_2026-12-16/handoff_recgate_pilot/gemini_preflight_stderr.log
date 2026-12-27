@@ -1,0 +1,6 @@
+Warning: 256-color support not detected. Using a terminal with at least 256-color support is recommended for a better visual experience.
+Ripgrep is not available. Falling back to GrepTool.
+Error executing tool read_file: File path '/data/coding/dsrl/formal_reeval_96w_2026-12-02/manifest.json' is ignored by configured ignore patterns.
+(node:12715) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+RC=0 ELAPSED_SEC=155

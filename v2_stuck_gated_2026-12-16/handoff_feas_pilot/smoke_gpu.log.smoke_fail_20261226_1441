@@ -1,0 +1,15 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /data/miniconda/envs/dsrl/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Created environment with name NutAssemblySquare
+Action size is 7
+Traceback (most recent call last):
+  File "/data/coding/dsrl/v2_stuck_gated_2026-12-16/handoff_feas_pilot/eval_handoff_feas.py", line 341, in <module>
+    main()
+  File "/data/coding/dsrl/v2_stuck_gated_2026-12-16/handoff_feas_pilot/eval_handoff_feas.py", line 301, in main
+    r = make_row(env, e, sim, rob, fx, base_policy, models_base, models_cbf, clf, predict_proba,
+  File "/data/coding/dsrl/v2_stuck_gated_2026-12-16/handoff_feas_pilot/eval_handoff_feas.py", line 187, in make_row
+    bc = run_baseline_capture(env, sim, rob, fx, models_base[ps], K_gate, tau_gate,
+  File "/data/coding/dsrl/v2_stuck_gated_2026-12-16/handoff_feas_pilot/eval_handoff_feas.py", line 132, in run_baseline_capture
+    snap = capture_stuck_snapshot(e, sim, rob, None, dict(ep_seed=int(ep_seed), K=K_gate),
+NameError: name 'e' is not defined

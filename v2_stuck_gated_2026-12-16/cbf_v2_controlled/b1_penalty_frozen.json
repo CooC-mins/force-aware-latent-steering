@@ -1,0 +1,93 @@
+{
+  "created": "2026-12-27 18:25:28",
+  "caliber": "per-env-step EnvForceExtractor oe_sum_pegenv on 0mm baseline ps=1, nonstop 400 steps; r_task from ObservationWrapperRobomimic",
+  "seed_segment": "760100-760147 (dedicated training-segment baseline calibration, NOT formal validation, 0 dev/sealed)",
+  "candidate_configs": [
+    {
+      "name": "A",
+      "F_TH": 4.0,
+      "DELTA": 4.0,
+      "BETA": 0.04,
+      "PEN_CAP": 0.6
+    },
+    {
+      "name": "B",
+      "F_TH": 3.0,
+      "DELTA": 4.0,
+      "BETA": 0.06,
+      "PEN_CAP": 0.8
+    }
+  ],
+  "selection_stats": {
+    "bands": {
+      "viol_rate_lo": 0.02,
+      "viol_rate_hi": 0.25,
+      "easy_pen_ratio_max": 0.08,
+      "fail_succ_pen_ratio_min": 3.0
+    },
+    "candidates": [
+      {
+        "name": "A",
+        "penalty": {
+          "F_TH": 4.0,
+          "DELTA": 4.0,
+          "BETA": 0.04,
+          "PEN_CAP": 0.6
+        },
+        "n_traces": 48,
+        "n_success_traces": 41,
+        "n_fail_traces": 7,
+        "viol_rate": 0.070104,
+        "mean_succ_pen_abs": 2.99775,
+        "mean_fail_pen_abs": 45.9723,
+        "mean_succ_task_pen_abs": 126.537,
+        "easy_pen_ratio": 0.023691,
+        "fail_succ_pen_ratio": 15.335599,
+        "max_abs_step_pen": 0.6,
+        "checks": {
+          "viol_in_band": true,
+          "easy_pen_ok": true,
+          "fail_concentration_ok": true,
+          "cap_bound_ok": true
+        },
+        "passed": true
+      },
+      {
+        "name": "B",
+        "penalty": {
+          "F_TH": 3.0,
+          "DELTA": 4.0,
+          "BETA": 0.06,
+          "PEN_CAP": 0.8
+        },
+        "n_traces": 48,
+        "n_success_traces": 41,
+        "n_fail_traces": 7,
+        "viol_rate": 0.072708,
+        "mean_succ_pen_abs": 4.55813,
+        "mean_fail_pen_abs": 69.08683,
+        "mean_succ_task_pen_abs": 126.537,
+        "easy_pen_ratio": 0.036022,
+        "fail_succ_pen_ratio": 15.156822,
+        "max_abs_step_pen": 0.8,
+        "checks": {
+          "viol_in_band": true,
+          "easy_pen_ok": true,
+          "fail_concentration_ok": true,
+          "cap_bound_ok": true
+        },
+        "passed": true
+      }
+    ]
+  },
+  "trace_file": "precheck_traces.json",
+  "trace_sha256": "a9e91098d7074ce581a52b4c6af67f536c075775e74cc4e8e08c340d2a1418ab",
+  "selected_penalty": {
+    "name": "A",
+    "F_TH": 4.0,
+    "DELTA": 4.0,
+    "BETA": 0.04,
+    "PEN_CAP": 0.6
+  },
+  "status": "PRECHECK_PASS_SELECTED_A"
+}

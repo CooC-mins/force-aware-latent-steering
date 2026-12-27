@@ -1,0 +1,36 @@
+{
+  "created": "2026-12-27 23:00:01",
+  "elapsed_sec": 44.75,
+  "pen_src_desc": "smoke_fixed_config_A",
+  "penalty": {
+    "F_TH": 4.0,
+    "DELTA": 4.0,
+    "BETA": 0.04,
+    "PEN_CAP": 0.6
+  },
+  "num_timesteps_end": 240040,
+  "prefill_transitions": 16,
+  "burnin_grad_steps": 8,
+  "n_additional_sb3": 24,
+  "actor_lr": 0.0001,
+  "joint_lr": 0.0001,
+  "batch_size": 64,
+  "actor_unchanged_in_burnin": true,
+  "critic_changed_in_burnin": true,
+  "actor_changed_in_joint_learn": true,
+  "ckpt_path": "/data/coding/dsrl/v2_stuck_gated_2026-12-16/cbf_v2_controlled/smoke_train_work/checkpoint/ft_policy_final.zip",
+  "ckpt_sha256": "bd5463f0c378184fdbe57dc4de486cc6c1a068cfa598e56f9e7f5f84a8c70ce3",
+  "ckpt_sha16": "bd5463f0c378184f",
+  "reloaded_predict_shape": [
+    2,
+    28
+  ],
+  "code_shas": {
+    "train": "15879218b4806c0a",
+    "eval": "9db3d5374befe673",
+    "analyze": "fcee8ee3701bbce8",
+    "core": "dc64fb6b67763682",
+    "wrapper": "d2007e8bbd1bc022",
+    "run_sh": "a7d2cdffaada2603"
+  }
+}

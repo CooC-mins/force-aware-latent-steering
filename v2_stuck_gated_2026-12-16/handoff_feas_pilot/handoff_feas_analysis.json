@@ -1,0 +1,130 @@
+{
+  "created": "2026-12-26 15:40:23",
+  "study_type": "pre_registered_pure_training_feasibility_branch_study_for_gated_latent_handoff",
+  "seed_segment": "760500-760619 (pure training segment, outside gate_clf training 760000-760499; offset +0.01)",
+  "dev_exposure_count": "0 new dev simulations",
+  "determinism_mode": "same_proc_cublas_locked_shared_base_dp",
+  "code_and_ckpt_sha256_16": {
+    "run": "5bc8e4e8756f66cb",
+    "core": "7a751254c0f9d593",
+    "analyze": "2524f548732ab380",
+    "gate_clf": "01adb296e47f5134",
+    "base_dp_ckpt": "e4b391aedc33e8a9"
+  },
+  "metric_scope": {
+    "g12_gate": "point: hard_rec_e2e>=0.25 & easy_ret>=0.92 & succ_total>=baseline+0.02 (G1 adm15+0.05 ref item not in this 2-branch pilot, deferred to dev prereg)",
+    "g3_feas": "d_fti and d_ms_peak paired mean Bonferroni M=2 97.5% CI upper<0 (ordinary 95% CI also reported); note oe_ms_peak includes pre-K max for flagged rows (unflagged diff=0)",
+    "counterfactual_exactness": "unflagged handoff uses baseline metrics verbatim (I=0); flagged uses pre-FIT/peak + branch with identical branch_seed so online handoff with same seeding at K matches branch"
+  },
+  "falsification_rule": {
+    "pass_full_candidates": [],
+    "pass_succ_only_candidates": [],
+    "selected_for_dev_candidate": null,
+    "auto_run_dev": false,
+    "requires_user_approval_for_dev": true,
+    "wording": "两个 Gated Latent Handoff 执行器变体均未在训练留出种子上通过成功率预演门（hard 转化或 easy 保留或净增益未过线）：说明 CBF 训练好的潜 actor 在 baseline 已卡死的 chunk-20 状态上同样难以高效接管解卡（或交接损伤 easy），如实作为 CBF 事前重塑与事后接手的边界证据封存，不触碰 dev/sealed。"
+  },
+  "prereg_mtime_epoch": 1798215293.0,
+  "prereg_unmodified": true,
+  "B": 10000,
+  "boot_seed": 20261223,
+  "baseline": {
+    "succ_total": 0.7,
+    "n_easy": 84,
+    "n_hard": 36,
+    "flagged_n": 20,
+    "n_flag_hard": 18,
+    "n_flag_easy": 2,
+    "hard_flag_recall": 0.5,
+    "easy_fpr": 0.0238
+  },
+  "variants": {
+    "H_CBF": {
+      "pass_succ_feas": false,
+      "pass_full_feas": false,
+      "succ_total": 0.7167,
+      "succ_minus_base_pt": 0.0167,
+      "d_succ_ci95": [
+        -0.0167,
+        0.05
+      ],
+      "hard_rec_e2e": 0.0833,
+      "hard_wilson95": [
+        0.0287,
+        0.2183
+      ],
+      "easy_ret": 0.9881,
+      "easy_wilson95": [
+        0.9356,
+        0.9979
+      ],
+      "marked_hard_conv": 0.1667,
+      "n_marked_hard": 18,
+      "d_fti_bonf975": [
+        0.1573,
+        -22.528,
+        24.7167
+      ],
+      "d_ms_bonf975": [
+        0.1364,
+        -0.5206,
+        0.9386
+      ],
+      "d_fti_95": [
+        0.1573,
+        -19.5184,
+        20.9923
+      ],
+      "d_ms_95": [
+        0.1364,
+        -0.4458,
+        0.8142
+      ],
+      "descriptive_unconditional_branch_hard_rec": 0.3611
+    },
+    "H_CBF_ADM": {
+      "pass_succ_feas": false,
+      "pass_full_feas": false,
+      "succ_total": 0.6917,
+      "succ_minus_base_pt": -0.0083,
+      "d_succ_ci95": [
+        -0.0417,
+        0.0167
+      ],
+      "hard_rec_e2e": 0.0278,
+      "hard_wilson95": [
+        0.0049,
+        0.1417
+      ],
+      "easy_ret": 0.9762,
+      "easy_wilson95": [
+        0.9173,
+        0.9934
+      ],
+      "marked_hard_conv": 0.0556,
+      "n_marked_hard": 18,
+      "d_fti_bonf975": [
+        -9.1583,
+        -29.9759,
+        7.1772
+      ],
+      "d_ms_bonf975": [
+        -0.2659,
+        -0.8344,
+        0.2186
+      ],
+      "d_fti_95": [
+        -9.1583,
+        -26.852,
+        5.3697
+      ],
+      "d_ms_95": [
+        -0.2659,
+        -0.7561,
+        0.1656
+      ],
+      "descriptive_unconditional_branch_hard_rec": 0.2778
+    }
+  },
+  "sealed_segment": "81000-81199 UNTOUCHED"
+}

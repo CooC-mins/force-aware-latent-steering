@@ -1,0 +1,49 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /data/miniconda/envs/dsrl/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Created environment with name NutAssemblySquare
+Action size is 7
+[PT 1/200] seed=763000 base=1 adm=1 V1=1/1 V4=1/1 wall=1.5m eta=303.9m
+[PT 5/200] seed=763004 base=1 adm=1 V1=1/1 V4=1/1 wall=7.6m eta=297.8m
+[PT 10/200] seed=763009 base=1 adm=1 V1=1/1 V4=1/1 wall=15.4m eta=292.1m
+[PT 15/200] seed=763014 base=1 adm=1 V1=1/1 V4=1/1 wall=22.9m eta=282.2m
+[PT 20/200] seed=763019 base=1 adm=1 V1=1/1 V4=1/1 wall=30.4m eta=273.3m
+[PT 25/200] seed=763024 base=1 adm=1 V1=1/1 V4=1/1 wall=37.9m eta=265.3m
+[PT 30/200] seed=763029 base=1 adm=1 V1=1/1 V4=1/1 wall=45.4m eta=257.0m
+[PT 35/200] seed=763034 base=0 adm=0 V1=0/1 V4=0/1 wall=52.9m eta=249.6m
+[PT 40/200] seed=763039 base=1 adm=1 V1=1/1 V4=1/1 wall=60.5m eta=242.0m
+[PT 45/200] seed=763044 base=1 adm=1 V1=1/1 V4=1/1 wall=68.0m eta=234.3m
+[PT 50/200] seed=763049 base=1 adm=1 V1=1/1 V4=1/1 wall=75.6m eta=226.7m
+[PT 55/200] seed=763054 base=1 adm=1 V1=1/1 V4=1/1 wall=83.1m eta=219.0m
+[PT 60/200] seed=763059 base=1 adm=1 V1=1/1 V4=1/1 wall=90.5m eta=211.1m
+[PT 65/200] seed=763064 base=1 adm=1 V1=1/1 V4=1/1 wall=97.9m eta=203.3m
+[PT 70/200] seed=763069 base=0 adm=0 V1=0/1 V4=0/1 wall=105.5m eta=196.0m
+[PT 75/200] seed=763074 base=1 adm=1 V1=1/1 V4=1/1 wall=113.3m eta=188.8m
+[PT 80/200] seed=763079 base=1 adm=1 V1=1/1 V4=1/1 wall=120.8m eta=181.2m
+[PT 85/200] seed=763084 base=1 adm=1 V1=1/1 V4=1/1 wall=128.3m eta=173.6m
+[PT 90/200] seed=763089 base=1 adm=1 V1=1/1 V4=1/1 wall=135.9m eta=166.1m
+[PT 95/200] seed=763094 base=0 adm=0 V1=0/1 V4=0/1 wall=143.6m eta=158.7m
+[PT 100/200] seed=763099 base=1 adm=1 V1=0/1 V4=1/1 wall=151.1m eta=151.1m
+[PT 105/200] seed=763104 base=1 adm=1 V1=1/1 V4=1/1 wall=158.7m eta=143.6m
+[PT 110/200] seed=763109 base=0 adm=0 V1=0/1 V4=0/1 wall=166.2m eta=136.0m
+[PT 115/200] seed=763114 base=1 adm=1 V1=1/1 V4=1/1 wall=173.6m eta=128.3m
+[PT 120/200] seed=763119 base=1 adm=1 V1=1/1 V4=1/1 wall=181.1m eta=120.7m
+[PT 125/200] seed=763124 base=0 adm=0 V1=0/1 V4=0/1 wall=188.8m eta=113.3m
+[PT 130/200] seed=763129 base=1 adm=1 V1=1/1 V4=1/1 wall=196.4m eta=105.7m
+[PT 135/200] seed=763134 base=1 adm=1 V1=1/1 V4=1/1 wall=203.9m eta=98.2m
+[PT 140/200] seed=763139 base=1 adm=1 V1=1/1 V4=1/1 wall=211.4m eta=90.6m
+[PT 145/200] seed=763144 base=1 adm=1 V1=1/1 V4=1/1 wall=218.9m eta=83.0m
+[PT 150/200] seed=763149 base=1 adm=1 V1=1/1 V4=1/1 wall=226.4m eta=75.5m
+[PT 155/200] seed=763154 base=0 adm=0 V1=0/1 V4=1/1 wall=233.9m eta=67.9m
+[PT 160/200] seed=763159 base=1 adm=1 V1=1/1 V4=1/1 wall=241.5m eta=60.4m
+[PT 165/200] seed=763164 base=0 adm=0 V1=0/1 V4=0/1 wall=248.9m eta=52.8m
+[PT 170/200] seed=763169 base=1 adm=1 V1=1/1 V4=1/1 wall=256.4m eta=45.2m
+[PT 175/200] seed=763174 base=1 adm=1 V1=1/1 V4=1/1 wall=263.9m eta=37.7m
+[PT 180/200] seed=763179 base=1 adm=1 V1=1/1 V4=1/1 wall=271.5m eta=30.2m
+[PT 185/200] seed=763184 base=1 adm=1 V1=1/1 V4=1/1 wall=279.1m eta=22.6m
+[PT 190/200] seed=763189 base=1 adm=1 V1=1/1 V4=1/1 wall=286.7m eta=15.1m
+[PT 195/200] seed=763194 base=0 adm=1 V1=0/1 V4=0/1 wall=294.4m eta=7.5m
+[PT 200/200] seed=763199 base=1 adm=1 V1=1/1 V4=1/1 wall=301.8m eta=0.0m
+PT_RUN_DONE
+{"selected": null, "full_ok": [], "g12_full_only": ["V1", "V4"], "w_key": "g12_full_pass_g3_fail"}
+PT_ANALYZE_DONE

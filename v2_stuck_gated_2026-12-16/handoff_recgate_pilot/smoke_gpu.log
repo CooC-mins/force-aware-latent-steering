@@ -1,0 +1,9 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /data/miniconda/envs/dsrl/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Created environment with name NutAssemblySquare
+Action size is 7
+[RG SMOKE smoke_none_flagged seed=760001] base_succ=False p_fail=0.3748 fl_c=False fl_a=False RC=False RCA=False
+[RG SMOKE smoke_mid_gate seed=760001] base_succ=False p_fail=0.3748 fl_c=False fl_a=True RC=False RCA=False
+[RG SMOKE smoke_all_flagged seed=760900] base_succ=True p_fail=0.3814 fl_c=True fl_a=True RC=True RCA=True
+RECGATE_SMOKE_PASS (repeatable=True, shared_base_diffusion=True, flag_cases=3)

@@ -1,0 +1,61 @@
+Warning: 256-color support not detected. Using a terminal with at least 256-color support is recommended for a better visual experience.
+Ripgrep is not available. Falling back to GrepTool.
+Attempt 1 failed. Retrying with backoff... Error: exception TypeError: fetch failed sending request
+    at file:///data/coding/tools/gemini-cli/bundle/chunk-PG6NRKGF.js:281337:13
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async Models.generateContentStream (file:///data/coding/tools/gemini-cli/bundle/chunk-PG6NRKGF.js:282358:16)
+    at async file:///data/coding/tools/gemini-cli/bundle/chunk-PG6NRKGF.js:335564:18
+    at async file:///data/coding/tools/gemini-cli/bundle/chunk-PG6NRKGF.js:303228:22
+    at async retryWithBackoff (file:///data/coding/tools/gemini-cli/bundle/chunk-PG6NRKGF.js:331799:22)
+    at async GeminiChat.makeApiCallAndProcessStream (file:///data/coding/tools/gemini-cli/bundle/chunk-PG6NRKGF.js:354266:28)
+    at async GeminiChat.streamWithRetries (file:///data/coding/tools/gemini-cli/bundle/chunk-PG6NRKGF.js:353926:28)
+    at async Turn.run (file:///data/coding/tools/gemini-cli/bundle/chunk-PG6NRKGF.js:355077:24)
+    at async GeminiClient.processTurn (file:///data/coding/tools/gemini-cli/bundle/chunk-PG6NRKGF.js:369835:22)
+Attempt 2 failed. Retrying with backoff... Error: exception TypeError: fetch failed sending request
+    at file:///data/coding/tools/gemini-cli/bundle/chunk-PG6NRKGF.js:281337:13
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async Models.generateContentStream (file:///data/coding/tools/gemini-cli/bundle/chunk-PG6NRKGF.js:282358:16)
+    at async file:///data/coding/tools/gemini-cli/bundle/chunk-PG6NRKGF.js:335564:18
+    at async file:///data/coding/tools/gemini-cli/bundle/chunk-PG6NRKGF.js:303228:22
+    at async retryWithBackoff (file:///data/coding/tools/gemini-cli/bundle/chunk-PG6NRKGF.js:331799:22)
+    at async GeminiChat.makeApiCallAndProcessStream (file:///data/coding/tools/gemini-cli/bundle/chunk-PG6NRKGF.js:354266:28)
+    at async GeminiChat.streamWithRetries (file:///data/coding/tools/gemini-cli/bundle/chunk-PG6NRKGF.js:353926:28)
+    at async Turn.run (file:///data/coding/tools/gemini-cli/bundle/chunk-PG6NRKGF.js:355077:24)
+    at async GeminiClient.processTurn (file:///data/coding/tools/gemini-cli/bundle/chunk-PG6NRKGF.js:369835:22)
+Attempt 3 failed. Retrying with backoff... Error: exception TypeError: fetch failed sending request
+    at file:///data/coding/tools/gemini-cli/bundle/chunk-PG6NRKGF.js:281337:13
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async Models.generateContentStream (file:///data/coding/tools/gemini-cli/bundle/chunk-PG6NRKGF.js:282358:16)
+    at async file:///data/coding/tools/gemini-cli/bundle/chunk-PG6NRKGF.js:335564:18
+    at async file:///data/coding/tools/gemini-cli/bundle/chunk-PG6NRKGF.js:303228:22
+    at async retryWithBackoff (file:///data/coding/tools/gemini-cli/bundle/chunk-PG6NRKGF.js:331799:22)
+    at async GeminiChat.makeApiCallAndProcessStream (file:///data/coding/tools/gemini-cli/bundle/chunk-PG6NRKGF.js:354266:28)
+    at async GeminiChat.streamWithRetries (file:///data/coding/tools/gemini-cli/bundle/chunk-PG6NRKGF.js:353926:28)
+    at async Turn.run (file:///data/coding/tools/gemini-cli/bundle/chunk-PG6NRKGF.js:355077:24)
+    at async GeminiClient.processTurn (file:///data/coding/tools/gemini-cli/bundle/chunk-PG6NRKGF.js:369835:22)
+Attempt 4 failed. Retrying with backoff... Error: exception TypeError: fetch failed sending request
+    at file:///data/coding/tools/gemini-cli/bundle/chunk-PG6NRKGF.js:281337:13
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async Models.generateContentStream (file:///data/coding/tools/gemini-cli/bundle/chunk-PG6NRKGF.js:282358:16)
+    at async file:///data/coding/tools/gemini-cli/bundle/chunk-PG6NRKGF.js:335564:18
+    at async file:///data/coding/tools/gemini-cli/bundle/chunk-PG6NRKGF.js:303228:22
+    at async retryWithBackoff (file:///data/coding/tools/gemini-cli/bundle/chunk-PG6NRKGF.js:331799:22)
+    at async GeminiChat.makeApiCallAndProcessStream (file:///data/coding/tools/gemini-cli/bundle/chunk-PG6NRKGF.js:354266:28)
+    at async GeminiChat.streamWithRetries (file:///data/coding/tools/gemini-cli/bundle/chunk-PG6NRKGF.js:353926:28)
+    at async Turn.run (file:///data/coding/tools/gemini-cli/bundle/chunk-PG6NRKGF.js:355077:24)
+    at async GeminiClient.processTurn (file:///data/coding/tools/gemini-cli/bundle/chunk-PG6NRKGF.js:369835:22)
+Attempt 5 failed. Retrying with backoff... Error: exception TypeError: fetch failed sending request
+    at file:///data/coding/tools/gemini-cli/bundle/chunk-PG6NRKGF.js:281337:13
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async Models.generateContentStream (file:///data/coding/tools/gemini-cli/bundle/chunk-PG6NRKGF.js:282358:16)
+    at async file:///data/coding/tools/gemini-cli/bundle/chunk-PG6NRKGF.js:335564:18
+    at async file:///data/coding/tools/gemini-cli/bundle/chunk-PG6NRKGF.js:303228:22
+    at async retryWithBackoff (file:///data/coding/tools/gemini-cli/bundle/chunk-PG6NRKGF.js:331799:22)
+    at async GeminiChat.makeApiCallAndProcessStream (file:///data/coding/tools/gemini-cli/bundle/chunk-PG6NRKGF.js:354266:28)
+    at async GeminiChat.streamWithRetries (file:///data/coding/tools/gemini-cli/bundle/chunk-PG6NRKGF.js:353926:28)
+    at async Turn.run (file:///data/coding/tools/gemini-cli/bundle/chunk-PG6NRKGF.js:355077:24)
+    at async GeminiClient.processTurn (file:///data/coding/tools/gemini-cli/bundle/chunk-PG6NRKGF.js:369835:22)
+Error executing tool read_file: File path '/data/coding/dsrl/formal_reeval_96w_2026-12-02/manifest.json' is ignored by configured ignore patterns.
+Error executing tool read_file: File path '/data/coding/dsrl/dppo/env/gym_utils/wrapper.py' is ignored by configured ignore patterns.
+(node:60314) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 abort listeners added to [AbortSignal]. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
